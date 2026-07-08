@@ -1,4 +1,107 @@
 <p align="center">
+  <img src="web/public/favicon.svg" width="80" height="80" alt="FightBrain Logo">
+  <br>
+  <strong>FightBrain</strong>
+</p>
+
+<p align="center">
+  面向职场人士的脑科学科普与应用平台
+  <br>
+  Brain science corpus and web platform for working professionals.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-blue" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-5.9-blue" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-8-purple" alt="Vite">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+</p>
+
+---
+
+## 项目结构
+
+```
+fight-brain/
+├── fundamentals/         # 🧠 大脑基础 (6 cards)
+├── attention/            # 🎯 注意力管理 (5 cards)
+├── memory/               # 💾 记忆技巧 (5 cards)
+├── decision/             # ⚖️ 决策优化 (5 cards)
+├── creativity/           # 💡 创造力激发 (4 cards)
+├── emotion/              # 💚 情绪管理 (4 cards)
+├── stress/               # 🌊 压力管理 (4 cards)
+├── sleep/                # 🌙 睡眠与大脑 (4 cards)
+├── learning/             # 📖 学习科学 (5 cards)
+├── collaboration/        # 🤝 团队脑科学 (4 cards)
+├── learning-paths/       # 🚀 学习路径 (6 paths)
+├── templates/            # 📋 脑科学模板 (6 templates)
+├── prompts/              # 🤖 AI Prompt 系统
+├── schema.md             # 数据模型说明
+├── corpus/               # JSON 索引（自动从 .md 生成）
+├── scripts/              # 构建脚本
+└── web/                  # Web UI 前端应用
+```
+
+每个领域目录包含：
+- `_index.md` — 领域概述
+- `{card-id}.md` — 知识卡片（含 frontmatter 元数据）
+
+## Quick Start
+
+```bash
+# 安装依赖（Web UI）
+cd web && npm install
+
+# 启动开发服务器
+npm run dev
+# 或从根目录
+npm run dev
+
+# 从 .md 文件重新生成 corpus JSON
+npm run build:corpus
+
+# 从 TS 源码重新生成 .md 文件
+npm run generate:md
+```
+
+## 知识卡片格式
+
+每张知识卡片使用 YAML frontmatter：
+
+```yaml
+---
+id: fund-prefrontal
+domain: fundamentals
+title: "前额叶皮层：你的CEO"
+titleEn: "Prefrontal Cortex: Your Inner CEO"
+difficulty: beginner
+icon: "🎓"
+relatedCards: [fund-amygdala, stress-response]
+---
+```
+
+## Web UI Features
+
+- **脑科学百科** — 左侧知识浏览 + 右侧思维导图联动
+- **思维导图** — 交互式 SVG 画布，支持缩放、折叠、AI 扩展
+- **专注训练** — 基于神经科学的番茄钟
+- **脑力测评** — 认知能力自测工具
+- **AI 操作** — 展开子节点、精炼内容、脑科学解读、实践建议、自测题
+- **多 LLM 支持** — 兼容任何 OpenAI 兼容 API
+
+## Tech Stack
+
+- **React 19** + **TypeScript 5.9** — UI framework
+- **Vite 8** — Build tool
+- **Markmap** — Mind map rendering (SVG + D3)
+- **Zustand 5** — State management
+- **Tailwind CSS 4** — Styling
+- **Lucide** — Icons
+
+## License
+
+MIT
+<p align="center">
   <img src="public/favicon.svg" width="80" height="80" alt="FightBrain Logo">
   <br>
   <strong>FightBrain</strong>

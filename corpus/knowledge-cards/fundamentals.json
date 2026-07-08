@@ -1,0 +1,84 @@
+{
+  "domain": "fundamentals",
+  "cardCount": 6,
+  "cards": [
+    {
+      "id": "fund-amygdala",
+      "domain": "fundamentals",
+      "title": "杏仁核：情绪警报器",
+      "titleEn": "Amygdala: Your Emotional Alarm System",
+      "difficulty": "beginner",
+      "icon": "🚨",
+      "relatedCards": [
+        "fund-prefrontal",
+        "stress-response",
+        "emo-regulation"
+      ]
+    },
+    {
+      "id": "fund-dmn",
+      "domain": "fundamentals",
+      "title": "默认模式网络：走神的科学",
+      "titleEn": "Default Mode Network: The Science of Mind-Wandering",
+      "difficulty": "intermediate",
+      "icon": "💭",
+      "relatedCards": [
+        "att-flow",
+        "cre-incubation",
+        "cre-divergent"
+      ]
+    },
+    {
+      "id": "fund-dopamine",
+      "domain": "fundamentals",
+      "title": "多巴胺系统：动机与奖赏",
+      "titleEn": "Dopamine System: Motivation & Reward",
+      "difficulty": "intermediate",
+      "icon": "⚡",
+      "relatedCards": [
+        "att-flow",
+        "cre-divergent",
+        "learn-deliberate-practice"
+      ]
+    },
+    {
+      "id": "fund-hippocampus",
+      "domain": "fundamentals",
+      "title": "海马体：记忆的门户",
+      "titleEn": "Hippocampus: Gateway to Memory",
+      "difficulty": "beginner",
+      "icon": "🏛️",
+      "relatedCards": [
+        "mem-working-memory",
+        "mem-spaced-repetition",
+        "sleep-consolidation"
+      ]
+    },
+    {
+      "id": "fund-neuroplasticity",
+      "domain": "fundamentals",
+      "title": "神经可塑性：大脑的重塑能力",
+      "titleEn": "Neuroplasticity: Brain's Remodeling Power",
+      "difficulty": "beginner",
+      "icon": "🔄",
+      "relatedCards": [
+        "fund-hippocampus",
+        "learn-deliberate-practice",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "fund-prefrontal",
+      "domain": "fundamentals",
+      "title": "前额叶皮层：你的CEO",
+      "titleEn": "Prefrontal Cortex: Your Inner CEO",
+      "difficulty": "beginner",
+      "icon": "🎓",
+      "relatedCards": [
+        "fund-amygdala",
+        "stress-response",
+        "emo-cognitive-reappraisal"
+      ]
+    }
+  ]
+}

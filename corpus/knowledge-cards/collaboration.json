@@ -1,0 +1,58 @@
+{
+  "domain": "collaboration",
+  "cardCount": 4,
+  "cards": [
+    {
+      "id": "collab-collective",
+      "domain": "collaboration",
+      "title": "群体智慧：团队如何超越个人",
+      "titleEn": "Collective Intelligence: Teams Beyond Individuals",
+      "difficulty": "intermediate",
+      "icon": "🐝",
+      "relatedCards": [
+        "collab-psychological-safety",
+        "emo-ei",
+        "collab-social-brain"
+      ]
+    },
+    {
+      "id": "collab-mirror-neurons",
+      "domain": "collaboration",
+      "title": "镜像神经元：共情的基础",
+      "titleEn": "Mirror Neurons: Foundation of Empathy",
+      "difficulty": "intermediate",
+      "icon": "🪞",
+      "relatedCards": [
+        "collab-social-brain",
+        "emo-ei",
+        "collab-psychological-safety"
+      ]
+    },
+    {
+      "id": "collab-psychological-safety",
+      "domain": "collaboration",
+      "title": "心理安全：Google的团队协作发现",
+      "titleEn": "Psychological Safety: Google's Team Discovery",
+      "difficulty": "beginner",
+      "icon": "🛡️",
+      "relatedCards": [
+        "collab-collective",
+        "collab-mirror-neurons",
+        "fund-amygdala"
+      ]
+    },
+    {
+      "id": "collab-social-brain",
+      "domain": "collaboration",
+      "title": "社会脑假说",
+      "titleEn": "Social Brain Hypothesis",
+      "difficulty": "beginner",
+      "icon": "🧬",
+      "relatedCards": [
+        "collab-mirror-neurons",
+        "collab-psychological-safety",
+        "emo-ei"
+      ]
+    }
+  ]
+}

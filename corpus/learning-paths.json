@@ -1,0 +1,105 @@
+{
+  "totalPaths": 6,
+  "paths": [
+    {
+      "id": "beginner-intro",
+      "name": "新手入门：认识你的大脑",
+      "nameEn": "Getting Started: Know Your Brain",
+      "estimatedMinutes": 45,
+      "icon": "🌱",
+      "cardIds": [
+        "fund-prefrontal",
+        "fund-amygdala",
+        "fund-hippocampus",
+        "fund-neuroplasticity",
+        "att-attention-bottleneck",
+        "mem-working-memory"
+      ]
+    },
+    {
+      "id": "creative-elite",
+      "name": "创意精英养成",
+      "nameEn": "Creative Elite Training",
+      "estimatedMinutes": 60,
+      "icon": "🎨",
+      "cardIds": [
+        "cre-divergent",
+        "cre-remote-assoc",
+        "cre-incubation",
+        "cre-cross-domain",
+        "fund-dmn",
+        "fund-dopamine"
+      ]
+    },
+    {
+      "id": "high-efficiency",
+      "name": "高效工作者之路",
+      "nameEn": "High-Performance Worker",
+      "estimatedMinutes": 90,
+      "icon": "🚀",
+      "cardIds": [
+        "att-attention-bottleneck",
+        "att-multitasking",
+        "att-flow",
+        "att-restore",
+        "mem-spaced-repetition",
+        "mem-elaboration",
+        "dec-dual-system",
+        "dec-fatigue",
+        "dec-biases"
+      ]
+    },
+    {
+      "id": "leadership-brain",
+      "name": "卓越领导力：脑科学视角",
+      "nameEn": "Brain-Based Leadership Excellence",
+      "estimatedMinutes": 80,
+      "icon": "👑",
+      "cardIds": [
+        "dec-dual-system",
+        "dec-biases",
+        "dec-prospect",
+        "emo-ei",
+        "collab-social-brain",
+        "collab-mirror-neurons",
+        "collab-psychological-safety",
+        "collab-collective"
+      ]
+    },
+    {
+      "id": "lifelong-learner",
+      "name": "终身学习者",
+      "nameEn": "Lifelong Learner",
+      "estimatedMinutes": 85,
+      "icon": "📚",
+      "cardIds": [
+        "learn-deliberate-practice",
+        "learn-testing-effect",
+        "learn-interleaving",
+        "learn-generation",
+        "learn-metacognition",
+        "mem-spaced-repetition",
+        "mem-elaboration",
+        "fund-neuroplasticity",
+        "sleep-consolidation"
+      ]
+    },
+    {
+      "id": "stress-master",
+      "name": "压力管理大师",
+      "nameEn": "Stress Management Master",
+      "estimatedMinutes": 75,
+      "icon": "🌊",
+      "cardIds": [
+        "stress-response",
+        "stress-chronic",
+        "stress-recovery",
+        "stress-inoculation",
+        "emo-regulation",
+        "emo-cognitive-reappraisal",
+        "emo-mindfulness",
+        "sleep-hygiene"
+      ]
+    }
+  ]
+}
