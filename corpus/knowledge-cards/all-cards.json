@@ -557,7 +557,8 @@
       "relatedCards": [
         "collab-psychological-safety",
         "emo-ei",
-        "collab-social-brain"
+        "collab-social-brain",
+        "collab-mirror-neurons"
       ]
     },
     {
@@ -570,7 +571,8 @@
       "relatedCards": [
         "collab-social-brain",
         "emo-ei",
-        "collab-psychological-safety"
+        "collab-psychological-safety",
+        "emo-cognitive-reappraisal"
       ]
     },
     {
@@ -583,7 +585,8 @@
       "relatedCards": [
         "collab-collective",
         "collab-mirror-neurons",
-        "fund-amygdala"
+        "fund-amygdala",
+        "emo-cognitive-reappraisal"
       ]
     },
     {
@@ -596,7 +599,8 @@
       "relatedCards": [
         "collab-mirror-neurons",
         "collab-psychological-safety",
-        "emo-ei"
+        "emo-ei",
+        "collab-collective"
       ]
     }
   ]
