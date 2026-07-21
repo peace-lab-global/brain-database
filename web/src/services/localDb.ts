@@ -1,6 +1,5 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import type { MindMapNode, Settings } from '@/types'
-import { STORAGE_KEYS } from '@/constants'
 
 interface FightBrainDB extends DBSchema {
   mindmaps: {

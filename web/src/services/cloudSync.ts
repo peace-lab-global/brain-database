@@ -70,9 +70,10 @@ export async function syncFromCloud(remoteUrl: string, apiKey: string): Promise<
 
     for (const remote of remoteMindmaps) {
       const local = await localDb.loadMindmap(remote.id)
+      const localUpdatedAt = (local as { updatedAt?: number } | undefined)?.updatedAt
 
       // Remote wins if newer or local doesn't exist
-      if (!local || remote.updatedAt > (local as unknown as { updatedAt?: number })?.updatedAt) {
+      if (localUpdatedAt === undefined || remote.updatedAt > localUpdatedAt) {
         await localDb.saveMindmap(remote.id, remote.root, remote.name)
       }
     }
