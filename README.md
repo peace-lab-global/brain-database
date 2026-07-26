@@ -22,7 +22,7 @@
 
 **FightBrain** 把"脑科学硬核内容"和"AI 思维工具"绑在了一起：
 
-- **46 张知识卡片** — 覆盖 10 个脑科学领域，每张都带学术引用（中英双语）
+- **51 张知识卡片** — 覆盖 10 个脑科学领域，每张都带学术引用（中英双语）
 - **6 条学习路径** — 按目标串好的卡片序列（如"压力管理大师""高效能"）
 - **6 套模板** — 决策、复盘、SOP 写作等高频场景
 - **4 套 AI 操作** — 通用动作（展开/精炼/整理/总结/发散）+ 脑科学专属（解读/实践/自测题）
@@ -36,16 +36,16 @@
 
 ```
 fight-brain/
-├── fundamentals/         # 🧠 大脑基础        6 cards
+├── fundamentals/         # 🧠 大脑基础        8 cards
 ├── attention/            # 🎯 注意力管理       5 cards
 ├── memory/               # 💾 记忆技巧         5 cards
-├── decision/             # ⚖️ 决策优化         5 cards
+├── decision/             # ⚖️ 决策优化         6 cards
 ├── creativity/           # 💡 创造力激发       4 cards
 ├── emotion/              # 💚 情绪管理         4 cards
 ├── stress/               # 🌊 压力管理         4 cards
 ├── sleep/                # 🌙 睡眠与大脑       4 cards
-├── learning/             # 📖 学习科学         5 cards
-├── collaboration/        # 🤝 团队脑科学       4 cards
+├── learning/             # 📖 学习科学         6 cards
+├── collaboration/        # 🤝 团队脑科学       5 cards
 │
 ├── learning-paths/       # 🚀 学习路径         6 paths
 ├── templates/            # 📋 脑科学模板       6 templates
@@ -197,6 +197,29 @@ relatedCards: [fund-amygdala, stress-response, emo-cognitive-reappraisal]
 - ⏳ Phase 8 待办：CRDTs + IndexedDB 协同、云同步、VS Code 插件、插件市场、Open API
 
 详细见 `web/DEVELOPMENT.md`。
+
+---
+
+## 2026 Updates
+
+### 新增卡片 / New Cards (2025-2026 前沿神经科学)
+
+本次更新基于 2024-2026 年最新神经科学研究，新增 5 张高质量知识卡片，覆盖职场脑科学的前沿议题：
+
+| 卡片 ID | 域 | 主题 | 难度 |
+|---------|------|------|------|
+| `fund-predictive-processing` | 大脑基础 | 预测处理 / 主动推断理论（Karl Friston框架） | 进阶 |
+| `fund-gut-brain-axis` | 大脑基础 | 肠脑轴与认知表现——"第二个大脑"的神经科学 | 中级 |
+| `learn-ai-augmented-learning` | 学习科学 | AI辅助学习对记忆巩固的重塑与风险 | 中级 |
+| `collab-social-baseline` | 团队脑科学 | 社会基线理论——远程工作的隐性认知代价 | 中级 |
+| `dec-interoception` | 决策优化 | 内感受与决策——身体信号如何塑造每个决定 | 进阶 |
+
+**关键研究亮点**：
+- Friston 自由能原理（2022, Neuron）在职场认知中的应用
+- 迄今最大规模肠脑轴认知研究（N=8,117, Cell Host & Microbe 2024）
+- AI学习工具的"认知卸载"效应（Nature Human Behaviour 2025, Doshi & Hauser）
+- 微软远程工作大规模研究（Nature Human Behaviour 2022）+ Zoom疲劳神经基础（PNAS 2024）
+- 内感受准确性与决策质量元分析（N=7,400, PNAS 2024）
 
 ---
 
