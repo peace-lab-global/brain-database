@@ -5,14 +5,14 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Workflow-level permissions are scoped to the bare minimum (contents:read for checkout).
+# Write-grade permissions are granted only on the deploy job below.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -21,17 +21,23 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version-file: '.nvmrc'
           cache: npm
+      - run: npm config set registry https://registry.npmjs.org/
       - run: npm ci
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          # Root build delegates to the web workspace via workspaces; the actual
+          # Vite output lives in web/dist.
+          path: web/dist
 
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
