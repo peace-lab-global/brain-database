@@ -1,7 +1,21 @@
 {
   "domain": "learning",
-  "cardCount": 5,
+  "cardCount": 6,
   "cards": [
+    {
+      "id": "learn-ai-augmented-learning",
+      "domain": "learning",
+      "title": "AI辅助学习：记忆巩固的重塑与风险",
+      "titleEn": "AI-Augmented Learning: Memory Consolidation Reshaped",
+      "difficulty": "intermediate",
+      "icon": "🤖",
+      "relatedCards": [
+        "learn-testing-effect",
+        "learn-deliberate-practice",
+        "mem-elaboration",
+        "fund-neuroplasticity"
+      ]
+    },
     {
       "id": "learn-deliberate-practice",
       "domain": "learning",

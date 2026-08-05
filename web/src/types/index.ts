@@ -76,7 +76,7 @@ export interface CustomAction {
 export type BrainDomain =
   | 'fundamentals' | 'attention' | 'memory' | 'decision'
   | 'creativity' | 'emotion' | 'stress' | 'sleep'
-  | 'learning' | 'collaboration'
+  | 'learning' | 'collaboration' | 'pathology'
 
 export interface BrainKnowledgeCard {
   id: string

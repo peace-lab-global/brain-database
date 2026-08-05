@@ -50,7 +50,7 @@ function readMdFile(filepath: string): Record<string, unknown> {
 // Domain directories
 const DOMAIN_DIRS = [
   'fundamentals', 'attention', 'memory', 'decision', 'creativity',
-  'emotion', 'stress', 'sleep', 'learning', 'collaboration'
+  'emotion', 'stress', 'sleep', 'learning', 'collaboration', 'pathology'
 ]
 
 console.log('\n📦 从 .md 文件构建 corpus JSON 索引...\n')

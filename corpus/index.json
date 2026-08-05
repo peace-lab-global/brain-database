@@ -1,12 +1,12 @@
 {
   "name": "FightBrain 脑科学语料库",
   "version": "1.0.0",
-  "generated": "2026-07-21T14:18:19.385Z",
+  "generated": "2026-08-05T04:14:18.630Z",
   "source": "markdown frontmatter",
   "stats": {
-    "totalCards": 46,
-    "totalDomains": 10,
-    "totalLearningPaths": 6,
+    "totalCards": 72,
+    "totalDomains": 11,
+    "totalLearningPaths": 9,
     "totalTemplates": 6,
     "totalPrompts": 6
   },

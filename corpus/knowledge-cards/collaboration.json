@@ -1,6 +1,6 @@
 {
   "domain": "collaboration",
-  "cardCount": 4,
+  "cardCount": 6,
   "cards": [
     {
       "id": "collab-collective",
@@ -14,6 +14,20 @@
         "emo-ei",
         "collab-social-brain",
         "collab-mirror-neurons"
+      ]
+    },
+    {
+      "id": "collab-hyperscanning",
+      "domain": "collaboration",
+      "title": "脑间耦合：当两个人的大脑\"同步\"时",
+      "titleEn": "Brain-to-Brain Coupling: When Two Brains Synchronize",
+      "difficulty": "advanced",
+      "icon": "🔗",
+      "relatedCards": [
+        "collab-psychological-safety",
+        "collab-mirror-neurons",
+        "collab-collective",
+        "collab-social-brain"
       ]
     },
     {
@@ -42,6 +56,20 @@
         "collab-mirror-neurons",
         "fund-amygdala",
         "emo-cognitive-reappraisal"
+      ]
+    },
+    {
+      "id": "collab-social-baseline",
+      "domain": "collaboration",
+      "title": "社会基线理论：远程工作的认知代价",
+      "titleEn": "Social Baseline Theory: The Hidden Cognitive Cost of Remote Work",
+      "difficulty": "intermediate",
+      "icon": "🌐",
+      "relatedCards": [
+        "collab-social-brain",
+        "collab-psychological-safety",
+        "stress-chronic",
+        "emo-regulation"
       ]
     },
     {

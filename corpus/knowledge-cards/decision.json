@@ -1,6 +1,6 @@
 {
   "domain": "decision",
-  "cardCount": 5,
+  "cardCount": 6,
   "cards": [
     {
       "id": "dec-anchoring",
@@ -52,6 +52,20 @@
         "dec-dual-system",
         "fund-prefrontal",
         "fund-dopamine"
+      ]
+    },
+    {
+      "id": "dec-interoception",
+      "domain": "decision",
+      "title": "内感受：身体信号如何塑造决策",
+      "titleEn": "Interoception: How Body Signals Shape Decision-Making",
+      "difficulty": "advanced",
+      "icon": "💓",
+      "relatedCards": [
+        "dec-dual-system",
+        "emo-cognitive-reappraisal",
+        "stress-response",
+        "dec-biases"
       ]
     },
     {

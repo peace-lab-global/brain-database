@@ -22,7 +22,7 @@
 
 **FightBrain** 把"脑科学硬核内容"和"AI 思维工具"绑在了一起：
 
-- **51 张知识卡片** — 覆盖 10 个脑科学领域，每张都带学术引用（中英双语）
+- **72 张知识卡片** — 覆盖 11 个脑科学领域（含 2025-2026 新增的神经递质全景、血脑屏障、神经胶质、HPA 轴、神经发生、神经炎症、神经成像、神经神话破除、运动/营养与脑、ADHD/AD/PTSD 病理锚点、脑间耦合等），每张都带学术引用（中英双语）
 - **6 条学习路径** — 按目标串好的卡片序列（如"压力管理大师""高效能"）
 - **6 套模板** — 决策、复盘、SOP 写作等高频场景
 - **4 套 AI 操作** — 通用动作（展开/精炼/整理/总结/发散）+ 脑科学专属（解读/实践/自测题）
@@ -36,7 +36,7 @@
 
 ```
 fight-brain/
-├── fundamentals/         # 🧠 大脑基础        8 cards
+├── fundamentals/         # 🧠 大脑基础       25 cards（含 17 张 2025-2026 新增）
 ├── attention/            # 🎯 注意力管理       5 cards
 ├── memory/               # 💾 记忆技巧         5 cards
 ├── decision/             # ⚖️ 决策优化         6 cards
@@ -46,6 +46,7 @@ fight-brain/
 ├── sleep/                # 🌙 睡眠与大脑       4 cards
 ├── learning/             # 📖 学习科学         6 cards
 ├── collaboration/        # 🤝 团队脑科学       5 cards
+├── pathology/            # 🏥 神经病理锚点     3 cards (ADHD/AD/PTSD)
 │
 ├── learning-paths/       # 🚀 学习路径         6 paths
 ├── templates/            # 📋 脑科学模板       6 templates
@@ -202,9 +203,9 @@ relatedCards: [fund-amygdala, stress-response, emo-cognitive-reappraisal]
 
 ## 2026 Updates
 
-### 新增卡片 / New Cards (2025-2026 前沿神经科学)
+### 第一轮（7-26 ~ 7-31）：2025-2026 前沿神经科学
 
-本次更新基于 2024-2026 年最新神经科学研究，新增 5 张高质量知识卡片，覆盖职场脑科学的前沿议题：
+5 张高质量知识卡片，覆盖职场脑科学的前沿议题：
 
 | 卡片 ID | 域 | 主题 | 难度 |
 |---------|------|------|------|
@@ -214,12 +215,28 @@ relatedCards: [fund-amygdala, stress-response, emo-cognitive-reappraisal]
 | `collab-social-baseline` | 团队脑科学 | 社会基线理论——远程工作的隐性认知代价 | 中级 |
 | `dec-interoception` | 决策优化 | 内感受与决策——身体信号如何塑造每个决定 | 进阶 |
 
+### 第二轮（8-4）：从"脑科学 + 神经内外科"最高标准系统化扩建
+
+**新增 21 张**深度卡片，按"地基层 → 应用层 → 病理层 → 协作层"递进：
+
+**神经化学地基层**（6 张）：神经递质全景 / GABA / 谷氨酸 / 血清素 / 乙酰胆碱 / 去甲肾上腺素
+**结构与系统地基层**（4 张）：神经胶质 / 血脑屏障 / HPA 轴 / 成人神经发生
+**网络与系统层**（3 张）：三网络模型（DMN/CEN/SN）/ 神经炎症 / 昼夜节律分子机制
+**方法学 + 批判性思维层**（2 张）：神经成像方法学 / 神经神话破除
+**跨域健康应用层**（2 张）：运动与脑 / 营养与脑
+**神经病理锚点（新领域 `pathology`）**（3 张）：ADHD / 阿尔茨海默早期 / PTSD
+**协作高阶层**（1 张）：脑间耦合 Hyperscanning
+
 **关键研究亮点**：
-- Friston 自由能原理（2022, Neuron）在职场认知中的应用
-- 迄今最大规模肠脑轴认知研究（N=8,117, Cell Host & Microbe 2024）
-- AI学习工具的"认知卸载"效应（Nature Human Behaviour 2025, Doshi & Hauser）
-- 微软远程工作大规模研究（Nature Human Behaviour 2022）+ Zoom疲劳神经基础（PNAS 2024）
-- 内感受准确性与决策质量元分析（N=7,400, PNAS 2024）
+- 2017 诺奖（Hall, Rosbash, Young）：分子时钟机制
+- 2023 NEJM Lecanemab 首个 AD 阳性 DMT RCT
+- 2017 PNAS 神经科学 1000 个脑 MRI 形态参考
+- 2014 诺奖 STED/PALM 超分辨显微镜
+- 2017 诺奖 PET-MRI 多模态融合
+- 2020s NLRP3 炎症小体在抑郁/AD 中的核心地位
+- 2022 ENIGMA 大规模脑结构 GWAS（50+ 万人）
+
+每张卡片按"最高标准"质量：循证医学引用、标注研究方法局限、区分基础/临床研究、引用经典教科书 + 近期权威综述。
 
 ---
 

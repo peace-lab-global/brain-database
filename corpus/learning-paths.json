@@ -1,5 +1,5 @@
 {
-  "totalPaths": 6,
+  "totalPaths": 9,
   "paths": [
     {
       "id": "beginner-intro",
@@ -14,6 +14,21 @@
         "fund-neuroplasticity",
         "att-attention-bottleneck",
         "mem-working-memory"
+      ]
+    },
+    {
+      "id": "brain-protection-lifestyle",
+      "name": "脑保护生活方式：终身大脑健康",
+      "nameEn": "Brain-Protective Lifestyle: Lifelong Brain Health",
+      "estimatedMinutes": 90,
+      "icon": "🛡️",
+      "cardIds": [
+        "fund-exercise-brain",
+        "fund-nutrition-brain",
+        "fund-circadian-clock",
+        "fund-neuroinflammation",
+        "fund-hpa-axis",
+        "fund-neurogenesis"
       ]
     },
     {
@@ -82,6 +97,38 @@
         "mem-elaboration",
         "fund-neuroplasticity",
         "sleep-consolidation"
+      ]
+    },
+    {
+      "id": "mental-health-360",
+      "name": "心理健康 360：抑郁/焦虑/PTSD 的神经环路",
+      "nameEn": "Mental Health 360: Neurocircuitry of Depression, Anxiety & PTSD",
+      "estimatedMinutes": 90,
+      "icon": "🧭",
+      "cardIds": [
+        "fund-hpa-axis",
+        "fund-neuroinflammation",
+        "fund-circadian-clock",
+        "fund-neurogenesis",
+        "emo-mindfulness",
+        "path-ptsd",
+        "path-alzheimers-early"
+      ]
+    },
+    {
+      "id": "neurochemistry-primer",
+      "name": "神经化学入门：大脑的化学语言",
+      "nameEn": "Neurochemistry Primer: The Brain's Chemical Language",
+      "estimatedMinutes": 60,
+      "icon": "🧪",
+      "cardIds": [
+        "fund-neurotransmitters-overview",
+        "fund-dopamine",
+        "fund-gaba",
+        "fund-glutamate",
+        "fund-serotonin",
+        "fund-acetylcholine",
+        "fund-norepinephrine"
       ]
     },
     {

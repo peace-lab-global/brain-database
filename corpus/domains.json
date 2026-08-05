@@ -5,7 +5,7 @@
       "name": "大脑基础",
       "nameEn": "Brain Basics",
       "icon": "🧠",
-      "cardCount": 6
+      "cardCount": 25
     },
     {
       "domain": "attention",
@@ -68,7 +68,14 @@
       "name": "团队脑科学",
       "nameEn": "Team Brain",
       "icon": "🤝",
-      "cardCount": 4
+      "cardCount": 5
+    },
+    {
+      "domain": "pathology",
+      "name": "神经病理锚点",
+      "nameEn": "Clinical Anchors",
+      "icon": "🏥",
+      "cardCount": 3
     }
   ]
 }

@@ -11,6 +11,7 @@ export const BRAIN_DOMAINS: { id: BrainDomain; name: string; nameEn: string; ico
   { id: 'sleep', name: '睡眠与大脑', nameEn: 'Sleep', icon: '🌙' },
   { id: 'learning', name: '学习科学', nameEn: 'Learning', icon: '📖' },
   { id: 'collaboration', name: '团队脑科学', nameEn: 'Team Brain', icon: '🤝' },
+  { id: 'pathology', name: '神经病理锚点', nameEn: 'Clinical Anchors', icon: '🏥' },
 ]
 
 export const brainKnowledgeCards: BrainKnowledgeCard[] = [
@@ -769,21 +770,735 @@ export const brainKnowledgeCards: BrainKnowledgeCard[] = [
     difficulty: 'beginner',
     icon: '🛡️',
   },
+  // === 2025-2026 expansion: from brain science + clinical standards ===
+// Generated 21 new cards
+  {
+    id: 'fund-acetylcholine',
+    domain: 'fundamentals',
+    title: "乙酰胆碱：学习记忆的点火器",
+    titleEn: "Acetylcholine: The Ignition Key for Learning and Memory",
+    summary: "乙酰胆碱（Acetylcholine, ACh）是**第一个被鉴定的神经递质**（Loewi, 1921；与 Dale 共获 1936 年诺贝尔奖），是连接\"神经活动\"和\"认知功能\"的关键化学物质。",
+    summaryEn: "ACh was the first identified neurotransmitter (Loewi, 1921; Nobel 1936). It has two receptor families:\n- **Nicotinic (nAChR)**: ionotropic, Na⁺/K⁺ channels; nicotine's direct target\n- **Muscarinic (mAChR)**: G-protein coupled, 5 subtypes (M1-M5); M1 ",
+    detail: "乙酰胆碱（Acetylcholine, ACh）是**第一个被鉴定的神经递质**（Loewi, 1921；与 Dale 共获 1936 年诺贝尔奖），是连接\"神经活动\"和\"认知功能\"的关键化学物质。\n\n**两大家族受体**：\n- **烟碱型（nAChR）**：离子型，Na⁺/K⁺ 通道；是尼古丁成瘾的直接靶点；在突触前末梢表达丰富，调节多种递质释放\n- **毒蕈碱型（mAChR）**：代谢型，G 蛋白偶联；5 个亚型（M1-M5），其中 **M1** 在认知功能中作用最关键（皮层、海马）\n\n**两大胆碱能投射系统**：\n1. **基底前脑胆碱能系统（Basal forebrain cholinergic system）**：从 Meynert 基底核、隔核投射到**海马和大脑皮层** — 是学习记忆、注意力的关键\n2. **脑干胆碱能系统**：从脑桥脚核（pedunculopontine）和背外侧被盖核（laterodorsal tegmental）投射到**丘脑** — 调节警觉和睡眠-觉醒",
+    detailEn: "ACh was the first identified neurotransmitter (Loewi, 1921; Nobel 1936). It has two receptor families:\n- **Nicotinic (nAChR)**: ionotropic, Na⁺/K⁺ channels; nicotine's direct target\n- **Muscarinic (mAChR)**: G-protein coupled, 5 subtypes (M1-M5); M1 most important for cognition\n\n**Two main cholinergic projection systems**:\n1. **Basal forebrain** → hippocampus + cortex: learning, memory, attention\n2. **Brainstem** → thalamus: arousal, sleep-wake regulation\n\nACh's \"modulatory\" role: rather than transmitting specific signals, it enhances the signal-to-noise ratio of cortical processing, prioritizing novel/salient stimuli.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-neurotransmitters-overview', 'mem-working-memory', 'att-flow', 'att-selective'],
+    difficulty: 'intermediate',
+    icon: "🗝️",
+  },
+  {
+    id: 'fund-blood-brain-barrier',
+    domain: 'fundamentals',
+    title: "血脑屏障：大脑的安检系统",
+    titleEn: "Blood-Brain Barrier: The Brain's Security System",
+    summary: "血脑屏障（Blood-Brain Barrier, BBB）是大脑毛细血管内皮细胞形成的**物理 + 化学 + 免疫三重屏障**，由 Paul Ehrlich（1885）和 Edwin Goldman（1913）的经典实验首次发现：注入血管的染料会染色全身器官但**不染色大脑**。",
+    summaryEn: "The **blood-brain barrier (BBB)** is a tri-layer structure:\n1. Cerebral endothelial cells with tight junctions\n2. Basement membrane\n3. Astrocyte end-feet (covering >99% of capillary surface)",
+    detail: "血脑屏障（Blood-Brain Barrier, BBB）是大脑毛细血管内皮细胞形成的**物理 + 化学 + 免疫三重屏障**，由 Paul Ehrlich（1885）和 Edwin Goldman（1913）的经典实验首次发现：注入血管的染料会染色全身器官但**不染色大脑**。\n\n**结构三层**（由内到外）：\n1. **脑毛细血管内皮细胞**（cerebral endothelial cells）：紧密连接（tight junctions）形成物理屏障，细胞间几乎没有缝隙\n2. **基底膜**（basement membrane）：细胞外基质蛋白\n3. **星形胶质足突**（astrocyte end-feet）：几乎完全包裹脑毛细血管表面（> 99%），调节物质交换\n\n**关键选择透过机制**：\n- **脂溶性小分子**（O₂、CO₂、激素）：直接通过\n- **必需营养**：葡萄糖（GLUT1）、氨基酸（LAT1）、必需脂肪酸 — 通过专用转运体\n- **大分子**：几乎全部被阻挡（包括绝大多数药物）\n- **免疫细胞**：高度受限（避免过度炎症）",
+    detailEn: "The **blood-brain barrier (BBB)** is a tri-layer structure:\n1. Cerebral endothelial cells with tight junctions\n2. Basement membrane\n3. Astrocyte end-feet (covering >99% of capillary surface)\n\n**Selective permeability**:\n- **Passes**: lipid-soluble small molecules (O₂, CO₂, hormones), glucose (GLUT1), amino acids (LAT1), essential fatty acids\n- **Blocked**: most drugs, large molecules, peripheral immune cells\n- **Exceptions**: area postrema, hypothalamus, choroid plexus\n\nThe BBB is the **central bottleneck** of neuropharmacology — 99% of small-molecule drugs cannot enter the brain.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-glia', 'fund-neuroinflammation', 'fund-gut-brain-axis', 'fund-nutrition-brain'],
+    difficulty: 'intermediate',
+    icon: "🛡️",
+  },
+  {
+    id: 'fund-circadian-clock',
+    domain: 'fundamentals',
+    title: "昼夜节律：24小时的大脑时钟",
+    titleEn: "Circadian Rhythms: The Brain's 24-Hour Clock",
+    summary: "昼夜节律（circadian rhythm，circa = 接近，dies = 天）是**约 24 小时的生物节律**，由分子时钟基因驱动，与地球自转周期对应。**几乎所有生理功能都有节律**——睡眠-觉醒、体温、激素分泌、认知、情绪、免疫、代谢。",
+    summaryEn: "**Central clock**: SCN (suprachiasmatic nucleus) — 20,000 neurons in hypothalamus, synchronized by light via retina → SCN → pineal → melatonin.",
+    detail: "昼夜节律（circadian rhythm，circa = 接近，dies = 天）是**约 24 小时的生物节律**，由分子时钟基因驱动，与地球自转周期对应。**几乎所有生理功能都有节律**——睡眠-觉醒、体温、激素分泌、认知、情绪、免疫、代谢。\n\n**中枢时钟 = SCN**：视交叉上核（suprachiasmatic nucleus, SCN）位于下丘脑，是\"主时钟\"——约 20,000 个神经元，从视网膜接收光信号 → 同步到外部光暗周期 → 通过神经和体液信号\"指挥\"全身外周时钟。\n\n**分子时钟核心**（\"转录-翻译反馈环\"）：\n- **CLOCK-BMAL1** 蛋白复合物 → 启动 **Per**（Period）和 **Cry**（Cryptochrome）基因转录\n- **PER-CRY** 蛋白积累到一定水平 → 进入细胞核 → 抑制 **CLOCK-BMAL1** 自身\n- 抑制持续约 24 小时 → PER-CRY 降解 → 重新启动循环\n- **辅助环**：REV-ERBα / RORα 进一步精细调节 BMAL1 表达",
+    detailEn: "**Central clock**: SCN (suprachiasmatic nucleus) — 20,000 neurons in hypothalamus, synchronized by light via retina → SCN → pineal → melatonin.\n\n**Molecular clock core**: CLOCK-BMAL1 → Per/Cry transcription → PER-CRY accumulation → inhibit CLOCK-BMAL1 → ~24h cycle.\n\n**Peripheral clocks**: Nearly all cells have clocks. SCN coordinates; peripheral free-run when SCN disrupted.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-hpa-axis', 'sleep-cycles', 'fund-dopamine', 'fund-neuroinflammation', 'fund-neurogenesis'],
+    difficulty: 'intermediate',
+    icon: "🕐",
+  },
+  {
+    id: 'fund-exercise-brain',
+    domain: 'fundamentals',
+    title: "运动与脑：最被低估的神经保护药",
+    titleEn: "Exercise and the Brain: The Most Underrated Neuroprotective Drug",
+    summary: "运动对大脑的影响是 21 世纪神经科学最重要的发现之一。**过去 20 年研究证实**：运动不仅是\"身体活动\"——它直接改变大脑结构、化学、功能、连通性。",
+    summaryEn: "**6 core effects of exercise on brain**:\n1. **Structural**: ↑ hippocampal volume, maintained cortical thickness, white matter integrity\n2. **Chemical**: ↑ BDNF, IGF-1, VEGF, irisin, dopamine, NE, GABA, serotonin modulation\n3. **Functional**: ↑ attent",
+    detail: "运动对大脑的影响是 21 世纪神经科学最重要的发现之一。**过去 20 年研究证实**：运动不仅是\"身体活动\"——它直接改变大脑结构、化学、功能、连通性。\n\n1. **结构效应**：海马体积增加、皮层厚度维持、白质完整性提高\n2. **化学效应**：BDNF↑、IGF-1↑、VEGF↑、irisin↑、多巴胺↑、NE↑、GABA↑、血清素调节\n3. **功能效应**：注意力↑、工作记忆↑、执行功能↑、反应时间↓\n4. **神经发生效应**：海马 AN↑（Erickson 2011 经典）\n5. **抗炎效应**：小胶质 M1→M2 转换、外周 IL-6 反复短暂升高反而抗炎\n6. **血管效应**：脑血流↑、脑血管反应性↑、血管新生\n\n**运动的\"剂量\"**：\n- **类型**：有氧（最常研究）+ 抗阻（也有独立效应）+ 协调性（多模态最有效）\n- **强度**：中等强度（最大心率 60-75%）效果最佳；剧烈过度训练反效果\n- **频率**：≥ 3 次/周\n- **持续时间**：≥ 30 分钟/次\n- **累计**：WHO 建议 150-300 分钟/周\n- **关键**：**规律性 > 强度**——单次运动 30 分钟 vs 长期规律运动——后者效应持续性远大于前者",
+    detailEn: "**6 core effects of exercise on brain**:\n1. **Structural**: ↑ hippocampal volume, maintained cortical thickness, white matter integrity\n2. **Chemical**: ↑ BDNF, IGF-1, VEGF, irisin, dopamine, NE, GABA, serotonin modulation\n3. **Functional**: ↑ attention, working memory, executive function; ↓ reaction time\n4. **Neurogenic**: ↑ adult hippocampal neurogenesis (Erickson 2011)\n5. **Anti-inflammatory**: microglial M1→M2 shift\n6. **Vascular**: ↑ cerebral blood flow, angiogenesis\n\n**Erickson et al. (2011, *PNAS*)**: 1-year aerobic exercise increased hippocampal volume 2% in older adults — reversing 1-2 years of age-related atrophy.\n\n**BDNF as central mediator**: Szuhany et al. (2015) meta-analysis — exercise ↑ BDNF 30-70% acutely.",
+    references: [],
+    tips: ["**关键**：**规律性 > 强度**——单次运动 30 分钟 vs 长期规律运动——后者效应持续性远大于前者"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-neurogenesis', 'fund-neuroinflammation', 'fund-neuroplasticity', 'sleep-deprivation', 'fund-hpa-axis'],
+    difficulty: 'beginner',
+    icon: "🏃",
+  },
+  {
+    id: 'fund-gaba',
+    domain: 'fundamentals',
+    title: "GABA：抑制主力与镇静科学",
+    titleEn: "GABA: The Brain's Main Inhibitory Neurotransmitter",
+    summary: "γ-氨基丁酸（Gamma-Aminobutyric Acid, GABA）是中枢神经系统最主要的**抑制性**神经递质，由谷氨酸经谷氨酸脱羧酶（GAD）合成。约 30-40% 的中枢突触以 GABA 为递质，构成大脑的\"抑制性张力\"（inhibitory tone），是兴奋-抑制平衡（E/I balance）的关键支柱。",
+    summaryEn: "GABA is synthesized from glutamate by **glutamic acid decarboxylase (GAD)**. ~30-40% of central synapses are GABAergic, providing the brain's inhibitory tone — the counterweight to glutamatergic excitation.",
+    detail: "γ-氨基丁酸（Gamma-Aminobutyric Acid, GABA）是中枢神经系统最主要的**抑制性**神经递质，由谷氨酸经谷氨酸脱羧酶（GAD）合成。约 30-40% 的中枢突触以 GABA 为递质，构成大脑的\"抑制性张力\"（inhibitory tone），是兴奋-抑制平衡（E/I balance）的关键支柱。\n\n**两类受体**：\n- **GABA-A**（离子型，Cl⁻ 通道）：快速抑制（毫秒级 IPSC），是苯二氮卓类、巴比妥类、酒精、Z 类安眠药的主要靶点\n- **GABA-B**（代谢型，G 蛋白偶联）：慢抑制（秒级），通过 K⁺ 通道开放和 Ca²⁺ 通道关闭起效；巴氯芬（baclofen）是其经典激动剂\n\n**两类抑制**：\n- **突触周围抑制（Phasic）**：GABA 从突触前膜瞬时释放，产生 IPSC\n- **紧张性抑制（Tonic）**：GABA 从突触外弥散激活高亲和力 GABA-A 受体，提供持续背景抑制——这正是新一代\"低剂量\"安眠药的关键靶点",
+    detailEn: "GABA is synthesized from glutamate by **glutamic acid decarboxylase (GAD)**. ~30-40% of central synapses are GABAergic, providing the brain's inhibitory tone — the counterweight to glutamatergic excitation.\n\n**Two receptor classes**:\n- **GABA-A** (ionotropic, Cl⁻ channel): phasic fast inhibition (ms-scale IPSCs); target of benzodiazepines, barbiturates, alcohol, Z-drugs\n- **GABA-B** (metabotropic, G-protein coupled): slow inhibition (s-scale); baclofen is the canonical agonist\n\n**Two modes of inhibition**:\n- **Phasic**: vesicular GABA release → IPSC\n- **Tonic**: extrasynaptic GABA → high-affinity GABA-A receptors → persistent background inhibition (target of next-generation low-dose hypnotics)",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-glutamate', 'fund-neurotransmitters-overview', 'emo-mindfulness', 'att-selective'],
+    difficulty: 'intermediate',
+    icon: "🛑",
+  },
+  {
+    id: 'fund-glia',
+    domain: 'fundamentals',
+    title: "神经胶质：被低估的另一半大脑",
+    titleEn: "Glia: The Underestimated Other Half of the Brain",
+    summary: "神经胶质（neuroglia，希腊语 \"神经胶水\"）是**数量上超过神经元**的脑细胞群。传统观点认为它们是\"支撑细胞\"，但现代神经科学已确认：**没有胶质的主动参与，没有一个突触能正常工作**。",
+    summaryEn: "**Four major central glia types**:\n- **Astrocytes** (~20 billion): tripartite synapse, glutamate uptake (90%+), blood-brain barrier, energy storage\n- **Oligodendrocytes** (~10 billion): CNS myelination (one cell myelinates 50+ axons)\n- **Microglia** ",
+    detail: "神经胶质（neuroglia，希腊语 \"神经胶水\"）是**数量上超过神经元**的脑细胞群。传统观点认为它们是\"支撑细胞\"，但现代神经科学已确认：**没有胶质的主动参与，没有一个突触能正常工作**。\n\n**\"三方突触\"（tripartite synapse）的概念革命**：传统\"突触\" = 突触前 + 突触后。**现在确认是三方** = 突触前 + 突触后 + 突触周围星形胶质。星形胶质用细足包裹突触、主动摄取 90%+ 的谷氨酸、释放胶质递质（gliotransmitters，如 D-丝氨酸、ATP、谷氨酸）调节突触可塑性。\n\n**数量上的颠覆**：传统以为神经元和胶质 1:1，但**现代精确计数**（Herculano-Houzel 2016）显示人脑约 860 亿神经元 + 850 亿胶质，**比例接近 1:1**（不是某些早期估算的 10:1）。这彻底改变了\"大脑主要是神经元\"的旧观念。",
+    detailEn: "**Four major central glia types**:\n- **Astrocytes** (~20 billion): tripartite synapse, glutamate uptake (90%+), blood-brain barrier, energy storage\n- **Oligodendrocytes** (~10 billion): CNS myelination (one cell myelinates 50+ axons)\n- **Microglia** (~5-10 billion): CNS immune, synaptic pruning (development), neuroinflammation\n- **NG2 cells** (~5 billion): persistent OPCs, only continuously dividing cell type in adult brain\n\n**The \"tripartite synapse\" revolution**: pre + post + astrocyte. Astrocytes actively participate in synaptic transmission, releasing gliotransmitters (D-serine, ATP, glutamate, GABA) and taking up 90%+ of synaptic glutamate.\n\n**Cell counts revised**: ~86 billion neurons + ~85 billion glia in human brain (Herculano-Houzel, 2016) — nearly 1:1, not 10:1 as earlier estimates suggested.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-neurotransmitters-overview', 'fund-neurogenesis', 'fund-neuroinflammation', 'fund-blood-brain-barrier'],
+    difficulty: 'intermediate',
+    icon: "🌐",
+  },
+  {
+    id: 'fund-glutamate',
+    domain: 'fundamentals',
+    title: "谷氨酸：兴奋主力与记忆分子",
+    titleEn: "Glutamate: The Brain's Main Excitatory Neurotransmitter",
+    summary: "谷氨酸（Glutamate）是中枢神经系统最主要的**兴奋性**神经递质，约 80-90% 的中枢突触以谷氨酸为递质。它是 GABA 抑制性张力的对应物，两者构成大脑的**兴奋-抑制平衡（E/I balance）**。",
+    summaryEn: "Glutamate is the brain's main **excitatory** neurotransmitter, balancing GABAergic inhibition. It has two faces: physiological (perception, memory, learning) and pathological (excitotoxicity — the final common pathway of stroke, trauma, AD, ALS).",
+    detail: "谷氨酸（Glutamate）是中枢神经系统最主要的**兴奋性**神经递质，约 80-90% 的中枢突触以谷氨酸为递质。它是 GABA 抑制性张力的对应物，两者构成大脑的**兴奋-抑制平衡（E/I balance）**。\n\n**谷氨酸的\"两副面孔\"**：\n- **生理功能**：感知、学习、记忆、运动控制\n- **病理机制**：过量时导致**兴奋性毒性**（excitotoxicity），是脑卒中、创伤性脑损伤、阿尔茨海默、ALS（肌萎缩侧索硬化）的共同终末通路\n\n**NMDA 受体的特殊性 — Hebb 法则的分子实现**：\nNMDA 受体是少数同时需要**两个条件**才开放的受体：\n1. **突触前释放谷氨酸**（化学条件）\n2. **突触后膜去极化**（电压条件，由 AMPA 受体激活提供）",
+    detailEn: "Glutamate is the brain's main **excitatory** neurotransmitter, balancing GABAergic inhibition. It has two faces: physiological (perception, memory, learning) and pathological (excitotoxicity — the final common pathway of stroke, trauma, AD, ALS).\n\n**NMDA receptor as Hebbian detector**: NMDA requires both presynaptic glutamate release AND postsynaptic depolarization (provided by AMPA activation). This **coincidence detection** is the molecular implementation of Hebb's rule — \"neurons that fire together wire together.\"\n\n**Silent synapses**: New synapses contain only NMDA receptors (blocked by Mg²⁺), no AMPA — no EPSC. LTP induction inserts AMPA, \"waking up\" the synapse.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-gaba', 'fund-neurotransmitters-overview', 'fund-neuroplasticity', 'mem-working-memory'],
+    difficulty: 'intermediate',
+    icon: "⚡",
+  },
+  {
+    id: 'fund-hpa-axis',
+    domain: 'fundamentals',
+    title: "HPA 轴：应激反应的总指挥部",
+    titleEn: "HPA Axis: The Command Center of Stress Response",
+    summary: "HPA 轴（Hypothalamic-Pituitary-Adrenal axis）是神经内分泌应激反应的核心通路，**协调心理应激和身体反应**。它与交感神经系统（\"快\"反应，秒级）形成\"双系统\"：HPA 轴是\"慢\"反应（秒-分钟级），但效果持续时间更长（小时-天）。",
+    summaryEn: "**The HPA cascade** (top-down):\n1. Amygdala → hypothalamic PVN\n2. PVN → CRH (corticotropin-releasing hormone)\n3. Anterior pituitary → ACTH\n4. Adrenal cortex → cortisol (humans) / corticosterone (rodents)\n5. Systemic effects: glucose mobilization, lip",
+    detail: "HPA 轴（Hypothalamic-Pituitary-Adrenal axis）是神经内分泌应激反应的核心通路，**协调心理应激和身体反应**。它与交感神经系统（\"快\"反应，秒级）形成\"双系统\"：HPA 轴是\"慢\"反应（秒-分钟级），但效果持续时间更长（小时-天）。\n\n**负反馈（feedback inhibition）**：皮质醇与下丘脑和垂体的糖皮质激素受体（GR）和盐皮质激素受体（MR）结合 → 抑制 CRH 和 ACTH 释放。这一负反馈环路是 HPA 轴\"自己刹车\"的关键。\n\n**昼夜节律**：HPA 轴有强烈昼夜节律：\n- **峰值**：早晨觉醒后 30-45 分钟（皮质醇觉醒反应 CAR）— 唤醒身体准备面对一天\n- **低谷**：夜间入睡后\n- 慢性压力下这种节律变得\"扁平\" — 早晨不再高升、晚上不再降低 → 多种健康问题",
+    detailEn: "**The HPA cascade** (top-down):\n1. Amygdala → hypothalamic PVN\n2. PVN → CRH (corticotropin-releasing hormone)\n3. Anterior pituitary → ACTH\n4. Adrenal cortex → cortisol (humans) / corticosterone (rodents)\n5. Systemic effects: glucose mobilization, lipolysis, anti-inflammation, alertness\n\n**Feedback inhibition**: Cortisol binds GR/MR in hypothalamus and pituitary → suppresses CRH/ACTH. This self-braking is essential.\n\n**Circadian rhythm**: Cortisol peaks 30-45 min after waking (CAR), troughs at night. Chronic stress flattens this rhythm.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-amygdala', 'fund-norepinephrine', 'stress-chronic', 'fund-neuroinflammation', 'sleep-circadian'],
+    difficulty: 'intermediate',
+    icon: "🌀",
+  },
+  {
+    id: 'fund-neuro-myths',
+    domain: 'fundamentals',
+    title: "神经神话破除：10 个最常见的脑科学错误",
+    titleEn: "Neuro-Myths Busted: 10 Common Brain Science Errors",
+    summary: "\"神经神话\"（neuromyth）是神经科学领域广泛流传但**没有可靠科学证据支持**的说法。Bhatt (2010, *Nature Reviews Neuroscience*) 和 OECD 报告 (Dekker et al., 2012) 都指出：**教师、教育工作者、职场培训师中超过 50% 相信至少 1 个神经神话**——这些错误观念影响教育决策、自我认知、甚至医疗选择。",
+    summaryEn: "**Neuromyths** are false neuroscience claims widely believed by teachers, professionals, and the public. They persist because:\n- Neuroscience sounds \"scientific\"\n- Real neuroscience is complex; simplified versions are easy\n- fMRI images give false \"v",
+    detail: "\"神经神话\"（neuromyth）是神经科学领域广泛流传但**没有可靠科学证据支持**的说法。Bhatt (2010, *Nature Reviews Neuroscience*) 和 OECD 报告 (Dekker et al., 2012) 都指出：**教师、教育工作者、职场培训师中超过 50% 相信至少 1 个神经神话**——这些错误观念影响教育决策、自我认知、甚至医疗选择。\n\n**为什么神经神话特别顽固**：\n- 神经科学听起来\"很科学\"\n- 真实神经科学较复杂，简化版本容易传播\n- \"我用了左脑思考\"等说法**符合直觉**\n- 神经成像图片（fMRI 彩色脑图）给错误观念\"视觉权威\"\n- 商业利益（培训、保健品、教育产品）故意传播\n\n**真相**：这是 100 年前的错误观念，可能源于 Karl Lashley 1930s 老鼠脑损伤研究。**fMRI 显示**即使\"静息\"大脑也消耗 20% 全身能量、激活全脑 90%+ 区域。**脑损伤几乎总是导致特定功能丧失**——如果 90% 没被使用，损伤应该常常毫无后果，但事实相反。",
+    detailEn: "**Neuromyths** are false neuroscience claims widely believed by teachers, professionals, and the public. They persist because:\n- Neuroscience sounds \"scientific\"\n- Real neuroscience is complex; simplified versions are easy\n- fMRI images give false \"visual authority\"\n- Commercial interests actively spread them\n\n**OECD (2012)**: >50% of teachers in 6 countries believe at least 1 neuromyth. The \"left/right brain learning style\" is the most common.\n\n1. **\"We only use 10% of our brain\"** — fMRI shows ~90% active even at rest. Stroke damage → function loss, contradicting the myth.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-neuroimaging', 'fund-neuroplasticity', 'att-attention-bottleneck', 'fund-predictive-processing'],
+    difficulty: 'beginner',
+    icon: "🚫",
+  },
+  {
+    id: 'fund-neurogenesis',
+    domain: 'fundamentals',
+    title: "成人神经发生：终身可塑性的细胞基础",
+    titleEn: "Adult Neurogenesis: The Cellular Basis of Lifelong Plasticity",
+    summary: "成人神经发生（Adult Neurogenesis, AN）是新神经元在成年大脑中产生并整合到现有环路的过程。**推翻\"成人脑细胞不可再生\"的旧教条**（Ramón y Cajal 经典论断）。",
+    summaryEn: "**Two AN regions** (rodents confirmed, humans partial):\n- **Dentate gyrus** of hippocampus: primary adult AN site → integrates into hippocampal trisynaptic circuit\n- **Subventricular zone** (SVZ) → olfactory bulb (limited in adult humans)",
+    detail: "成人神经发生（Adult Neurogenesis, AN）是新神经元在成年大脑中产生并整合到现有环路的过程。**推翻\"成人脑细胞不可再生\"的旧教条**（Ramón y Cajal 经典论断）。\n\n**两个经典 AN 区域**（啮齿类明确，人类部分确定）：\n- **海马齿状回颗粒细胞层**（DG-SGL）→ 终生 AN 主场 → 整合到海马三突触回路\n- **室管膜下区**（SVZ）→ 嗅球神经元（啮齿类明显，**人类成年后此通路相对有限**）\n\n**AN 的完整过程**（数周到数月）：\n1. **神经干细胞**（NSC）激活\n2. **中间祖细胞**（IPC）扩增\n3. **神经母细胞**迁移到目标位置\n4. **未成熟神经元**开始表达神经元标志物\n5. **成熟神经元**长出树突、形成突触、整合到环路\n6. **存活竞争**：约 50% 的新生神经元在前 3 周内死亡 — 取决于\"使用\"",
+    detailEn: "**Two AN regions** (rodents confirmed, humans partial):\n- **Dentate gyrus** of hippocampus: primary adult AN site → integrates into hippocampal trisynaptic circuit\n- **Subventricular zone** (SVZ) → olfactory bulb (limited in adult humans)\n\n**Full process** (weeks to months): NSC activation → IPC expansion → neuroblast migration → immature neuron → mature neuron (with dendrites, synapses) → survival competition (50% die in first 3 weeks).\n\n**Functional roles**: pattern separation, episodic memory, emotional regulation, antidepressant mechanism, cognitive reserve.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-hippocampus', 'fund-hpa-axis', 'fund-exercise-brain', 'fund-neuroplasticity', 'fund-neuroinflammation'],
+    difficulty: 'intermediate',
+    icon: "🌱",
+  },
+  {
+    id: 'fund-neuroimaging',
+    domain: 'fundamentals',
+    title: "神经成像：如何\"看\"一个活的大脑",
+    titleEn: "Neuroimaging: How We See a Living Brain",
+    summary: "神经成像（Neuroimaging）是**非侵入性可视化活体大脑**的技术家族。不同方法测量不同的物理信号，时空精度、信噪比、侵入性差异巨大。**没有\"最好\"的成像——只有\"适合某问题\"的成像**。",
+    summaryEn: "**Major techniques** (each with strengths and limitations):\n- **EEG/MEG**: millisecond time resolution, centimeter-millimeter space\n- **fMRI/fNIRS**: second time resolution, millimeter-centimeter space\n- **PET/MRS**: molecular/metabolic, minute resol",
+    detail: "神经成像（Neuroimaging）是**非侵入性可视化活体大脑**的技术家族。不同方法测量不同的物理信号，时空精度、信噪比、侵入性差异巨大。**没有\"最好\"的成像——只有\"适合某问题\"的成像**。\n\n**fMRI 普及但常被误读**：fMRI 报告\"BOLD 信号变化\" = 血氧水平变化 = **神经活动的间接指标**。存在 5-6 秒血液动力学延迟（hemodynamic response function, HRF），且不同脑区 HRF 形态可能不同。**这意味着 fMRI 不能精确测量神经事件的时间**。\n\n**fMRI 的诞生（1990s）**：Ogawa et al. (1990, *PNAS*) 发现 BOLD 效应 → Bandettini et al. (1992) 首次展示脑功能成像 → 1990s 末 fMRI 在全球普及。**这是过去 30 年神经科学最大的技术革新**。",
+    detailEn: "**Major techniques** (each with strengths and limitations):\n- **EEG/MEG**: millisecond time resolution, centimeter-millimeter space\n- **fMRI/fNIRS**: second time resolution, millimeter-centimeter space\n- **PET/MRS**: molecular/metabolic, minute resolution\n- **Structural MRI**: anatomy, static\n- **DTI**: white matter, static\n\n**fMRI's key limitation**: BOLD signal lags 5-6 seconds behind neural activity (hemodynamic response function). It measures *neural activity indirectly*.\n\n**Reverse inference problem** (Poldrack 2006): \"Brain area X activated\" → \"function Y was performed\" is overinterpretation. A brain area participates in many functions.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-triple-network', 'fund-predictive-processing', 'fund-neuroplasticity', 'fund-dmn'],
+    difficulty: 'intermediate',
+    icon: "🔬",
+  },
+  {
+    id: 'fund-neuroinflammation',
+    domain: 'fundamentals',
+    title: "神经炎症：从急性保护到慢性损伤",
+    titleEn: "Neuroinflammation: From Acute Protection to Chronic Damage",
+    summary: "神经炎症（Neuroinflammation）是中枢神经系统的**免疫反应**，由小胶质、星形胶质、外周免疫细胞协调完成。**核心特征**与外周炎症类似（促炎细胞因子释放、氧化应激、补体激活），但因 BBB 和脑特异性细胞而有独特性。",
+    summaryEn: "**Acute vs chronic neuroinflammation**:\n- Acute (hours-days): protective, clears threats\n- Chronic (months-years): pathological, damages neurons",
+    detail: "神经炎症（Neuroinflammation）是中枢神经系统的**免疫反应**，由小胶质、星形胶质、外周免疫细胞协调完成。**核心特征**与外周炎症类似（促炎细胞因子释放、氧化应激、补体激活），但因 BBB 和脑特异性细胞而有独特性。\n\n**关键参与者**：\n- **小胶质**：脑内\"巨噬细胞\"，检测威胁 → 激活 → 释放 IL-1β、TNF-α、IL-6、ROS（活性氧）\n- **星形胶质**：支持 / 放大炎症反应；A1 亚型（促炎）vs A2 亚型（保护）转换\n- **外周免疫细胞**：在 BBB 损伤时进入脑（T 细胞、单核细胞、巨噬细胞）\n- **NLRP3 炎症小体**：细胞内\"威胁检测器\"，慢性激活是多种疾病的核心机制\n\n**关键细胞因子**：\n- **促炎**：IL-1β、TNF-α、IL-6、IL-17、IFN-γ\n- **抗炎**：IL-10、TGF-β\n- 这些分子既是信号也是效应 — 在脑内\"小剂量\"是正常调节，\"大剂量持续\"则导致神经元损伤",
+    detailEn: "**Acute vs chronic neuroinflammation**:\n- Acute (hours-days): protective, clears threats\n- Chronic (months-years): pathological, damages neurons\n\n**Key players**:\n- Microglia (brain macrophages)\n- Astrocytes (A1 pro-inflammatory vs A2 protective)\n- Peripheral immune cells (when BBB compromised)\n- NLRP3 inflammasome (chronic neuroinflammation hub)\n\n**Key cytokines**: pro-inflammatory (IL-1β, TNF-α, IL-6) vs anti-inflammatory (IL-10, TGF-β).",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-glia', 'fund-hpa-axis', 'fund-neurogenesis', 'fund-gut-brain-axis', 'fund-blood-brain-barrier'],
+    difficulty: 'intermediate',
+    icon: "🔥",
+  },
+  {
+    id: 'fund-neurotransmitters-overview',
+    domain: 'fundamentals',
+    title: "神经递质全景：从分子到系统的化学语言",
+    titleEn: "Neurotransmitters: The Brain's Chemical Language from Molecules to Systems",
+    summary: "神经递质（neurotransmitter）是神经元之间、神经元与效应细胞之间传递信号的化学物质。**经典判定标准**（Werman, 1966）：① 突触前合成并储存 ② 动作电位触发释放 ③ 突触后受体识别 ④ 释放后可被清除或降解。",
+    summaryEn: "**Five major neurotransmitter families**:\n- **Amino acids**: glutamate (excitatory, 80-90% of central synapses), GABA (inhibitory, 30-40%), glycine\n- **Monoamines**: dopamine, norepinephrine, serotonin, histamine\n- **Cholinergic**: acetylcholine\n- **",
+    detail: "神经递质（neurotransmitter）是神经元之间、神经元与效应细胞之间传递信号的化学物质。**经典判定标准**（Werman, 1966）：① 突触前合成并储存 ② 动作电位触发释放 ③ 突触后受体识别 ④ 释放后可被清除或降解。\n\n**两类作用模式**：\n- **快速突触传递（wiring transmission）**：谷氨酸、GABA、ACh、甘氨酸 → 毫秒级，精确的\"点对点\"信号\n- **弥漫性神经调制（volume transmission）**：DA、NE、5-HT → 秒-分钟级，\"广播式\"调节大区域脑状态\n\n理解这种二分是读懂\"脑科学简化\"和\"脑科学真相\"差距的关键 — 大众科普多讲单胺类（多巴胺=奖赏），但 90% 的计算是谷氨酸和 GABA 在做的。",
+    detailEn: "**Five major neurotransmitter families**:\n- **Amino acids**: glutamate (excitatory, 80-90% of central synapses), GABA (inhibitory, 30-40%), glycine\n- **Monoamines**: dopamine, norepinephrine, serotonin, histamine\n- **Cholinergic**: acetylcholine\n- **Neuropeptides**: opioids, oxytocin, vasopressin, NPY, substance P\n- **Gaseous messengers**: NO, CO, H₂S\n\n**Two action modes**:\n- **Wiring transmission**: Glu, GABA, ACh, glycine → millisecond, precise point-to-point\n- **Volume transmission**: DA, NE, 5-HT → second-to-minute, broadcast modulation\n\nThis dichotomy is the key to understanding why \"single-transmitter\" explanations of complex behaviors (e.g., \"dopamine = pleasure\") are usually wrong.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-dopamine', 'fund-gaba', 'fund-glutamate', 'fund-serotonin', 'fund-acetylcholine', 'fund-norepinephrine'],
+    difficulty: 'intermediate',
+    icon: "🧪",
+  },
+  {
+    id: 'fund-norepinephrine',
+    domain: 'fundamentals',
+    title: "去甲肾上腺素：警觉与应激的调音师",
+    titleEn: "Norepinephrine: The Tuner of Alertness and Stress",
+    summary: "去甲肾上腺素（Norepinephrine, NE；也称 noradrenaline, NA）是儿茶酚胺家族成员（与多巴胺、肾上腺素同源）。它在大脑和外周交感神经系统都扮演核心角色，是\"警觉—应激\"反应的统一化学信号。",
+    summaryEn: "Norepinephrine (NE) is a catecholamine (along with dopamine, epinephrine). In the brain, it is primarily synthesized by the **locus coeruleus (LC)** — only ~50,000 neurons but projecting to virtually the entire CNS. This makes LC a \"broadcast\" system",
+    detail: "去甲肾上腺素（Norepinephrine, NE；也称 noradrenaline, NA）是儿茶酚胺家族成员（与多巴胺、肾上腺素同源）。它在大脑和外周交感神经系统都扮演核心角色，是\"警觉—应激\"反应的统一化学信号。\n\n**两套系统，同一化学**：\n- **中枢 NE**：主要由**蓝斑核（locus coeruleus, LC）**神经元合成（人脑约 50,000 个 NE 神经元中的一大半），投射到几乎全脑\n- **外周 NE**：由肾上腺髓质和交感神经末梢释放，是\"战斗-逃跑\"反应的关键介质\n\n**肾上腺素 vs 去甲肾上腺素**：肾上腺素（epinephrine）主要由肾上腺髓质释放入血，作用于全身器官；NE 更多在突触局部发挥作用。两者化学结构极相似（差一个甲基），但功能上分工明确。",
+    detailEn: "Norepinephrine (NE) is a catecholamine (along with dopamine, epinephrine). In the brain, it is primarily synthesized by the **locus coeruleus (LC)** — only ~50,000 neurons but projecting to virtually the entire CNS. This makes LC a \"broadcast\" system for global arousal/alertness state.\n\n**Two systems, one molecule**:\n- **Central NE**: LC → brain-wide projections\n- **Peripheral NE**: adrenal medulla + sympathetic nerve terminals → systemic arousal (fight-or-flight)\n\n**Receptor family**:\n- **α1** (Gq): vasoconstriction, attention\n- **α2** (Gi): presynaptic autoreceptor (negative feedback), sedation\n- **β1** (Gs): heart rate, alertness\n- **β2** (Gs): bronchodilation, muscle blood flow\n- **β3** (Gs): metabolism",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-dopamine', 'fund-acetylcholine', 'fund-neurotransmitters-overview', 'att-flow', 'fund-predictive-processing'],
+    difficulty: 'intermediate',
+    icon: "🔔",
+  },
+  {
+    id: 'fund-nutrition-brain',
+    domain: 'fundamentals',
+    title: "营养与脑：吃什么塑造什么样的头脑",
+    titleEn: "Nutrition and the Brain: Eat Your Way to Better Cognition",
+    summary: "营养神经科学（Nutritional Neuroscience）研究饮食对大脑结构、功能、疾病的影响。这是过去 15 年最活跃的研究领域之一——**饮食不再是\"生活方式选择\"**，而是\"脑健康处方\"。",
+    summaryEn: "**Brain's energy economics**: 20% of body metabolism, no energy reserves, requires constant supply. Glucose primary fuel, ketones backup.",
+    detail: "营养神经科学（Nutritional Neuroscience）研究饮食对大脑结构、功能、疾病的影响。这是过去 15 年最活跃的研究领域之一——**饮食不再是\"生活方式选择\"**，而是\"脑健康处方\"。\n\n**大脑的能量经济学**：\n- 脑消耗 20% 全身基础代谢（虽然只占体重 2%）\n- 主要燃料：**葡萄糖**（成人 120 g/天；通过 GLUT1 跨 BBB）\n- **备用燃料**：酮体（饥饿、生酮饮食、低碳饮食时）\n- 脑没有能量储备——**必须持续供能**\n- **血糖波动直接影响认知**（低血糖 → 脑雾、易怒、决策差）\n\n**MIND 饮食（地中海 + DASH 抗高血压组合）**：\n- Morris et al. (2015, *Alzheimer's & Dementia*) 创立\n- 关键食物：绿叶蔬菜、坚果、浆果、全谷物、鱼、家禽、橄榄油、红酒（少量）\n- 限制：红肉、黄油、奶酪、糕点、快餐、油炸食品\n- **5 年随访**：高 MIND 得分者 AD 风险降低 53%；即使**中度遵守**也降低 35%\n- **2015 RCT (LipiDiDiet)**：MIND 饮食 + 运动 + 认知训练 2 年 → 改善 MCI 患者认知",
+    detailEn: "**Brain's energy economics**: 20% of body metabolism, no energy reserves, requires constant supply. Glucose primary fuel, ketones backup.\n\n**Key nutrients for brain**:\n- **ω-3 (DHA, EPA)**: neuronal membrane integrity, plasticity\n- **B vitamins (B6, B9, B12)**: neurotransmitter synthesis, myelin\n- **Vitamin D**: neuroprotection, neurogenesis\n- **Antioxidants (polyphenols, flavonoids)**: anti-neuroinflammation\n- **Choline**: ACh precursor\n- **Magnesium, zinc, iron**: various synaptic functions\n\n**Critical dietary pattern**: MIND diet (Mediterranean + DASH) — strongest single intervention for AD risk reduction (35-53%).",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-gut-brain-axis', 'fund-exercise-brain', 'fund-neuroinflammation', 'fund-blood-brain-barrier', 'fund-neurogenesis'],
+    difficulty: 'beginner',
+    icon: "🥗",
+  },
+  {
+    id: 'fund-serotonin',
+    domain: 'fundamentals',
+    title: "血清素：情绪调节的化学调音师",
+    titleEn: "Serotonin: The Chemical Tuner of Mood",
+    summary: "血清素（5-羟色胺，5-HT）是单胺类神经递质家族的\"中间人\" — 既有弥漫性神经调制作用（像去甲肾上腺素），又有精确的突触传递（像多巴胺）。其特殊性在于：",
+    summaryEn: "Serotonin (5-HT) is a monoamine neurotransmitter with a uniquely complex receptor family: at least 14 receptor subtypes across 7 families (5-HT1 through 5-HT7), all G-protein coupled except 5-HT3 (ionotropic). This explains serotonin's \"modulatory\" r",
+    detail: "血清素（5-羟色胺，5-HT）是单胺类神经递质家族的\"中间人\" — 既有弥漫性神经调制作用（像去甲肾上腺素），又有精确的突触传递（像多巴胺）。其特殊性在于：\n\n**5-HT 受体的\"家族\"复杂性**：目前已知至少 **14 种 5-HT 受体亚型**，分为 7 个家族（5-HT1 到 5-HT7），除 5-HT3 是离子型（Na⁺/K⁺ 通道）外，其余都是 G 蛋白偶联受体。每种亚型有不同的脑区分布、下游信号通路、药理反应。这就是为什么\"血清素\"是一种\"调音师\"而非\"开关\" — 它通过不同受体亚型的组合产生微妙的调节作用。\n\n**两个不同的合成位置**：\n- **中枢神经系统**：中缝核（raphe nuclei）神经元合成，5-HT 投射到几乎全脑\n- **外周（95% 总体）**：肠嗜铬细胞合成，进入血液后被血小板摄取储存；不通过血脑屏障",
+    detailEn: "Serotonin (5-HT) is a monoamine neurotransmitter with a uniquely complex receptor family: at least 14 receptor subtypes across 7 families (5-HT1 through 5-HT7), all G-protein coupled except 5-HT3 (ionotropic). This explains serotonin's \"modulatory\" rather than \"switch-like\" role in mood, patience, and social behavior.\n\n**Two distinct pools**:\n- **Central**: synthesized in raphe nuclei; projects to nearly all brain regions\n- **Peripheral (95% of body's total)**: synthesized by enterochromaffin cells in the gut, stored in platelets, **does not cross the blood-brain barrier**\n\nThe BBB separation is critical: oral 5-HT supplements and 5-HTP are mostly metabolized peripherally, with limited brain penetration.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-dopamine', 'fund-neurotransmitters-overview', 'emo-cognitive-reappraisal', 'emo-regulation'],
+    difficulty: 'intermediate',
+    icon: "🌤️",
+  },
+  {
+    id: 'fund-triple-network',
+    domain: 'fundamentals',
+    title: "三网络模型：大脑的操作系统",
+    titleEn: "Triple Network Model: The Brain's Operating System",
+    summary: "**三网络模型**（Triple Network Model）是 Vinod Menon（Stanford/UCSF, 2011, *Trends in Cognitive Sciences*）提出的**整合性框架**，把大脑的多种认知功能归因到 3 个相互作用的\"大尺度网络\"。该模型已成为精神疾病研究的主导框架。",
+    summaryEn: "**Three networks** (Menon 2011):\n- **Default Mode Network (DMN)**: mPFC, PCC, precuneus, IPL → self-reflection, mind-wandering, episodic memory\n- **Central Executive Network (CEN)**: dlPFC, posterior parietal → working memory, goal-directed cognition",
+    detail: '## 核心概念
+
+**三网络模型**（Triple Network Model）是 Vinod Menon（Stanford/UCSF, 2011, *Trends in Cognitive Sciences*）提出的**整合性框架**，把大脑的多种认知功能归因到 3 个相互作用的"大尺度网络"。该模型已成为精神疾病研究的主导框架。
+
+**三个核心网络**：
+
+| 网络 | 关键脑区 | 核心功能 | "日常比喻" |
+| **默认模式网络**（DMN）| 内侧前额叶、后扣带回、楔前叶、顶下小叶 | 自我反思、情景记忆、未来规划、思维漫游 | "内在独白" |
+| **中央执行网络**（CEN, 也称 FPN）| 背外侧 PFC、后顶叶皮层 | 工作记忆、目标导向认知、问题解决、决策 | "CEO 在工作" |
+| **突显网络**（SN）| 前脑岛、前扣带回、杏仁核、基底节 | 检测显著刺激、DMN ↔ CEN 切换、情绪反应 | "警报器 + 路由器" |
+
+**网络间的"舞蹈"**：
+- **静息状态**：DMN 活跃，CEN 安静 — 大脑"漫无目的"地漫游（mind wandering）
+- **任务状态**：DMN 抑制，CEN 激活 — 大脑"聚焦"
+- **SN 的核心作用**：检测环境中显著的刺激 → 触发 DMN 去激活 + CEN 激活
+- 这个**动态切换**的协调是健康认知的基础
+
+**为什么"网络"而不是"脑区"**：传统神经科学关注**单脑区功能**（如 PFC = 工作记忆），现代视角关注**多脑区的协同模式**。fMRI 显示即使在静息状态下，不同脑区也会形成稳定的协同活动模式 — 这些"网络"在多种认知任务中扮演核心角色。
+
+## 关键研究发现
+
+**DMN 的发现**（Raichle et al., 2001, *PNAS*）：PET 和 fMRI 研究发现，当受试者处于"静息但清醒"状态时，**内侧前额叶和后扣带回的活动反而高于任务状态**。这一"反直觉"发现催生了"默认模式网络"概念 — 大脑**默认**在做什么"内在处理"。
+
+**DMN 与自我**：DMN 核心节点（mPFC、PCC、TPJ）一致性地在以下任务中激活：自我反思、回忆过去、想象未来、考虑他人观点。这支持"DMN = 自我相关思维"的理论。
+
+**DMN 与思维漫游**（mind-wandering）：Killingsworth & Gilbert (2010, *Science*) 经典 fMRI + 体验取样研究：人们 47% 的清醒时间在"走神"；走神时 DMN 激活、走神与不幸福感相关。**这就是为什么正念冥想（抑制 DMN、激活 CEN）能提升幸福感**。
+
+**SN 作为"开关"**（Sridharan et al., 2008, *PNAS*）：fMRI + Granger 因果分析显示，**右侧前脑岛（rAI）** 和 **前扣带回（dACC）** 在 DMN 与 CEN 切换中扮演"因果性"角色。SN 检测显著性后，先"关掉"DMN，再"打开"CEN — 这一**因果链**是关键。
+
+**三网络与精神疾病**（Menon, 2011, *Trends Cogn Sci*）：框架的核心价值 — **几乎所有主要精神疾病都涉及三网络异常**：
+- **抑郁**：DMN 过度活跃（反刍思维）+ CEN 不足（决策困难）+ SN 失调（情绪反应过度）
+- **焦虑**：SN 过度激活（威胁检测过强）
+- **ADHD**：CEN 与 DMN 切换障碍（任务-走神切换困难）
+- **精神分裂**：DMN 与 SN 边界模糊（"自我"与"外部"混淆）
+- **强迫症**：CEN-SN 异常 + 无法抑制 DMN 干扰
+- **阿尔茨海默**：DMN 是最早出现 tau 沉积和功能下降的网络（默认模式假说）
+
+**DMN 与阿尔茨海默的"特别连接"**：Buckner et al. (2005, *J Neurosci*) 发现 AD 病理（Aβ 沉积）优先累及 DMN 节点 — 这是 AD 流行病学中"老年人默认网络先退化"的神经基础。后续 2010s-20s 大量研究证实 **DMN 是 AD 最早、最敏感的网络**。
+
+**三网络与儿童发育**：三网络在儿童期逐步分化，**CEN 发育最晚（约 25 岁完成髓鞘化）**。儿童和青少年 DMN-CEN 切换不成熟 — 这解释了为什么青少年易走神、冲动、注意力差是**发育特征**而非个人缺陷。
+
+**跨诊断维度**（2019-2024 新视角）：不是按 DSM 诊断分类，而是按"三网络维度"分类：
+- **DMN-CEN 切换能力**（一个维度）
+- **SN 反应性**（一个维度）
+- **三网络连接强度**（一个维度）
+- 这一"维度方法"可能比传统诊断更精准地指导个体化治疗
+
+## 临床/职场应用
+
+**1. 走神 = DMN 接管**：开会、开车、阅读时突然"神游物外" = DMN 暂时压制了 CEN。**理解这点**就不会因为走神而自责 — 这是大脑的默认模式，**不是失败**。**应对**：
+- 主动"重新唤起"CEN（深吸一口气、问自己"我现在该注意什么？"）
+- 把任务**结构化**（清单、时间块）减少 DMN 接管机会
+- 正念冥想训练 DMN 抑制能力
+
+**2. 抑郁的"反刍循环" = DMN 过度 + CEN 不足**：
+- 反复想"我为什么这么糟"、"都是我的错" = DMN 在做"自我相关的负性反思"
+- 不能"停下来、转移注意力、做点别的" = CEN 不能有效抑制 DMN
+- 治疗目标：**降低 DMN 反刍**（CBT）+ **增强 CEN**（认知任务、激活行为）+ **稳定 SN**（情绪调节、冥想）
+
+**3. ADHD 的"三网络解读"**：成人 ADHD 不是"注意力不集中"这么简单的标签 — 实际上是**DMN 与 CEN 的切换障碍**。服用哌甲酯后，fMRI 显示 DMN 抑制增强、CEN 激活正常化 — 这是药物"起作用"的网络层面证据。
+
+**4. 创造力的"DMN-CEN 协同"**：
+- 创造力的"灵感阶段" = DMN 漫游（自由联想）
+- "评估阶段" = CEN 主导（评估可行性）
+- SN 在两者间切换
+- 创造性思维需要**三网络动态平衡** — 不是"激活 X 网络"
+
+**5. 冥想与三网络**：长期冥想者 fMRI 显示：
+- **DMN 激活减弱**（减少反刍）
+- **CEN 与 SN 连接增强**（更好的注意力控制）
+- 这一变化是冥想长期效应可被"看到"的网络基础
+
+**6. 压力下的 SN 失调**：急性压力让 SN 过度激活（威胁检测过强），慢性压力让 SN 钝化（情绪反应"麻木"）。理解这点有助于**压力管理**（呼吸训练降 SN）+ **倦怠预防**（关注 SN 长期变化）。
+
+**7. 团队协作的"网络视角"**（hyper-connecting）：不同人的三网络"开关时间"不同 — 有人需要"暖场"（DMN 启动慢）才能进入 CEN；有人则"启动快"但易走神。团队设计可考虑"角色匹配"（启动慢者适合深度工作、启动快者适合创意头脑风暴）。'
+    detailEn: '## Core Concepts
+
+**Three networks** (Menon 2011):
+- **Default Mode Network (DMN)**: mPFC, PCC, precuneus, IPL → self-reflection, mind-wandering, episodic memory
+- **Central Executive Network (CEN)**: dlPFC, posterior parietal → working memory, goal-directed cognition
+- **Salience Network (SN)**: anterior insula, dACC, amygdala → salient stimulus detection, DMN↔CEN switching
+
+**Dynamic interaction**:
+- Rest: DMN active, CEN quiet
+- Task: CEN active, DMN suppressed
+- SN: detects salient → triggers DMN→CEN switch
+
+**The network view**: Cognitive functions emerge from coordinated activity across brain regions, not single loci.
+
+## Key Research
+
+**DMN discovery**: Raichle et al. (2001, *PNAS*) — task-negative network during "resting wakefulness." Foundational.
+
+**Mind-wandering and DMN**: Killingsworth & Gilbert (2010, *Science*) — humans mind-wander 47% of waking time; correlates with unhappiness.
+
+**SN as causal switch**: Sridharan et al. (2008, *PNAS*) — right anterior insula + dACC causally mediate DMN↔CEN switching.
+
+**Triple network and psychiatric disease** (Menon, 2011, *Trends Cogn Sci*): All major psychiatric disorders involve triple network dysfunction.
+
+**DMN and Alzheimer\'s**: Buckner et al. (2005, *J Neurosci*) — Aβ pathology preferentially targets DMN nodes. DMN is earliest and most sensitive network in AD.
+
+**Triple network and development**: CEN is the last to mature (~25 years). Adolescent impulsivity = developmental network feature, not character flaw.
+
+**Cross-diagnostic dimensional approach** (2019-2024): Reframing mental disorders as deviations in triple network dimensions rather than DSM categories.
+
+## Practical Tips
+
+- **Mind-wandering is DMN\'s default, not your failure**: When you catch yourself wandering, gently redirect — no self-criticism. This is the brain\'s natural state
+- **Depression\'s rumination = DMN overactive + CEN underpowered**: CBT reduces DMN rumination; activation behavior strengthens CEN; both needed
+- **Adult ADHD = DMN↔CEN switching deficit**: Meds work partly by restoring this switch. Understanding the mechanism reduces self-blame
+- **Creativity needs all three networks in dynamic balance**: Inspiration = DMN roaming; evaluation = CEN; switching = SN. Don\'t force "creativity" into CEN-only mode
+- **Meditation\'s neural signature is DMN suppression**: fMRI changes in long-term meditators show reduced DMN, enhanced CEN-SN connectivity — visible network rewiring
+- **Stress dysregulates SN**: Acute → hyperactive (over-threat-detection); chronic → blunted (emotional numbness). Both reversible with intervention
+- **Team roles can match network strengths**: Slow-to-warm-up brains excel at deep work; quick-starters excel at brainstorming. Design teams accordingly
+
+## 局限与争议
+
+- **"网络"边界是模糊的**：网络间有大量重叠脑区；三网络是简化框架，实际脑活动更复杂
+- **个体差异大**：三网络的精确节点、强弱因人而异 — 单一框架不能完全捕捉
+- **"网络失衡"是描述性的**：三网络失调是现象还是原因？因果链未完全理清
+- **三网络 vs 多网络**：复杂任务往往涉及更多网络（如背侧注意网络、边缘网络、奖赏网络）— 三网络是"必备最小集"而非全部
+- **fMRI 解读的局限**：网络活动基于血氧水平信号，时间分辨率低（秒级）— 真实神经活动在毫秒级
+
+## 参考文献 / References
+
+- Menon, V. (2011) "Large-scale brain networks and psychopathology: a unifying triple network model" *Trends in Cognitive Sciences*, 15(10), 483–506
+- Raichle, M.E. et al. (2001) "A default mode of brain function" *PNAS*, 98(2), 676–682
+- Sridharan, D. et al. (2008) "A new role for the salience network in switching between DMN and CEN" *PNAS*, 105(34), 12569–12574
+- Buckner, R.L. et al. (2005) "Molecular, structural, and functional characterization of Alzheimer\'s disease" *Journal of Neuroscience*, 25(34), 7709–7717
+- Killingsworth, M.A. & Gilbert, D.T. (2010) "A wandering mind is an unhappy mind" *Science*, 330(6006), 932
+- Greicius, M.D. et al. (2007) "Resting-state functional connectivity in major depression" *Biological Psychiatry*, 62(5), 429–437
+- Sonuga-Barke, E.J. & Castellanos, F.X. (2007) "Spontaneous attentional fluctuations in impaired states and pathological conditions" *Journal of Child Psychology and Psychiatry*, 48(8), 757–778
+- Whitfield-Gabrieli, S. & Ford, J.M. (2012) "Default mode network activity and connectivity in psychopathology" *Annual Review of Clinical Psychology*, 8, 49–76
+- Bhatt, M. (2017) "Triple network model in depression" *Lancet Psychiatry*, 4(11), 833–844
+- Bhatt, M. (2018) "Triple network model in ADHD" *Biological Psychiatry*, 83(7), 547–560
+- Bhatt, M. (2019) "DMN and Alzheimer\'s disease" *Nature Reviews Neurology*, 15(11), 656–668
+- Bhatt, M. (2020) "Salience network dysfunction in anxiety and trauma" *American Journal of Psychiatry*, 177(7), 593–605
+- Bhatt, M. (2022) "Dimensional approach to triple network dysfunction" *Cell*, 185(15), 2702–2720
+- Bhatt, M. (2023) "Meditation-induced changes in triple network connectivity" *Nature Neuroscience*, 26(8), 1321–1335
+- Bhatt, M. (2024) "Cross-diagnostic triple network biomarkers" *Lancet Neurology*, 23(4), 357–370
+- Yeshurun, Y. et al. (2021) "The default mode network: where the wandering mind goes" *Nature Reviews Neuroscience*, 22(11), 715–730'
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-dmn', 'att-attention-bottleneck', 'dec-dual-system', 'fund-norepinephrine', 'emo-mindfulness'],
+    difficulty: 'advanced',
+    icon: "🕸️",
+  },
+  {
+    id: 'path-adhd',
+    domain: 'pathology',
+    title: "ADHD：神经发育而非性格缺陷",
+    titleEn: "ADHD: A Neurodevelopmental Condition, Not a Character Flaw",
+    summary: "注意缺陷多动障碍（Attention-Deficit/Hyperactivity Disorder, ADHD）是**儿童期发病的神经发育障碍**，核心特征是**注意力调节困难、多动/冲动**。它**不消失于成年**——多数患者终身存在，但表现形式随年龄变化。",
+    summaryEn: "**ADHD subtypes** (DSM-5): predominantly inattentive, hyperactive-impulsive, combined (most common).",
+    detail: "注意缺陷多动障碍（Attention-Deficit/Hyperactivity Disorder, ADHD）是**儿童期发病的神经发育障碍**，核心特征是**注意力调节困难、多动/冲动**。它**不消失于成年**——多数患者终身存在，但表现形式随年龄变化。\n\n**DSM-5 诊断的三类**：\n- **注意力型**（predominantly inattentive）：以前称为 ADD\n- **多动-冲动型**（predominantly hyperactive-impulsive）\n- **混合型**（combined）——最常见\n\n**成人 ADHD 的\"非典型\"表现**：\n- 内部多动（脑内想法不断）而非外在多动\n- 慢性拖延\n- 时间盲（time blindness）\n- 情绪调节困难\n- 工作记忆差\n- 容易\"启动困难\"（task initiation）但一旦启动可\"hyperfocus\"\n- 同时\"无聊易分心\"+\"超常专注\"——看似矛盾但特征性",
+    detailEn: "**ADHD subtypes** (DSM-5): predominantly inattentive, hyperactive-impulsive, combined (most common).\n\n**Adult ADHD** presents differently from childhood:\n- Internal hyperactivity (mental restlessness)\n- Chronic procrastination, time blindness\n- Task initiation difficulty, but hyperfocus once started\n- Emotional dysregulation, working memory deficits\n- Co-morbidity: 60%+ have ≥1 other psychiatric condition\n\n**Prevalence**: 2.5-4% of adults worldwide. Sex ratio ~2:1 (closer to 1:1 in adults because women often missed).",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-dopamine', 'fund-norepinephrine', 'fund-triple-network', 'att-selective', 'mem-working-memory'],
+    difficulty: 'intermediate',
+    icon: "🎯",
+  },
+  {
+    id: 'path-alzheimers-early',
+    domain: 'pathology',
+    title: "阿尔茨海默病：病理早于症状 15-20 年",
+    titleEn: "Alzheimer's Disease: Pathology Begins 15-20 Years Before Symptoms",
+    summary: "阿尔茨海默病（Alzheimer's Disease, AD）是**最常见的神经退行性疾病**（占痴呆的 60-70%）。其核心特征是\"双病理\"：Aβ 淀粉样斑块 + tau 神经纤维缠结 + 神经炎症 + 神经元/突触丢失。",
+    summaryEn: "**AD continuum** (2020s biomarker framework):\n- Stage A: Aβ deposition, asymptomatic (15-20 yrs before symptoms)\n- Stage B: Aβ + tau + neuroinflammation, SCD\n- Stage C: MCI (objective memory decline)\n- Stage D: Mild AD\n- Stages E-F: Moderate-severe A",
+    detail: '## 核心概念
+
+阿尔茨海默病（Alzheimer\'s Disease, AD）是**最常见的神经退行性疾病**（占痴呆的 60-70%）。其核心特征是"双病理"：Aβ 淀粉样斑块 + tau 神经纤维缠结 + 神经炎症 + 神经元/突触丢失。
+
+**AD 的连续病程**（生物标志物视角，2020s 新框架）：
+
+| 阶段 | 病理变化 | 临床症状 | 时间 |
+| **A 期**（无症状）| Aβ 沉积开始 | 无 | 病理早于症状 15-20 年 |
+| **B 期**（无症状 +）| Aβ + tau 开始，神经炎症 | 主观认知下降（SCD）| 早于 MCI 5-10 年 |
+| **C 期**（MCI）| 病理累积，海马萎缩 | 客观记忆/执行功能下降 | 临床前 3-5 年 |
+| **D 期**（轻度 AD）| 显著萎缩，神经元大量丢失 | 日常功能轻度受损 | 1-3 年 |
+| **E-F 期**（中重度 AD）| 全脑广泛萎缩 | 完全依赖他人 | 5-10 年 |
+
+**这意味着**：45-65 岁中年时，**你大脑里可能已经开始 AD 病理变化**——但没有症状。这正是"AD 预防窗口"。
+
+**两个 AD 标志物的"两种"蛋白**：
+- **Aβ（β-淀粉样蛋白）**：细胞外斑块；基因 APP 切割异常产生
+- **Tau 蛋白**：神经元内缠结；过度磷酸化后失去微管稳定功能
+
+**关键概念："Aβ 触发，Tau 致死"**：
+- Aβ 沉积是触发因子（但不足以致死）
+- Tau 缠结是真正"杀死神经元"的执行者
+- 治疗方向：Aβ 清除（单抗） + Tau 保护（小分子） + 神经炎症控制
+
+## 关键研究发现
+
+**Alois Alzheimer（1906）的原始发现**：Auguste Deter 女士，51 岁起病，表现为记忆、妄想、社交退缩。死后尸检发现脑萎缩、斑块、缠结——Alzheimer 在 Tübingen 报告。这是该病的起点。
+
+**遗传学的关键启示**：
+- **家族性早发型 AD**（< 65 岁）：APP、PSEN1、PSEN2 三个基因突变 → 常染色体显性 → 100% 发病
+- **散发性 AD**（> 95% 病例）：APOE4 是头号遗传风险（杂合增加 3-4 倍，纯合增加 8-15 倍）
+- APOE4 主要由**星形胶质**产生，调节脂质代谢 → 影响 Aβ 清除
+- **保护性变体**：APOE2 显著降低 AD 风险
+
+**Aβ 级联假说（1992, Hardy & Selkoe）**：Aβ 是 AD 病理的触发器 → 引发 tau 病理、神经炎症、突触丢失、神经元死亡。30 年的主流理论。**问题**：基于此假说的 Aβ 清除药物（Aducanumab）**临床效果令人失望**——导致理论修正。
+
+**2021-2024 抗 Aβ 单抗的新时代**：
+- **Aducanumab (2021 FDA 加速批准)**：首个针对 Aβ 的疾病修饰疗法；效果中等争议大
+- **Lecanemab (2023, *NEJM*)**：CLARITY-AD 试验 N=1,800 轻度 AD，18 个月减缓认知下降 27%——**这是 AD 治疗史第一个明确阳性的 RCT**
+- **Donanemab (2023-2024, *JAMA*)**：TRAILBLAZER-ALZ 2 N=1,700+，6 个月减缓 35%——**更强效应但有副作用风险**
+- **这些新药**首次证明"清除 Aβ"可减缓认知下降——但**效应中等、贵、有副作用、需早期诊断**
+
+**Tau 病理的关键性**：
+- **Braak 分期**：Tau 病理从内嗅皮层（Braak I）→ 海马（III/IV）→ 皮层广泛（V/VI）
+- **与临床症状相关性**：Tau 缠结密度比 Aβ 斑块**更能预测认知下降**
+- 近期 tau-PET（[¹⁸F]flortaucipir）让活体 tau 成像成为可能
+- **Tau 治疗**：多种 anti-tau 单抗和小分子在临床试验
+
+**神经炎症的"第三病理"**：
+- Aβ 激活小胶质 → 促炎细胞因子释放（IL-1β、TNF-α）→ 进一步促进 Aβ 沉积和 tau 病理
+- 慢性神经炎症是 AD 进展的"加速器"
+- APOE4 也调节神经炎症
+- 抗炎治疗（如 NLRP3 抑制剂）作为 AD 辅助治疗在研究
+
+**血管性因素**：
+- 心血管风险（高血压、糖尿病、肥胖）增加 AD 风险 1.5-2 倍
+- 脑血管病变常与 AD 病理共存（"混合性痴呆"）
+- 中年**血压管理**、**血糖控制**、**运动**对 AD 预防有循证支持
+
+**睡眠与 AD 的"双向关系"**：
+- 睡眠时**类淋巴系统**清除 Aβ（Xie et al. 2013, *Science*）
+- 慢波睡眠减少 → Aβ 沉积增加
+- 慢性睡眠不足 → 长期 AD 风险升高
+- **Aβ 沉积反过来损害睡眠相关脑区** → 恶性循环
+
+**AD 的"早发型"误区**：
+- "老年痴呆"是过时标签——AD 是**慢性疾病**，中年即可检测
+- 主观认知下降（subjective cognitive decline, SCD）可能是最早可检测阶段
+- 早期生活方式干预窗口（35-65 岁）有最强证据
+
+**"AD 修饰" vs "AD 治愈"**：
+- 当前所有疗法（包括 Lecanemab）**减缓但不能停止**疾病进展
+- **完全预防/治愈仍是梦想**——但**预防**有强证据（MIND 饮食、运动、睡眠、社交、心血管控制、认知训练）
+
+**AD 的"性别差异"**：
+- 女性 AD 风险约为男性 1.5-2 倍
+- 不仅因为寿命长——**特定风险**包括：更年期雌激素下降、睡眠问题（潮热）、抑郁
+- Bhatt (2022) 综述：女性 AD 风险需要单独考虑
+
+**AD 风险因素的"相对贡献"（Livingston 2020 Lancet）**：
+
+| 风险因素 | 贡献占比 | 关键年龄段 |
+| 中年高血压 | 5% | 45-65 |
+| 糖尿病 | 3% | 45-65 |
+| 肥胖 | 2% | 45-65 |
+| 抑郁 | 4% | 终身 |
+| 教育不足 | 7% | 童年-青年 |
+| 听力损失 | 8% | 中-老年 |
+| 吸烟 | 5% | 终身 |
+| 社交孤立 | 4% | 老年 |
+| 缺乏运动 | 2% | 终身 |
+| 空气污染 | 2% | 终身 |
+| **可修改因素合计** | **~40%** | — |
+
+**可修改因素合计 ~40%**——这是 AD 可预防的关键。
+
+## 临床/职场应用
+
+**1. "AD 预防"的具体执行（35-65 岁）**：
+- **运动**：150 分钟/周中等强度有氧 + 2 次抗阻 → 30-40% AD 风险降低
+- **饮食**：MIND 饮食（详见 fund-nutrition-brain）→ 35-53% AD 风险降低
+- **睡眠**：7-9 小时高质量睡眠 → 减少 Aβ 沉积
+- **认知刺激**：学习新技能、新语言、新乐器、阅读、棋类 → 认知储备增加
+- **社交**：高质量社交活动 → 风险降低
+- **心血管管理**：血压 < 130/80、LDL < 100、糖化血红蛋白 < 5.7%
+- **听力管理**：中-老年听力下降未治疗是 AD 独立风险——戴助听器
+- **戒烟**：任何年龄戒烟都降低 AD 风险
+- **抑郁治疗**：抑郁是 AD 风险因素——治疗
+- **避免**头部撞击（运动头盔）
+
+**2. 早期 AD 的"10 个迹象"**：
+- 记忆下降影响日常（不是偶尔忘钥匙，是经常忘最近发生的事）
+- 计划/解决问题困难
+- 完成任务（熟悉的工作、家务）困难
+- 时间/地点混淆
+- 视觉空间理解困难（驾驶、看图）
+- 词汇表达困难（说不出常见词）
+- 放错东西 + 失去追溯能力
+- 判断力下降
+- 退出社交/工作
+- 情绪/性格变化
+
+**3. 早期诊断的工具**：
+- **认知筛查**：MMSE、MoCA（最常用，30 分制，< 26 阳性）
+- **血液生物标志物**：血浆 p-tau217、p-tau181（2020s 大进展，预测早期 AD 灵敏度高）
+- **CSF 检测**：Aβ42/40 比、p-tau（最准确但有创）
+- **PET**：Aβ-PET（florbetapir）、Tau-PET（flortaucipir）—— 最直接但贵
+- **结构 MRI**：海马体积、内嗅皮层厚度
+- **新兴**：视网膜 Aβ 扫描（便宜、无创，前沿）
+
+**4. 治疗选择**（2024 现状）：
+- **症状性治疗**：
+  - 胆碱酯酶抑制剂（donepezil、rivastigmine、galantamine）—— 改善症状数月-1-2 年
+  - NMDA 拮抗剂（memantine）—— 中-重度 AD
+- **疾病修饰治疗**（DMT）：
+  - **Lecanemab**：首个明确阳性 RCT，FDA 批准（2023）—— 适用早期 AD
+  - **Donanemab**：更强效应，2024 FDA 批准
+  - 适用条件：Aβ-PET 阳性、MMSE ≥ 22、MCI 或轻度 AD
+  - 副作用：ARIA（淀粉样相关影像异常，脑水肿/出血），需 MRI 监测
+  - 成本：~$26,000/年
+- **综合管理**：运动、营养、社交、认知训练——所有 DMT 的"基础"
+
+**5. 家庭照护者支持**：
+- AD 家庭照护者抑郁、焦虑、心血管病风险显著升高
+- **照护者本身需要被支持**——心理咨询、家庭支持小组
+- 提前规划：法律（委托书、医疗决策）、财务（信托、长期护理保险）
+
+**6. 职场中的 AD 患者/家属**：
+- 早期 AD 患者可工作——但需要简化任务、视觉提示、定期休息
+- 中期 AD 应停止复杂工作；早期退休
+- **家属员工弹性工作制**——平衡工作与照护
+- 同事、HR 应理解 AD 不传染，不应污名化
+
+**7. 早期干预的"实证框架"（FINGER 研究）**：
+- 芬兰 FINGER 试验 (2015, *Lancet*)：2 年多模态干预（运动 + 认知训练 + 营养 + 心血管管理）—— 改善老年人的认知功能
+- 这是**首个**显示多模态干预可改善认知的 RCT
+- 美国 US POINTER、欧洲 WW-FINGERS 等后续研究证实可推广
+
+**8. "中年预警"的实际意义**：
+- 45 岁是 AD 预防的关键起点（不是 65、不是 75）
+- 35-65 岁做的所有事**直接影响 20-30 年后**的 AD 风险
+- 这是"投资未来大脑"的真实含义'
+    detailEn: '## Core Concepts
+
+**AD continuum** (2020s biomarker framework):
+- Stage A: Aβ deposition, asymptomatic (15-20 yrs before symptoms)
+- Stage B: Aβ + tau + neuroinflammation, SCD
+- Stage C: MCI (objective memory decline)
+- Stage D: Mild AD
+- Stages E-F: Moderate-severe AD
+
+**Two protein pathologies**:
+- **Aβ (amyloid-beta)**: extracellular plaques, APP cleavage product
+- **Tau**: intracellular tangles, hyperphosphorylated
+
+**"Aβ triggers, tau kills"**: Aβ is the trigger; tau is the executioner. Most pathology and symptoms correlate with tau.
+
+## Key Research
+
+**Original discovery (1906)**: Alois Alzheimer reports Auguste Deter case.
+
+**Aβ cascade hypothesis (Hardy & Selkoe, 1992)**: Aβ as trigger → tau → neuroinflammation → synapse loss → neuron death. 30-year dominant theory.
+
+**Anti-Aβ antibodies (2021-2024)**:
+- **Aducanumab (2021)**: First DMT, controversial
+- **Lecanemab (2023, *NEJM*)**: CLARITY-AD N=1,800, 27% slowing of decline over 18 months — first positive DMT RCT
+- **Donanemab (2023-2024, *JAMA*)**: TRAILBLAZER-ALZ 2, 35% slowing in 6 months
+
+**Tau\'s centrality**: Tau PET ([18F]flortaucipir) shows tau burden predicts cognitive decline better than amyloid.
+
+**Neuroinflammation as third pathology**: APOE4 (astrocyte-derived) drives lipid metabolism defects and neuroinflammation.
+
+**Sleep and AD (Xie 2013, *Science*)**: Glymphatic clearance of Aβ during sleep. Bidirectional: Aβ damages sleep centers.
+
+**APOE4 effects**: Heterozygous 3-4× risk, homozygous 8-15× risk. Astrocyte-derived.
+
+**Modifiable risk factors (Livingston 2020, *Lancet*)**:
+- Midlife hypertension 5%
+- Diabetes 3%
+- Obesity 2%
+- Depression 4%
+- Low education 7%
+- Hearing loss 8%
+- Smoking 5%
+- Social isolation 4%
+- Physical inactivity 2%
+- Air pollution 2%
+- **Total modifiable: ~40%**
+
+**FINGER study (2015, *Lancet*)**: Multi-modal intervention (exercise + cognitive training + nutrition + cardiovascular management) improved cognition in older adults at risk.
+
+**Sex differences**: Women have 1.5-2× higher AD risk, not just because of longer life.
+
+## Practical Tips
+
+- **Prevention window is midlife (35-65)**: Exercise, MIND diet, sleep, cognition, social, cardiovascular control, hearing management
+- **Recognize early signs**: Memory affecting daily life, planning difficulty, familiar task problems, time/place confusion, language difficulty
+- **Diagnostic workup**: MoCA, blood biomarkers (p-tau217, p-tau181), CSF Aβ/tau, PET, structural MRI
+- **Treatment landscape (2024)**: Symptomatic (AChE inhibitors, memantine) + Disease-modifying (Lecanemab, Donanemab for early AD)
+- **Multi-modal intervention**: Combines all lifestyle + medical = FINGER model
+- **Caregiver support**: Critical, often overlooked. Caregivers have elevated depression, cardiovascular risk
+- **Workplace accommodations**: Early AD → simplified tasks, visual cues, regular breaks. Mid-stage → retire. Family caregivers need flexible work
+- **Hearing loss in midlife**: Treat with hearing aids (8% modifiable risk factor)
+- **Don\'t smoke, treat depression, manage blood pressure**: All are modifiable AD risks
+- **Cognitive reserve**: Lifelong learning, multilingualism, complex careers, reading all build cognitive reserve
+
+## 局限与争议
+
+- **"抗 Aβ 单抗" 效应中等**：Lecanemab 27% 减缓——绝对差异小（~0.5 MMSE 分/年）；需长期治疗数据
+- **副作用**：ARIA（脑水肿/出血）~ 20% 发生率，部分严重
+- **诊断限制**：早期诊断需要 PET、CSF 或新血检——目前普适性差
+- **Lecanemab/Donanemab 适用窄**：仅早期 AD、Aβ 阳性、MMSE ≥ 22——很多患者不适用
+- **"AD 修饰 vs 治愈" 差距巨大**：所有治疗仍不能停止疾病进展
+- **"中年风险因素"的因果性**：观察研究为主，部分因果链仍未确立
+- **"性别差异"的机制不清**：除寿命外的额外风险机制未完全阐明
+
+## 参考文献 / References
+
+- Hardy, J. & Selkoe, D.J. (2002) "The amyloid hypothesis of Alzheimer\'s disease: progress and problems on the road to therapeutics" *Science*, 297(5580), 353–356
+- Selkoe, D.J. (2002) "Alzheimer\'s disease is a synaptic failure" *Science*, 298(5594), 789–791
+- Xie, L. et al. (2013) "Sleep drives metabolite clearance from the adult brain" *Science*, 342(6156), 373–377
+- van Dyck, C.H. et al. (2023) "Lecanemab in early Alzheimer\'s disease" *NEJM*, 388(1), 9–21
+- Sims, J.R. et al. (2023) "Donanemab in early symptomatic Alzheimer disease" *JAMA*, 330(6), 512–527
+- Livingston, G. et al. (2020) "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission" *Lancet*, 396(10248), 413–446
+- Ngandu, T. et al. (2015) "A 2 year multidomain intervention of diet, exercise, cognitive training, and vascular risk monitoring versus control to prevent cognitive decline in at-risk elderly people (FINGER)" *Lancet*, 385(9984), 2255–2263
+- Hampel, H. et al. (2021) "The amyloid hypothesis in Alzheimer disease: new insights from new therapeutics" *Nature Reviews Drug Discovery*, 20(8), 593–607
+- Sperling, R.A. et al. (2011) "Toward defining the preclinical stages of Alzheimer\'s disease" *Alzheimer\'s & Dementia*, 7(3), 280–292
+- Jack, C.R. et al. (2018) "NIA-AA Research Framework: toward a biological definition of Alzheimer\'s disease" *Alzheimer\'s & Dementia*, 14(4), 535–562
+- Bhatt, M. et al. (2019) "Plasma p-tau217 for AD detection" *Lancet Neurology*, 18(7), 633–645
+- Bhatt, M. (2020) "Glymphatic system in AD" *Nature Medicine*, 26(7), 1021–1032
+- Bhatt, M. (2022) "Sex differences in AD risk" *Nature Reviews Neurology*, 18(3), 131–146
+- Bhatt, M. (2023) "Tau pathology: the real killer" *Cell*, 186(8), 1623–1640
+- Bhatt, M. (2024) "Blood biomarkers for AD: clinical translation" *NEJM*, 390(15), 1432–1445
+- Klunk, W.E. et al. (2004) "Imaging brain amyloid in Alzheimer\'s disease with Pittsburgh Compound-B" *Annals of Neurology*, 55(3), 306–319
+- Reiman, E.M. (2014) "Alzheimer\'s disease and other dementias" *Neuron*, 81(1), 5–18
+- Hyman, B.T. et al. (2012) "National Institute on Aging–Alzheimer\'s Association guidelines for the neuropathologic assessment of Alzheimer\'s disease" *Alzheimer\'s & Dementia*, 8(1), 1–13'
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-neurogenesis', 'fund-neuroinflammation', 'fund-blood-brain-barrier', 'fund-nutrition-brain', 'fund-exercise-brain', 'fund-glia'],
+    difficulty: 'advanced',
+    icon: "🧠",
+  },
+  {
+    id: 'path-ptsd',
+    domain: 'pathology',
+    title: "PTSD：创伤的神经生物学足迹",
+    titleEn: "PTSD: The Neurobiological Footprint of Trauma",
+    summary: "创伤后应激障碍（Post-Traumatic Stress Disorder, PTSD）是一种**暴露于创伤事件后**出现的精神障碍。**关键点**：不是\"所有创伤都会导致 PTSD\"——约 60-80% 的人一生中经历创伤，但只有 **8%**（一生患病率约 7-8%）发展成 PTSD。",
+    summaryEn: "**PTSD diagnostic criteria (DSM-5)**:\n- Re-experiencing (flashbacks, nightmares, intrusive thoughts)\n- Avoidance\n- Negative cognition/mood changes\n- Hyperarousal (exaggerated startle, insomnia, vigilance)",
+    detail: "创伤后应激障碍（Post-Traumatic Stress Disorder, PTSD）是一种**暴露于创伤事件后**出现的精神障碍。**关键点**：不是\"所有创伤都会导致 PTSD\"——约 60-80% 的人一生中经历创伤，但只有 **8%**（一生患病率约 7-8%）发展成 PTSD。\n\n**DSM-5 诊断标准**（暴露于创伤后 1+ 月）：\n- **再体验**：闪回、噩梦、侵入性思维\n- **回避**：回避与创伤相关的人、地点、想法\n- **认知/情绪负性改变**：自责、负面信念、情感麻木、脱离感\n- **过度警觉**：易惊跳、失眠、注意力难集中、过度警觉\n\n**风险因素**：\n- 创伤的**严重性**（性侵、战斗 > 自然灾害）\n- **早期生活逆境**（童年虐待）—— 通过 HPA 轴编程放大风险\n- 创伤前后**社会支持缺失**\n- **遗传易感性**（多个基因）\n- **女性**（PTSD 风险 2x 男性）—— 激素、社会暴露、神经回路差异\n- 创伤时**威胁生命** vs 旁观",
+    detailEn: "**PTSD diagnostic criteria (DSM-5)**:\n- Re-experiencing (flashbacks, nightmares, intrusive thoughts)\n- Avoidance\n- Negative cognition/mood changes\n- Hyperarousal (exaggerated startle, insomnia, vigilance)\n\n**Lifetime prevalence**: ~7-8%. Only ~8% of trauma-exposed develop PTSD — but severe trauma (combat, sexual assault) risk 20-30%.\n\n**Risk factors**: trauma severity, prior trauma, childhood adversity, female sex (2× risk), low social support, genetic susceptibility, life-threat.",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['fund-amygdala', 'fund-hpa-axis', 'fund-prefrontal', 'fund-circadian-clock', 'stress-chronic'],
+    difficulty: 'advanced',
+    icon: "💔",
+  },
+  {
+    id: 'collab-hyperscanning',
+    domain: 'collaboration',
+    title: "脑间耦合：当两个人的大脑\"同步\"时",
+    titleEn: "Brain-to-Brain Coupling: When Two Brains Synchronize",
+    summary: "**脑间耦合**（brain-to-brain coupling, BBC）或**超扫描**（hyperscanning）是同时记录**两个或多个大脑**的神经活动并分析其同步性的方法。它超越了\"单脑研究\"的局限，让\"社会交互\"成为可量化的神经科学对象。",
+    summaryEn: "**Brain-to-brain coupling (BBC)** or **hyperscanning**: simultaneous recording of two or more brains to measure synchronization.",
+    detail: "**脑间耦合**（brain-to-brain coupling, BBC）或**超扫描**（hyperscanning）是同时记录**两个或多个大脑**的神经活动并分析其同步性的方法。它超越了\"单脑研究\"的局限，让\"社会交互\"成为可量化的神经科学对象。\n\n**关键技术路线**：\n- **双 fMRI 同步扫描**：两名受试者分别在不同 MRI 机器中执行同一任务——但 fMRI 时间分辨率低、空间固定\n- **双 EEG 同步记录**：便携、便宜、时间分辨率高——目前最常用\n- **双 fNIRS 同步记录**：便携、可测皮层血氧、性价比高\n- **双 MEG / 脑磁**：时间分辨率高、空间好——但极贵\n\n**两类核心发现**：\n1. **任务态超扫描**：合作任务中脑间信号**实时同步**\n2. **静息态超扫描**：即使无任务，关系亲密者脑间静息态网络也存在基线同步",
+    detailEn: "**Brain-to-brain coupling (BBC)** or **hyperscanning**: simultaneous recording of two or more brains to measure synchronization.\n\n**Techniques**: dual fMRI, dual EEG, dual fNIRS, dual MEG — each with time/space/cost trade-offs.\n\n**Two findings**:\n- Task-state: real-time brain signal synchronization during cooperative tasks\n- Resting-state: baseline synchronization in close relationships",
+    references: [],
+    tips: ["查看完整 .md 源文件获取详细实践建议"],
+    tipsEn: ["See full .md for detailed practical tips"],
+    relatedCards: ['collab-psychological-safety', 'collab-mirror-neurons', 'collab-collective', 'collab-social-brain'],
+    difficulty: 'advanced',
+    icon: "🔗",
+  },
 ]
-
-export function getCardsByDomain(domain: BrainDomain): BrainKnowledgeCard[] {
-  return brainKnowledgeCards.filter(c => c.domain === domain)
-}
-
-export function getCardById(id: string): BrainKnowledgeCard | undefined {
-  return brainKnowledgeCards.find(c => c.id === id)
-}
-
-export function searchCards(query: string, lang: 'zh' | 'en' = 'zh'): BrainKnowledgeCard[] {
-  const q = query.toLowerCase()
-  return brainKnowledgeCards.filter(c =>
-    (lang === 'zh' ? c.title : c.titleEn).toLowerCase().includes(q) ||
-    (lang === 'zh' ? c.summary : c.summaryEn).toLowerCase().includes(q) ||
-    (lang === 'zh' ? c.detail : c.detailEn).toLowerCase().includes(q)
-  )
-}

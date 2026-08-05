@@ -9,7 +9,7 @@ version: "1.0.0"
 
 ```
 fundamentals | attention | memory | decision | creativity |
-emotion | stress | sleep | learning | collaboration
+emotion | stress | sleep | learning | collaboration | pathology
 ```
 
 | 领域 ID | 中文名 | 英文名 | 图标 |
@@ -24,6 +24,7 @@ emotion | stress | sleep | learning | collaboration
 | sleep | 睡眠与大脑 | Sleep | 🌙 |
 | learning | 学习科学 | Learning | 📖 |
 | collaboration | 团队脑科学 | Team Brain | 🤝 |
+| pathology | 神经病理锚点 | Clinical Anchors | 🏥 |
 
 ## BrainKnowledgeCard — 知识卡片
 
