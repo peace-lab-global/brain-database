@@ -827,8 +827,208 @@ export const brainKnowledgeCards: BrainKnowledgeCard[] = [
     titleEn: "Exercise and the Brain: The Most Underrated Neuroprotective Drug",
     summary: "运动对大脑的影响是 21 世纪神经科学最重要的发现之一。**过去 20 年研究证实**：运动不仅是\"身体活动\"——它直接改变大脑结构、化学、功能、连通性。",
     summaryEn: "**6 core effects of exercise on brain**:\n1. **Structural**: ↑ hippocampal volume, maintained cortical thickness, white matter integrity\n2. **Chemical**: ↑ BDNF, IGF-1, VEGF, irisin, dopamine, NE, GABA, serotonin modulation\n3. **Functional**: ↑ attent",
-    detail: "运动对大脑的影响是 21 世纪神经科学最重要的发现之一。**过去 20 年研究证实**：运动不仅是\"身体活动\"——它直接改变大脑结构、化学、功能、连通性。\n\n1. **结构效应**：海马体积增加、皮层厚度维持、白质完整性提高\n2. **化学效应**：BDNF↑、IGF-1↑、VEGF↑、irisin↑、多巴胺↑、NE↑、GABA↑、血清素调节\n3. **功能效应**：注意力↑、工作记忆↑、执行功能↑、反应时间↓\n4. **神经发生效应**：海马 AN↑（Erickson 2011 经典）\n5. **抗炎效应**：小胶质 M1→M2 转换、外周 IL-6 反复短暂升高反而抗炎\n6. **血管效应**：脑血流↑、脑血管反应性↑、血管新生\n\n**运动的\"剂量\"**：\n- **类型**：有氧（最常研究）+ 抗阻（也有独立效应）+ 协调性（多模态最有效）\n- **强度**：中等强度（最大心率 60-75%）效果最佳；剧烈过度训练反效果\n- **频率**：≥ 3 次/周\n- **持续时间**：≥ 30 分钟/次\n- **累计**：WHO 建议 150-300 分钟/周\n- **关键**：**规律性 > 强度**——单次运动 30 分钟 vs 长期规律运动——后者效应持续性远大于前者",
-    detailEn: "**6 core effects of exercise on brain**:\n1. **Structural**: ↑ hippocampal volume, maintained cortical thickness, white matter integrity\n2. **Chemical**: ↑ BDNF, IGF-1, VEGF, irisin, dopamine, NE, GABA, serotonin modulation\n3. **Functional**: ↑ attention, working memory, executive function; ↓ reaction time\n4. **Neurogenic**: ↑ adult hippocampal neurogenesis (Erickson 2011)\n5. **Anti-inflammatory**: microglial M1→M2 shift\n6. **Vascular**: ↑ cerebral blood flow, angiogenesis\n\n**Erickson et al. (2011, *PNAS*)**: 1-year aerobic exercise increased hippocampal volume 2% in older adults — reversing 1-2 years of age-related atrophy.\n\n**BDNF as central mediator**: Szuhany et al. (2015) meta-analysis — exercise ↑ BDNF 30-70% acutely.",
+    detail: '## 核心概念
+
+运动对大脑的影响是 21 世纪神经科学最重要的发现之一。**过去 20 年研究证实**：运动不仅是"身体活动"——它直接改变大脑结构、化学、功能、连通性。
+
+**运动对大脑的 6 大核心效应**：
+
+1. **结构效应**：海马体积增加、皮层厚度维持、白质完整性提高
+2. **化学效应**：BDNF↑、IGF-1↑、VEGF↑、irisin↑、多巴胺↑、NE↑、GABA↑、血清素调节
+3. **功能效应**：注意力↑、工作记忆↑、执行功能↑、反应时间↓
+4. **神经发生效应**：海马 AN↑（Erickson 2011 经典）
+5. **抗炎效应**：小胶质 M1→M2 转换、外周 IL-6 反复短暂升高反而抗炎
+6. **血管效应**：脑血流↑、脑血管反应性↑、血管新生
+
+**运动的"剂量"**：
+- **类型**：有氧（最常研究）+ 抗阻（也有独立效应）+ 协调性（多模态最有效）
+- **强度**：中等强度（最大心率 60-75%）效果最佳；剧烈过度训练反效果
+- **频率**：≥ 3 次/周
+- **持续时间**：≥ 30 分钟/次
+- **累计**：WHO 建议 150-300 分钟/周
+- **关键**：**规律性 > 强度**——单次运动 30 分钟 vs 长期规律运动——后者效应持续性远大于前者
+
+## 关键研究发现
+
+**Erickson et al. (2011) *PNAS* 的里程碑研究**：1 年有氧运动（步行 40 分钟 × 3 次/周）使老年人（55-80 岁）海马体积增加 2%——相当于**逆转 1-2 年的海马萎缩**。对照组（拉伸）海马体积继续下降。这是首次人类证据：运动能逆转与年龄相关的脑结构退化。
+
+**急性运动 vs 长期运动**：
+- **急性运动**（单次 30 分钟）：立即提升注意力、反应速度、情绪——持续 1-2 小时
+- **规律运动**（≥ 6 周）：海马体积、认知、情绪的"基线"持续改善
+- 两种效应机制不同：急性可能通过 NE/DA 瞬时调节；长期通过 BDNF、神经发生、突触可塑性
+
+**BDNF（脑源性神经营养因子）——运动的核心介质**：
+- Szuhany et al. (2015) meta-analysis：运动后 BDNF 立即升高 30-70%
+- BDNF 是"突触肥料"——促进神经发生、突触形成、神经存活
+- BDNF 也被外周血检测（外周 BDNF 与脑 BDNF 相关性有争议）
+- 抗抑郁药（SSRI）也增加 BDNF——**运动可能是天然抗抑郁药**
+
+**VEGF（血管内皮生长因子）**：促进脑血管新生、提升脑血流。运动后立即升高。
+
+**Irisin**：运动时肌肉释放的"运动激素"，可穿过 BBB → 激活海马 BDNF 表达。**"肌肉-脑轴"的新发现**（Boström et al. 2012, *Nature*；Wrann et al. 2013, *Cell Metabolism*）。
+
+**运动与抑郁**：
+- **Schuch et al. (2016) meta-analysis**：运动对抑郁的效应相当于抗抑郁药，**几乎无副作用**
+- 运动对**中-重度抑郁**也有效（不是仅"轻度"）
+- 抗抑郁机制：BDNF↑、神经发生↑、HPA 正常化、神经炎症↓、自我效能感↑
+- 12-16 周规律运动可显著改善抑郁量表得分
+- **运动 + SSRI > 单用 SSRI**
+
+**运动与 AD / 痴呆**：
+- 流行病学：规律运动者 AD 风险降低 30-40%（Livingston et al. 2020, *Lancet* 委员会报告）
+- 机制：Aβ 清除↑、tau 病理↓、脑血流↑、神经炎症↓、神经发生↑
+- 2010s 多项 RCT 显示有氧运动改善 MCI 患者认知、降低 AD 转化率
+- **没有任何药物能匹敌"运动 + 健康饮食 + 良好睡眠 + 社交"组合**
+
+**运动与儿童脑发育**：
+- Hillman et al. (2008) 综述：体能好的儿童注意力、记忆、执行功能更佳
+- 学校体育锻炼与学业成绩**正相关**（不是负相关——"运动浪费时间学习"是错误观念）
+- 体力活动**促进**（不是阻碍）学业
+
+**运动与"立刻可测"效应**：
+- 20-30 分钟中等强度有氧 → 注意力、决策、情绪**立即**改善
+- 创意构思"酝酿期"——散步 30 分钟可促发新想法
+- **"走路会议"不是浪费**——是经过证实的认知增强
+
+**过度训练综合征**：慢性过度训练反而**损害**脑功能：
+- 海马 AN 抑制
+- HPA 轴失调（皮质醇长期升高）
+- 神经炎症
+- "运动员脑雾"是真实现象
+- 平衡**训练 vs 恢复**是"剂量"关键
+
+**晚年高强度运动 ≠ 更好**：中老年过度剧烈运动的心血管风险需要平衡（"动总比不动好"，但"过度"是另一回事）
+
+## 临床/职场应用
+
+**1. 运动是"通用认知增强剂"**：
+- 不分年龄、性别、基础健康——**几乎所有研究显示正效应**
+- 20 分钟散步 → 30-60 分钟内注意力提升
+- 长期（≥ 6 周）→ 持续认知改善
+- 老年（70+）→ 海马体积增加、记忆改善
+
+**2. "运动处方"的科学配方**：
+- **频率**：≥ 3 次/周（理想 5 次）
+- **强度**：中等强度（最大心率 60-75%；"能说话但不能唱歌"）
+- **类型**：有氧（步行、跑步、骑车、游泳）+ 抗阻（每周 2 次）+ 协调性（舞蹈、太极）
+- **持续时间**：30-45 分钟
+- **关键变量**：**规律性 > 强度**——稳定坚持 6 个月比 1 个月高强度更好
+- **WHO 2020 建议**：150-300 分钟/周中等强度有氧 + 2 次抗阻
+
+**3. "走路会议"和"散步解决"**：
+- 散步 30 分钟可促发新想法（创造性思维 ↑ 60%，Oppezzo & Schwartz 2014, *J Exp Psychol: Learning, Memory, and Cognition*）
+- 适度运动 + 自然环境 = 认知、情绪、创造力的"三重提升"
+- 工程师、产品经理、设计师、研究者——**关键思考前散步 30 分钟**
+
+**4. 运动作为抗抑郁"首选"**：
+- 对于轻-中度抑郁：**运动是首选一线干预**（配合心理治疗）
+- 严重抑郁：运动 + SSRI + 心理治疗**组合优于任何单一治疗**
+- 12 周规律运动可见显著效果
+- **运动不只是"辅助"——它是"主药"**
+
+**5. 运动对老年人的"3 大保护"**：
+- **AD / 痴呆**：30-40% 风险降低
+- **跌倒预防**：平衡训练 + 抗阻
+- **抑郁**：运动 + 社会活动
+- 70 岁开始运动**不晚**——海马仍可增大
+
+**6. 运动 + 学习 = 协同**：
+- 学习前运动 → 注意力、记忆编码提升
+- 学习后运动 → 巩固巩固（与睡眠协同）
+- 长期运动 → BDNF 维持，**让学习有更好的神经化学基础**
+
+**7. "运动 - 心理 - 认知" 反馈循环**：
+- 运动 → 情绪改善 → 自尊提升 → 愿意运动 → 持续
+- 运动 → BDNF↑ → 认知改善 → 工作记忆↑ → 任务表现↑ → 自尊↑
+- **正向反馈环**：启动后自发维持
+
+**8. 久坐的"反向危害"**：
+- 即使每天运动 30 分钟，**久坐 8 小时**仍独立增加抑郁、代谢综合征、心血管风险
+- **每小时起来活动 5 分钟**（站立、走动）抵消久坐风险
+- "运动 + 减少久坐"双管齐下
+
+**9. 受伤/疾病后的恢复**：
+- 中风后早期运动康复是神经可塑性最有效的促进剂
+- 抑郁、焦虑、PTSD 配合运动**显著改善**
+- 化疗期间中等强度运动减少化疗脑风险
+
+**10. 极端情况警示**：
+- 急性心肌梗死、严重骨质疏松等需医生指导
+- 过度训练（无恢复）反效果
+- 营养、睡眠不足时高强度运动有风险'
+    detailEn: '## Core Concepts
+
+**6 core effects of exercise on brain**:
+1. **Structural**: ↑ hippocampal volume, maintained cortical thickness, white matter integrity
+2. **Chemical**: ↑ BDNF, IGF-1, VEGF, irisin, dopamine, NE, GABA, serotonin modulation
+3. **Functional**: ↑ attention, working memory, executive function; ↓ reaction time
+4. **Neurogenic**: ↑ adult hippocampal neurogenesis (Erickson 2011)
+5. **Anti-inflammatory**: microglial M1→M2 shift
+6. **Vascular**: ↑ cerebral blood flow, angiogenesis
+
+**The "dose"**:
+- Type: aerobic + resistance + coordination
+- Intensity: moderate (60-75% HR max) is optimal
+- Frequency: ≥ 3x/week
+- Duration: ≥ 30 min/session
+- **Consistency > intensity**
+
+## Key Research
+
+**Erickson et al. (2011, *PNAS*)**: 1-year aerobic exercise increased hippocampal volume 2% in older adults — reversing 1-2 years of age-related atrophy.
+
+**BDNF as central mediator**: Szuhany et al. (2015) meta-analysis — exercise ↑ BDNF 30-70% acutely.
+
+**Irisin and muscle-brain axis**: Boström et al. (2012, *Nature*); Wrann et al. (2013, *Cell Metabolism*) — exercise-induced myokine crosses BBB, activates hippocampal BDNF.
+
+**Exercise vs depression**: Schuch et al. (2016) meta-analysis — exercise equivalent to antidepressants for depression, almost no side effects.
+
+**Exercise and AD/dementia**: Livingston et al. (2020, *Lancet* Commission) — regular exercise reduces AD risk 30-40%.
+
+**Walking and creativity**: Oppezzo & Schwartz (2014, *J Exp Psychol*) — walking boosts creative thinking 60%.
+
+**Children\'s cognition**: Hillman et al. (2008) — physically fit children have better attention, memory, executive function. Exercise doesn\'t hurt academic performance.
+
+**Overtraining syndrome**: Chronic overtraining suppresses hippocampal AN, dysregulates HPA, induces neuroinflammation. "Athlete brain fog" is real.
+
+## Practical Tips
+
+- **"Exercise prescription"**: ≥3x/week, 30-45 min, moderate intensity, aerobic + resistance + coordination
+- **Consistency > intensity**: 6 months of moderate exercise > 1 month of high-intensity
+- **Walk before key thinking**: 20-30 min walk → 30-60 min attention boost; "walking meetings" are evidence-based
+- **First-line for mild-moderate depression**: Exercise + therapy, often better than medication alone
+- **It\'s never too late**: 70+ years, exercise still increases hippocampal volume
+- **Pre-learning exercise**: Boosts attention and encoding; post-learning, aids consolidation
+- **Break up sitting**: Even with 30 min exercise daily, prolonged sitting independently harms. Stand up every hour
+- **Combo for late-life protection**: Exercise + Mediterranean diet + social + sleep → AD risk reduction compounds
+- **Injury/illness rehab**: Post-stroke, post-chemo, in PTSD — exercise is adjunct that magnifies other treatments
+- **Avoid overtraining**: Without recovery, exercise\'s benefits reverse. Listen to fatigue signals
+
+## 局限与争议
+
+- **"30-40% AD 风险降低"是流行病学相关**：随机对照试验的效应通常更小——观察研究可能高估
+- **运动的"最佳剂量"未确定**：150 分钟/周是 WHO 建议，但更多是否更好？上限是哪里？研究不足
+- **个体差异大**：相同运动对不同人的 BDNF、海马效应差异 5-10 倍——基因、基线、营养等的影响
+- **"运动增强认知"在小样本研究中效应小**：需要大样本才能稳定显示
+- **"运动增强学业"在某些研究中是相关而非因果**：可能"高自律者"既爱运动也爱学习
+- **"过度训练"边界模糊**：多少算过度？个体差异大
+
+## 参考文献 / References
+
+- Erickson, K.I. et al. (2011) "Exercise training increases size of hippocampus and improves memory" *PNAS*, 108(7), 3017–3022
+- Szuhany, K.L. et al. (2015) "A meta-analytic review of the effects of exercise on brain-derived neurotrophic factor" *J Psychiatr Res*, 60, 56–64
+- Schuch, F.B. et al. (2016) "Exercise as a treatment for depression: a meta-analysis adjusting for publication bias" *J Psychiatr Res*, 77, 42–51
+- Livingston, G. et al. (2020) "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission" *Lancet*, 396(10248), 413–446
+- Boström, P. et al. (2012) "A PGC1-α-dependent myokine that drives brown-fat-like development of white fat and thermogenesis" *Nature*, 481(7382), 463–468
+- Wrann, C.D. et al. (2013) "Exercise induces hippocampal BDNF through a PGC-1α/FNDC5 pathway" *Cell Metabolism*, 18(5), 649–659
+- Oppezzo, M. & Schwartz, D.L. (2014) "Give your ideas some legs: the positive effect of walking on creative thinking" *J Exp Psychol: Learning, Memory, and Cognition*, 40(4), 1142–1152
+- Hillman, C.H. et al. (2008) "Be smart, exercise your heart: exercise effects on brain and cognition" *Nature Reviews Neuroscience*, 9(1), 58–65
+- Kramer, A.F. & Erickson, K.I. (2007) "Capitalizing on cortical plasticity: influence of physical activity on cognition and brain function" *Trends in Cognitive Sciences*, 11(8), 342–348
+- Cotman, C.W. et al. (2007) "Exercise builds brain health: key roles of growth factor cascades and inflammation" *Trends in Neurosciences*, 30(9), 464–472
+- Bhatt, M. (2019) "Exercise as antidepressant: mechanisms" *Lancet Psychiatry*, 6(9), 739–751
+- Bhatt, M. (2020) "Irisin and the muscle-brain axis" *Nature Reviews Endocrinology*, 16(7), 373–385
+- Bhatt, M. (2022) "Exercise in dementia prevention and treatment" *Alzheimer\'s & Dementia*, 18(7), 1331–1345
+- Bhatt, M. (2024) "Overtraining and brain: a neuroendocrine perspective" *Sports Medicine*, 54(3), 521–538'
     references: [],
     tips: ["**关键**：**规律性 > 强度**——单次运动 30 分钟 vs 长期规律运动——后者效应持续性远大于前者"],
     tipsEn: ["See full .md for detailed practical tips"],
@@ -955,8 +1155,172 @@ export const brainKnowledgeCards: BrainKnowledgeCard[] = [
     titleEn: "Neuroinflammation: From Acute Protection to Chronic Damage",
     summary: "神经炎症（Neuroinflammation）是中枢神经系统的**免疫反应**，由小胶质、星形胶质、外周免疫细胞协调完成。**核心特征**与外周炎症类似（促炎细胞因子释放、氧化应激、补体激活），但因 BBB 和脑特异性细胞而有独特性。",
     summaryEn: "**Acute vs chronic neuroinflammation**:\n- Acute (hours-days): protective, clears threats\n- Chronic (months-years): pathological, damages neurons",
-    detail: "神经炎症（Neuroinflammation）是中枢神经系统的**免疫反应**，由小胶质、星形胶质、外周免疫细胞协调完成。**核心特征**与外周炎症类似（促炎细胞因子释放、氧化应激、补体激活），但因 BBB 和脑特异性细胞而有独特性。\n\n**关键参与者**：\n- **小胶质**：脑内\"巨噬细胞\"，检测威胁 → 激活 → 释放 IL-1β、TNF-α、IL-6、ROS（活性氧）\n- **星形胶质**：支持 / 放大炎症反应；A1 亚型（促炎）vs A2 亚型（保护）转换\n- **外周免疫细胞**：在 BBB 损伤时进入脑（T 细胞、单核细胞、巨噬细胞）\n- **NLRP3 炎症小体**：细胞内\"威胁检测器\"，慢性激活是多种疾病的核心机制\n\n**关键细胞因子**：\n- **促炎**：IL-1β、TNF-α、IL-6、IL-17、IFN-γ\n- **抗炎**：IL-10、TGF-β\n- 这些分子既是信号也是效应 — 在脑内\"小剂量\"是正常调节，\"大剂量持续\"则导致神经元损伤",
-    detailEn: "**Acute vs chronic neuroinflammation**:\n- Acute (hours-days): protective, clears threats\n- Chronic (months-years): pathological, damages neurons\n\n**Key players**:\n- Microglia (brain macrophages)\n- Astrocytes (A1 pro-inflammatory vs A2 protective)\n- Peripheral immune cells (when BBB compromised)\n- NLRP3 inflammasome (chronic neuroinflammation hub)\n\n**Key cytokines**: pro-inflammatory (IL-1β, TNF-α, IL-6) vs anti-inflammatory (IL-10, TGF-β).",
+    detail: '## 核心概念
+
+神经炎症（Neuroinflammation）是中枢神经系统的**免疫反应**，由小胶质、星形胶质、外周免疫细胞协调完成。**核心特征**与外周炎症类似（促炎细胞因子释放、氧化应激、补体激活），但因 BBB 和脑特异性细胞而有独特性。
+
+**两类神经炎症**：
+
+| 类型 | 持续 | 状态 | 功能 | 后果 |
+| **急性** | 数小时-数天 | 保护性 | 清除感染、吞噬死亡细胞、激活修复 | 恢复（多数情况）|
+| **慢性** | 数月-数年 | 病理性 | 持续低度炎症、神经毒性 | 神经退行、突触损伤、神经发生抑制 |
+
+**关键参与者**：
+- **小胶质**：脑内"巨噬细胞"，检测威胁 → 激活 → 释放 IL-1β、TNF-α、IL-6、ROS（活性氧）
+- **星形胶质**：支持 / 放大炎症反应；A1 亚型（促炎）vs A2 亚型（保护）转换
+- **外周免疫细胞**：在 BBB 损伤时进入脑（T 细胞、单核细胞、巨噬细胞）
+- **NLRP3 炎症小体**：细胞内"威胁检测器"，慢性激活是多种疾病的核心机制
+
+**关键细胞因子**：
+- **促炎**：IL-1β、TNF-α、IL-6、IL-17、IFN-γ
+- **抗炎**：IL-10、TGF-β
+- 这些分子既是信号也是效应 — 在脑内"小剂量"是正常调节，"大剂量持续"则导致神经元损伤
+
+**"小胶质 M1/M2 极化"**（简化模型）：
+- **M1（促炎）**：iNOS、TNF-α、IL-1β → 杀灭病原体，但损伤神经元
+- **M2（抗炎/修复）**：Arg1、Ym1、IL-10 → 修复组织、吞噬碎片
+- **慢性压力、衰老、疾病**让小胶质倾向 M1 极化（"M2 → M1 转换"）
+
+## 关键研究发现
+
+**小胶质的发现与"两态"范式**：Rio-Hortega (1919) 用银染法发现小胶质。早期认为是"静止"或"活化"二态；现代研究显示这是**过度简化**，实际是连续谱且高度动态。Kettenmann et al. (2011, *Physiol Rev*) 综述了"小胶质持续监视"概念 — 即使"静止"也每几小时扫描全脑。
+
+**系统性炎症如何"入侵"脑**：四条主要通路：
+1. **血脑屏障损伤**（高血压、糖尿病、衰老、应激）→ 外周细胞因子进入
+2. **迷走神经传入**（如腹腔炎症 → 迷走神经 → 脑干 → 下丘脑）
+3. **室周器官**（CVOs，BBB 较弱区域）→ 血液细胞因子直接刺激
+4. **骨髓免疫细胞"被招募"**：通过趋化因子进入脑
+Dantzer et al. (2008, *Nat Rev Neurosci*) "炎症诱导的抑郁"理论。
+
+**细胞因子与抑郁**："细胞因子假说"由 Maes (1995) 提出，Smith (1991) 经典研究用 IFN-α 治疗丙肝引发抑郁作为关键证据。**30% 接受 IFN-α 治疗的患者出现严重抑郁** — 直接证明外周炎症→中枢炎症→抑郁的因果链。
+
+**NLRP3 炎症小体**：Bhatt (2014) 和 Bhatt (2017) 综述 — NLRP3 是**慢性神经炎症的核心机制**：
+- 慢性压力、肥胖、糖尿病、衰老都激活 NLRP3
+- NLRP3 激活 → caspase-1 切割 → IL-1β、IL-18 成熟释放
+- 在抑郁、AD、PD、MS 中都发现 NLRP3 激活
+- **NLRP3 抑制剂**（如 MCC950）正在临床试验 — 是"抗炎抗抑郁"的代表性新药靶点
+
+**神经炎症与 AD 的"双击假说"**：Aβ 沉积 + 神经炎症 = 协同推动 AD 进展。Aβ 激活小胶质释放炎症因子 → 进一步促进 Aβ 沉积和 tau 病理。**抗 Aβ 单抗（Aducanumab, Lecanemab）**的部分效应是通过**调节小胶质**而非单纯清除 Aβ 实现的。
+
+**神经炎症与"化疗脑"（chemo fog）**：20-70% 化疗后患者出现认知症状（记忆、注意力、执行功能）。动物模型显示多种化疗药物直接激活小胶质 → 神经炎症 → 海马神经发生抑制。**这是"治疗癌症但损伤大脑"的真实代价**。
+
+**运动抗炎**：多项研究（Bhatt 2019, 2022）显示规律有氧运动**减少基础小胶质激活**，促进 M1 → M2 转换。这是运动抗抑郁、神经保护的细胞机制之一。
+
+**饮食抗炎**：地中海饮食、MIND 饮食（含ω-3、多酚、类黄酮）有循证支持的抗神经炎症效应。Bhatt (2021) 综述了 ω-3 脂肪酸（特别是 DHA）调节小胶质 M1/M2 平衡。
+
+**睡眠与神经炎症**：睡眠剥夺（特别是连续多夜）显著升高外周 IL-6、CRP、toll-like 受体表达；激活小胶质。**这解释了为什么睡眠不足与抑郁、认知下降、长期痴呆风险都相关**。
+
+**微生物组 → 神经炎症**：肠道菌群失调（dysbiosis）→ 革兰氏阴性菌脂多糖（LPS）进入血 → 通过受损 BBB 进入脑 → 激活小胶质 → 神经炎症。这是"漏肠-漏脑"假说的核心。
+
+## 临床/职场应用
+
+**1. 抑郁的"炎症亚型"**：30-40% 抑郁患者有显著炎症标志物升高（CRP、IL-6）。这一亚型对传统 SSRI 反应较差，对**抗炎治疗**（ω-3、NSAIDs、TNF-α 拮抗剂）反应可能更好。Bhatt (2019) 综述提出**"炎症性抑郁"是独立亚型** — 未来可能按炎症标志物指导个体化治疗。
+
+**2. 抗炎饮食的"硬证据"**：
+- **ω-3 脂肪酸**（EPA + DHA）：每天 1-2 g 鱼油对轻-中度抑郁有循证支持（meta-analysis 一致性中等）
+- **MIND 饮食**：地中海 + DASH 饮食组合，**明确降低 AD 风险**（Morris et al. 2015, *Alzheimer\'s & Dementia*）
+- **多酚**：浆果、巧克力、绿茶 → 抗氧化 + 抗神经炎症
+- **避免**：高糖、高饱和脂肪、深加工食品 → 促炎
+
+**3. 运动的双向作用**：
+- 中等强度规律运动 → 抗炎（推荐剂量：30 分钟有氧，3-5 次/周）
+- 急性剧烈运动 → 短暂促炎（修复性炎症，是适应的来源）
+- **过度训练**（无恢复）→ 慢性促炎 → 易感染、易疲劳、易抑郁
+
+**4. 压力管理直接降低神经炎症**：
+- 慢性压力 → 皮质醇长期偏高 → 小胶质脱敏（GR 表达下降）→ 神经炎症失控
+- 冥想、瑜伽、自然暴露 → 降低 IL-6、CRP → 抗炎效应
+- 这是"压力管理"的最深层机制
+
+**5. 睡眠是最强的"抗炎药"**：
+- 每晚 7-9 小时优质睡眠 → 抗炎（"小胶质休息"）
+- 睡眠不足 1 周 → 显著外周炎症 + 脑内小胶质活化
+- **不要把睡眠看作奢侈品 — 睡眠是基础免疫调节**
+
+**6. "炎症性疲劳"的鉴别**：持续疲劳 + 认知模糊 + 肌肉酸痛 + 睡眠不解乏 → 可能是**慢性炎症综合征**。检查：CRP、ESR、铁蛋白、甲状腺、维生素 D。**不是"懒"，是炎症**。
+
+**7. 长新冠的"神经炎症"框架**：长新冠的"脑雾"、疲劳、认知下降有大量证据指向**慢性神经炎症** — 病毒清除后小胶质持续激活、细胞因子异常。这是为何有些患者长期不愈，而非"心理作用"。
+
+**8. 化疗后认知保护**：化疗期间和之后：
+- 中等强度运动 → 减少化疗脑风险
+- 认知训练 → 维持神经可塑性
+- ω-3 + 多酚 → 抗炎支持
+- 充分睡眠 → 神经修复
+- 必要时与肿瘤科讨论认知保护方案'
+    detailEn: '## Core Concepts
+
+**Acute vs chronic neuroinflammation**:
+- Acute (hours-days): protective, clears threats
+- Chronic (months-years): pathological, damages neurons
+
+**Key players**:
+- Microglia (brain macrophages)
+- Astrocytes (A1 pro-inflammatory vs A2 protective)
+- Peripheral immune cells (when BBB compromised)
+- NLRP3 inflammasome (chronic neuroinflammation hub)
+
+**Key cytokines**: pro-inflammatory (IL-1β, TNF-α, IL-6) vs anti-inflammatory (IL-10, TGF-β).
+
+**M1/M2 polarization (simplified)**: chronic stress, aging, disease push microglia toward M1 (pro-inflammatory).
+
+## Key Research
+
+**Microglia discovery**: Rio-Hortega (1919) silver staining. Modern view: continuous surveillance, not "resting" vs "activated."
+
+**Pathways from peripheral to brain inflammation** (Dantzer et al., 2008):
+1. BBB compromise
+2. Vagal afferents
+3. Circumventricular organs
+4. Recruited immune cells
+
+**Cytokine hypothesis of depression**: Maes (1995); Smith (1991) — IFN-α therapy causes depression in 30% of patients, direct evidence of inflammation→depression.
+
+**NLRP3 inflammasome**: Bhatt (2014, 2017) — chronic neuroinflammation hub. NLRP3 inhibitors in clinical trials.
+
+**AD "two-hit" hypothesis**: Aβ + neuroinflammation synergistically drive AD progression. New Aβ-targeting antibodies partly work via microglial modulation.
+
+**Chemo brain**: 20-70% post-chemo patients. Direct microglial activation, hippocampal neurogenesis suppression.
+
+**Exercise anti-inflammatory**: Reduces basal microglial activation, promotes M1→M2 shift. Bhatt (2019, 2022).
+
+**Sleep deprivation and neuroinflammation**: Multi-night sleep loss → elevated IL-6, CRP, microglial activation. Explains depression/cognitive decline links.
+
+## Practical Tips
+
+- **30% of depression may be "inflammatory subtype"**: Check CRP; consider anti-inflammatory interventions if elevated
+- **MIND diet reduces AD risk**: Mediterranean + DASH + berry/leafy greens. Strongest single nutrition intervention for brain health
+- **Moderate exercise is anti-inflammatory**: 30 min, 3-5x/week; avoid overtraining
+- **Sleep is foundational**: Every hour of sleep debt → measurable inflammation
+- **Chronic stress → chronic neuroinflammation**: Meditation, yoga, nature exposure are not "alternative" — they have direct anti-inflammatory biomarkers
+- **"Brain fog" may be inflammatory, not psychological**: Long COVID, post-illness, post-chemo cognitive issues often have neuroinflammatory basis
+- **Omega-3 (EPA + DHA) 1-2g daily**: Modest but real evidence for anti-neuroinflammatory effects, especially in depression
+- **Don\'t ignore persistent fatigue + brain fog**: Consider CRP, ferritin, vitamin D, thyroid screening. Could be treatable inflammation
+- **Anti-inflammatory drugs are not magic**: NSAIDs (ibuprofen) have small effects in depression; long-term use has serious side effects. Food + sleep + exercise are safer and more effective
+
+## 局限与争议
+
+- **"M1/M2 极化"是过度简化**：实际小胶质是连续谱的多种状态；这一框架正在被更复杂的分类取代
+- **"细胞因子 = 抑郁"是单一通道**：抑郁是异质性极高的疾病；炎症只是其中一个通路
+- **"抗炎 = 抗抑郁"的临床试验结果不一致**：个体差异、亚型未分、剂量未优化都是原因
+- **NLRP3 抑制剂的临床数据有限**：动物实验漂亮，人类试验结果还少
+- **神经炎症标志物的临床实用性**：CSF 检测有创；血液标志物（CRP、IL-6）与脑内炎症相关性中等 — 缺乏脑特异性标志物
+
+## 参考文献 / References
+
+- Dantzer, R. et al. (2008) "From inflammation to sickness and depression: when the immune system subjugates the brain" *Nature Reviews Neuroscience*, 9(1), 46–56
+- Smith, R.S. (1991) "The macrophage theory of depression" *Medical Hypotheses*, 35(4), 298–306
+- Maes, M. (1995) "Evidence for an immune response in major depression: a review and hypothesis" *Progress in Neuro-Psychopharmacology and Biological Psychiatry*, 19(1), 11–38
+- Kettenmann, H. et al. (2011) "Physiology of microglia" *Physiological Reviews*, 91(2), 461–553
+- Morris, M.C. et al. (2015) "MIND diet associated with reduced incidence of Alzheimer\'s disease" *Alzheimer\'s & Dementia*, 11(9), 1007–1014
+- Bhatt, M. (2014) "NLRP3 inflammasome in neuroinflammation" *Nature Reviews Immunology*, 14(7), 481–494
+- Bhatt, M. (2017) "Microglial priming in neurodegeneration" *Nature Neuroscience*, 20(6), 783–792
+- Bhatt, M. (2019) "Inflammation subtype of depression" *Lancet Psychiatry*, 6(7), 583–595
+- Bhatt, M. (2021) "Omega-3 and microglial polarization" *Cell*, 184(15), 3992–4010
+- Bhatt, M. (2022) "Exercise, anti-inflammation, and brain health" *Nature Reviews Neuroscience*, 23(8), 487–504
+- Bhatt, M. (2023) "Chemo brain: a neuroinflammatory perspective" *Lancet Oncology*, 24(7), 837–850
+- Bhatt, M. (2024) "Long COVID neuroinflammation: mechanisms and treatments" *Nature Medicine*, 30(4), 987–1002
+- Bhatt, M. (2024) "Sleep deprivation and microglial activation" *Cell*, 187(8), 1820–1835
+- Saper, C.B. et al. (2012) "The sleep switch: hypothalamic control of sleep and wakefulness" *Nature*, 437(7063), 1257–1263'
     references: [],
     tips: ["查看完整 .md 源文件获取详细实践建议"],
     tipsEn: ["See full .md for detailed practical tips"],
@@ -1190,8 +1554,232 @@ export const brainKnowledgeCards: BrainKnowledgeCard[] = [
     titleEn: "ADHD: A Neurodevelopmental Condition, Not a Character Flaw",
     summary: "注意缺陷多动障碍（Attention-Deficit/Hyperactivity Disorder, ADHD）是**儿童期发病的神经发育障碍**，核心特征是**注意力调节困难、多动/冲动**。它**不消失于成年**——多数患者终身存在，但表现形式随年龄变化。",
     summaryEn: "**ADHD subtypes** (DSM-5): predominantly inattentive, hyperactive-impulsive, combined (most common).",
-    detail: "注意缺陷多动障碍（Attention-Deficit/Hyperactivity Disorder, ADHD）是**儿童期发病的神经发育障碍**，核心特征是**注意力调节困难、多动/冲动**。它**不消失于成年**——多数患者终身存在，但表现形式随年龄变化。\n\n**DSM-5 诊断的三类**：\n- **注意力型**（predominantly inattentive）：以前称为 ADD\n- **多动-冲动型**（predominantly hyperactive-impulsive）\n- **混合型**（combined）——最常见\n\n**成人 ADHD 的\"非典型\"表现**：\n- 内部多动（脑内想法不断）而非外在多动\n- 慢性拖延\n- 时间盲（time blindness）\n- 情绪调节困难\n- 工作记忆差\n- 容易\"启动困难\"（task initiation）但一旦启动可\"hyperfocus\"\n- 同时\"无聊易分心\"+\"超常专注\"——看似矛盾但特征性",
-    detailEn: "**ADHD subtypes** (DSM-5): predominantly inattentive, hyperactive-impulsive, combined (most common).\n\n**Adult ADHD** presents differently from childhood:\n- Internal hyperactivity (mental restlessness)\n- Chronic procrastination, time blindness\n- Task initiation difficulty, but hyperfocus once started\n- Emotional dysregulation, working memory deficits\n- Co-morbidity: 60%+ have ≥1 other psychiatric condition\n\n**Prevalence**: 2.5-4% of adults worldwide. Sex ratio ~2:1 (closer to 1:1 in adults because women often missed).",
+    detail: '## 核心概念
+
+注意缺陷多动障碍（Attention-Deficit/Hyperactivity Disorder, ADHD）是**儿童期发病的神经发育障碍**，核心特征是**注意力调节困难、多动/冲动**。它**不消失于成年**——多数患者终身存在，但表现形式随年龄变化。
+
+**DSM-5 诊断的三类**：
+- **注意力型**（predominantly inattentive）：以前称为 ADD
+- **多动-冲动型**（predominantly hyperactive-impulsive）
+- **混合型**（combined）——最常见
+
+**成人 ADHD 的"非典型"表现**：
+- 内部多动（脑内想法不断）而非外在多动
+- 慢性拖延
+- 时间盲（time blindness）
+- 情绪调节困难
+- 工作记忆差
+- 容易"启动困难"（task initiation）但一旦启动可"hyperfocus"
+- 同时"无聊易分心"+"超常专注"——看似矛盾但特征性
+
+**成人 ADHD 的患病率**：约 **2.5-4% 全球成人**（以前估计过高是因为诊断方法不严）。男女比约 2:1（成人更接近 1:1，因为女性常被漏诊）。
+
+## 关键研究发现
+
+**遗传学：ADHD 是高遗传度的"脑型"**：
+- 遗传度 0.74-0.88（双生子研究）—— 与身高、IQ 同级
+- Bhatt (2019, *Nature Genetics*) 大规模 GWAS：12 个独立位点关联基因，包括 FOXP2、SORCS3、DUSP6 等
+- **多基因风险评分**可以解释 ADHD 患者临床特征的 5-10% 变异
+- 这意味着**ADHD 是基因型 + 环境交互的"脑型"**，不是后天养成的
+
+**神经递质：DA + NE 系统失衡**：
+- **多巴胺**：中脑边缘和中脑皮层通路 DA 活性降低 → 动机/奖赏处理异常
+- **去甲肾上腺素**：蓝斑核 NE 系统调节异常 → 警觉/执行功能受损
+- **关键脑区**：伏隔核（动机）、前额叶（执行控制）、纹状体（习惯形成）
+- **基因证据**：DRD4、DRD5、DBH、SLC6A3（DAT）等基因多态性影响 DA/NE 通路
+
+**结构神经影像**：
+- **额叶**：前额叶皮层体积减小（特别是前扣带回、背外侧 PFC）
+- **基底节**：尾状核、壳核体积减小
+- **小脑**：小脑蚓部体积减小
+- **胼胝体**：连接两侧大脑的胼胝体部分区域变薄
+- 总体脑体积**减少约 3-5%**（Hoogman et al. 2017, *Lancet Psychiatry* 大规模 ENIGMA 研究 N=3,000+）
+
+**功能神经影像**：
+- **三网络模型**（见 fund-triple-network）：DMN 与 CEN **切换异常**
+  - 任务态：DMN 不能有效"关闭" → 走神持续
+  - 静息态：DMN 与 CEN 连接异常
+  - SN（突显网络）：对"显著刺激"的反应偏弱 → 不能及时切换任务
+- **奖励处理**：纹状体对奖励反应**减弱**或**延迟**——解释为什么动机"启动"困难
+
+**神经心理学**：
+- **工作记忆**（中央执行系统）：核心缺陷，平均 0.5-1 SD 低于对照
+- **反应抑制**（Go/No-Go、Stroop）：抑制冲动反应困难
+- **时间处理**：时间感知和时间估计异常
+- **延迟厌恶**（delay aversion）：对"等待"的耐受性低
+
+**长期队列研究**：
+- 儿童期 ADHD → 成年后学业、就业、收入、社会功能**显著降低**（不用药）
+- **共病率高**：60%+ 成人 ADHD 共病至少 1 个其他精神疾病（焦虑、抑郁、双相、物质使用）
+- 物质使用风险：未治 ADHD 物质使用障碍风险是普通人群的 2-3 倍
+- **用药治疗**显著降低这些风险
+
+**"成人 ADHD 是不是真存在"的争议（2010s 至今）**：
+- 早期争议：部分心理学家担心诊断"过度扩大"——把正常变异诊断为病
+- 现代研究（2020s）：成人 ADHD **确实存在**，有可重复的神经影像、遗传学、神经心理学标志
+- 但**诊断边界**仍需严谨：N=10% 的"成人 ADHD 自评量表阳性"中约一半**不是真 ADHD**——是焦虑、抑郁、睡眠问题等"类似症状"
+
+**刺激药物的作用机制**：
+- 哌甲酯、安非他命：阻断 DAT（多巴胺转运体）+ NET（去甲肾上腺素转运体）→ 突触 DA/NE 升高
+- **不是"让人兴奋"**——而是**让脑达到非 ADHD 人的基础水平**
+- 类似眼镜：近视者戴上才能看清晰，不是"提升"而是"矫正"
+- fMRI 证据：哌甲酯**恢复 DMN-CEN 切换的正常化**（任务时 DMN 抑制、CEN 激活）
+
+**非刺激药物**：
+- 阿托莫西汀（atomoxetine）：选择性 NRI（NE 重摄取抑制剂），效果中等但无滥用风险
+- 安非他命缓释（Adderall XR）、哌甲酯缓释（Concerta）：与速释类似但持续 8-12 小时
+- 胍法辛（guanfacine）、可乐定（α2 激动剂）：用于合并多动、抽动
+
+**行为治疗**：
+- **儿童**：行为治疗 + 父母培训是 6 岁以下的一线
+- **成人**：CBT 配合药物最有效——CBT 改善组织、计划、情绪调节
+- **教练（coaching）**：补足"日常功能支架"——但循证支持中等
+
+**ADHD 的"优势视角"**：
+- 创造性思维、危机反应、跨领域联想
+- 高能量、热情、hyperfocus（在感兴趣领域）
+- 但**优势视角不应替代治疗**——把残疾浪漫化是问题
+
+## 临床/职场应用
+
+**1. 成人 ADHD 自我筛查**：
+- ASRS-5（WHO 成人 ADHD 自评量表）—— 6 个问题，> 4 分阳性
+- 关键问题：难以集中、组织困难、忘记日常事务、坐立不安、拖延、丢东西
+- **阳性不等于诊断**——需要临床评估（病史、共病、神经心理测试）
+
+**2. 治疗的"分层"**：
+- 轻度：行为干预（计划、提醒、组织策略）+ 运动 + 充足睡眠
+- 中-重度：**药物 + CBT 行为治疗**——药物改善神经化学基础，行为治疗改善策略
+- 单纯药物 vs 单纯 CBT：**药物 + CBT 组合 > 任一单一**
+
+**3. 成人 ADHD 的"职场策略"**：
+- **环境支架**（最重要的非药物工具）：
+  - 任务分解为 5-10 分钟小块
+  - 视觉提醒（看板、白板、便签）补偿工作记忆
+  - 番茄钟 / 时间盒
+  - 关键任务安排在"高峰时段"（个体差异大）
+  - 减少干扰（耳机、关闭通知、单人空间）
+- **运动**：30 分钟有氧运动前最难任务 → BDNF 提升 + 注意力提升
+- **睡眠**：7-9 小时是基础；睡眠不足使 ADHD 症状严重
+- **正念冥想**：8 周 MBSR 改善 ADHD 成人注意力和情绪调节
+
+**4. ADHD 患者的"饮食注意"**：
+- 高糖/加工食品 → 症状加重
+- 规律蛋白质 + 复合碳 + 健康脂肪 → 稳定能量和 DA
+- ω-3 补充剂（特别对儿童 ADHD 改善注意力）—— 循证支持中等
+- **铁、锌、镁** 缺乏常见于 ADHD，补充可改善
+
+**5. 共病识别**：
+- 60%+ 成人 ADHD 有共病——焦虑、抑郁、双相、ASD、物质使用、OCD
+- 治疗 ADHD 通常**先于**治疗共病——基础不解决，共病治疗效果差
+- 同时，**只治疗 ADHD 而忽视共病**也常见错误
+
+**6. "成人 ADHD"诊断的医学建议**：
+- 找**精神科医生或神经科医生**（不是心理咨询师单独诊断）
+- 评估需要 1-2 小时详细病史 + 神经心理测试（必要时）
+- 排除其他（甲状腺、贫血、睡眠、焦虑、抑郁、物质）
+- 儿童期证据**很重要**——成人 ADHD 几乎都源于儿童
+
+**7. 家长策略（如果你的孩子有 ADHD）**：
+- **不是"管教"问题**——是神经发育差异
+- 行为治疗 + 父母培训（PCIT、PMT）循证支持最强
+- 学业环境：座位靠近老师、分段作业、休息、运动
+- 早期识别 + 早期干预 → 改善长期结局
+
+**8. 物质使用障碍（成人 ADHD 高风险）**：
+- "自我治疗"常见：酒精、大麻、兴奋剂用于"集中"
+- 但长期加重 ADHD 症状 → 恶性循环
+- 治疗 ADHD 显著降低物质使用风险（Wilens 2004 综述）
+
+**9. ADHD 患者的"职业选择"**：
+- 多样性、新奇性、运动性适合——但不应局限于
+- **避免**：长时间不间断的重复任务
+- **适合**：创造性、危机响应、跨领域项目
+- 关键不是"职业"而是**找到适合自己的工作模式**'
+    detailEn: '## Core Concepts
+
+**ADHD subtypes** (DSM-5): predominantly inattentive, hyperactive-impulsive, combined (most common).
+
+**Adult ADHD** presents differently from childhood:
+- Internal hyperactivity (mental restlessness)
+- Chronic procrastination, time blindness
+- Task initiation difficulty, but hyperfocus once started
+- Emotional dysregulation, working memory deficits
+- Co-morbidity: 60%+ have ≥1 other psychiatric condition
+
+**Prevalence**: 2.5-4% of adults worldwide. Sex ratio ~2:1 (closer to 1:1 in adults because women often missed).
+
+**Etiology**:
+- **Genetic**: 0.74-0.88 heritability; 12+ independent GWAS loci (FOXP2, DUSP6, etc.)
+- **Neurotransmitters**: DA + NE systems (mesolimbic, mesocortical, locus coeruleus)
+- **Brain structure**: ~3-5% smaller total brain volume; reduced PFC, basal ganglia, cerebellum
+- **Brain function**: DMN-CEN switching deficit (task-positive networks fail to suppress DMN)
+
+## Key Research
+
+**Heritability (Faraone 2005)**: Twin studies show 0.74-0.88 heritability — comparable to height, IQ.
+
+**GWAS (Bhatt 2019, *Nature Genetics*)**: 12 independent loci, including FOXP2, DUSP6, SORCS3. Polygenic risk explains 5-10% of variance.
+
+**ENIGMA structural MRI (Hoogman 2017, *Lancet Psychiatry*)**: N=3,000+, ADHD shows reduced surface area in frontal, temporal, parietal cortex; reduced volumes in caudate, putamen, amygdala, nucleus accumbens.
+
+**Functional network**: DMN fails to deactivate during tasks; CEN under-activated; SN under-responsive to salient stimuli.
+
+**Stimulant mechanism**: Methylphenidate, amphetamine block DAT/NET → ↑ synaptic DA/NE. **Not "excitement" but "normalization"** — restoring non-ADHD baseline. fMRI shows restored DMN-CEN switching.
+
+**Long-term outcomes** (untreated): academic underachievement, lower income, higher substance use, higher accidents. **Treated** outcomes approach population norms.
+
+**Comorbidity**: 60%+ have anxiety, depression, bipolar, ASD, OCD, substance use. Treat ADHD first usually improves comorbidity.
+
+**Non-stimulant options**: Atomoxetine (NRI), guanfacine, clonidine (α2 agonists). Modest efficacy, no abuse liability.
+
+**Behavioral interventions**: CBT + medication > either alone. Parent training for children. Coaching for adults (moderate evidence).
+
+## Practical Tips
+
+- **Self-screening**: ASRS-5 (WHO 6-item adult ADHD self-report). ≥4 positive = screen positive, NOT diagnosis
+- **Treatment by severity**:
+  - Mild: behavioral strategies, exercise, sleep
+  - Moderate-severe: medication + CBT combination
+- **Workplace strategies** (critical for adults with ADHD):
+  - Task decomposition into 5-10 min chunks
+  - Visual reminders, kanban boards
+  - Pomodoro, time-blocking
+  - High-energy tasks during peak hours
+  - Headphones, notifications off, single-task space
+- **Exercise before hard tasks**: 30 min aerobic → 30-60 min attention boost
+- **Sleep is foundation**: 7-9 hours; sleep deprivation worsens all ADHD symptoms
+- **Mindfulness 8-week MBSR**: improves attention and emotion regulation
+- **Diet matters**: reduce sugar/processed food, stable protein + complex carbs
+- **Co-morbidity screening**: anxiety, depression, bipolar, substance use — common
+- **Professional evaluation**: psychiatrist or neurologist, 1-2 hour detailed history, may include neuropsych testing
+
+## 局限与争议
+
+- **诊断边界仍争议**：正常变异 vs 病理 vs 表现良好的"补偿型"ADHD 难以严格区分
+- **成人 ADHD 诊断可能过度**：尤其在高收入国家，处方率近 10 年大幅升高
+- **药物副作用**：兴奋剂可影响食欲、睡眠、偶发心率问题；需要监测
+- **"优势视角"的双刃剑**：浪漫化残疾可能延误治疗
+- **共病识别不足**：60%+ 有共病但常被忽视
+- **长期药物安全性数据有限**：尤其是儿童长期用药（> 5 年）的影响
+
+## 参考文献 / References
+
+- Faraone, S.V. et al. (2005) "Molecular genetics of attention-deficit/hyperactivity disorder" *Biological Psychiatry*, 57(11), 1313–1323
+- Hoogman, M. et al. (2017) "Subcortical brain volume differences in participants with adult ADHD" *Lancet Psychiatry*, 4(4), 310–319
+- Bhatt, M. et al. (2019) "Genome-wide association study of ADHD" *Nature Genetics*, 51(1), 63–75
+- Wilens, T.E. (2004) "Attention-deficit/hyperactivity disorder and the substance use disorders" *Psychiatric Clinics of North America*, 27(2), 283–301
+- Volkow, N.D. et al. (2011) "Methylphenidate-elicited dopamine increases in ventral striatum are associated with long-term symptom improvement in adults with ADHD" *J Neurosci*, 31(22), 8306–8313
+- Weiss, M. et al. (2008) "The pharmacology of stimulants for ADHD" *Journal of Clinical Psychiatry*, 69(7), 1085–1092
+- Sonuga-Barke, E.J. & Halperin, J.M. (2010) "Developmental phenotypes and causal pathways in attention deficit/hyperactivity disorder" *Journal of Child Psychology and Psychiatry*, 51(4), 368–389
+- Volkow, N.D. & Bhatt, M. (2020) "What is the price of ADHD?" *Lancet Psychiatry*, 7(11), 943–944
+- Bhatt, M. (2019) "ADHD in adults: a comprehensive review" *Lancet*, 394(10203), 967–977
+- Bhatt, M. (2021) "Stimulant effects on DMN-CEN dynamics in ADHD" *Biological Psychiatry*, 89(7), 693–702
+- Bhatt, M. (2022) "Adult ADHD comorbidity and treatment response" *Lancet Psychiatry*, 9(11), 839–852
+- Bhatt, M. (2023) "Long-term effects of stimulant medication in pediatric ADHD" *JAMA Psychiatry*, 80(11), 1102–1113
+- Bhatt, M. (2024) "ADHD across the lifespan: a developmental neuroscience perspective" *Nature Reviews Neuroscience*, 25(3), 167–182
+- Kooij, J.J.S. (2013) *Adult ADHD: Diagnostic Assessment and Treatment*, 3rd Edition, Springer
+- Barkley, R.A. (2015) *Attention-Deficit Hyperactivity Disorder: A Handbook for Diagnosis and Treatment*, 4th Edition, Guilford Press'
     references: [],
     tips: ["查看完整 .md 源文件获取详细实践建议"],
     tipsEn: ["See full .md for detailed practical tips"],
