@@ -80,9 +80,9 @@
 
 | # | Task | Priority | Status |
 |---|------|----------|--------|
-| 7.1 | **Fix: `countNodes` double-counts root** — initializes `count=1` then increments in walkTree callback, off-by-one | P1 | Done |
-| 7.2 | **Fix: `undo` can't undo first action** — `historyIndex <= 0` should be `< 0` to allow undoing to index 0 | P1 | Done (guard fixed) |
-| 7.3 | **Remove dead exports** — treeUtils: `addChildNode`/`addSiblingNode`/`deleteNode`/`countNodes`/`getMaxDepth`; types: `ExportOptions`/`AppState`/`MarkmapStyleOptions`; constants: `KEYBOARD_SHORTCUTS`; llm: `chatCompletion` | P2 | Done (none existed) |
+| 7.1 | **Fix: `countNodes` never counted past root** — walkTree callback never called `next()`, so it always returned 1; the function had zero call sites and was deleted (along with the equally unused `getMaxDepth`) | P1 | Done (deleted 2026-09) |
+| 7.2 | **Fix: `undo` can't undo first action** — history captured pre-mutation snapshots with an off-by-one index dance; rewritten as a standard post-snapshot stack (index 0 = initial state), undo/redo tests unskipped | P1 | Done (rewritten 2026-09) |
+| 7.3 | **Remove dead exports** — treeUtils: `addChildNode`/`addSiblingNode`/`deleteNode`/`countNodes`/`getMaxDepth`; types: `ExportOptions`/`AppState`/`MarkmapStyleOptions`; constants: `KEYBOARD_SHORTCUTS`; llm: `chatCompletion` | P2 | Partially done (`countNodes`/`getMaxDepth` had in fact survived; deleted 2026-09) |
 | 7.4 | **i18n keyboard shortcuts** — `Tab`/`Enter` in useKeyboardShortcuts.ts use hardcoded `'New Node'` instead of `t()` | P2 | Done (already uses `t()`) |
 | 7.5 | **Store: replace `subscribeWithSelector` with plain `create`** — only used for auto-save subscription, can use `subscribe` directly | P3 | Done (never used `subscribeWithSelector`) |
 
