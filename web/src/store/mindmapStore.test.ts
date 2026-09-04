@@ -10,8 +10,8 @@ beforeEach(() => {
     generatingNodeId: null,
     streamingText: '',
     error: null,
-    history: [],
-    historyIndex: -1,
+    history: [{ root: { id: 'root', content: 'Root', children: [] }, selectedNodeId: null, selectedNodeIds: [] }],
+    historyIndex: 0,
     _abortController: null,
   })
 })
@@ -82,28 +82,40 @@ describe('mindmapStore CRUD', () => {
 })
 
 describe('mindmapStore undo/redo', () => {
-  // NOTE: History captures state BEFORE mutation. This is intentional — undo restores
-  // the state as it was before the action. Due to the complex index dance between
-  // current root vs history snapshots, these tests document actual behavior rather
-  // than ideal undo/redo semantics.
-  it.skip('can undo first action', () => {
+  // History is a standard post-snapshot stack: entry 0 is the initial state,
+  // each mutation appends a snapshot of the tree after the change. undo steps
+  // back one entry, redo steps forward.
+  it('can undo first action', () => {
     useMindMapStore.getState().addChild('root', 'Child')
     expect(useMindMapStore.getState().root.children).toHaveLength(1)
     useMindMapStore.getState().undo()
     expect(useMindMapStore.getState().root.children).toHaveLength(0)
   })
 
-  it.skip('can redo after undo', () => {
+  it('can redo after undo', () => {
     useMindMapStore.getState().addChild('root', 'First')
     useMindMapStore.getState().addChild('root', 'Second')
     expect(useMindMapStore.getState().root.children).toHaveLength(2)
     useMindMapStore.getState().undo()
-    expect(useMindMapStore.getState().root.children).toHaveLength(0)
-    expect(useMindMapStore.getState().canRedo()).toBe(true)
-    useMindMapStore.getState().redo()
     expect(useMindMapStore.getState().root.children).toHaveLength(1)
     expect(useMindMapStore.getState().root.children[0].content).toBe('First')
+    expect(useMindMapStore.getState().canRedo()).toBe(true)
+    useMindMapStore.getState().redo()
+    expect(useMindMapStore.getState().root.children).toHaveLength(2)
     expect(useMindMapStore.getState().canRedo()).toBe(false)
+  })
+
+  it('discards redo history when a new action is taken', () => {
+    useMindMapStore.getState().addChild('root', 'First')
+    useMindMapStore.getState().addChild('root', 'Second')
+    useMindMapStore.getState().undo()
+    useMindMapStore.getState().addChild('root', 'Third')
+    expect(useMindMapStore.getState().canRedo()).toBe(false)
+    useMindMapStore.getState().undo()
+    expect(useMindMapStore.getState().root.children).toHaveLength(1)
+    expect(useMindMapStore.getState().root.children[0].content).toBe('First')
+    useMindMapStore.getState().redo()
+    expect(useMindMapStore.getState().root.children.map(c => c.content)).toEqual(['First', 'Third'])
   })
 
   it('canUndo returns false when no history', () => {
@@ -114,7 +126,7 @@ describe('mindmapStore undo/redo', () => {
     expect(useMindMapStore.getState().canRedo()).toBe(false)
   })
 
-  it.skip('preserves selectedNodeId through undo/redo', () => {
+  it('restores selection through undo', () => {
     useMindMapStore.getState().addChild('root', 'Child')
     const childId = useMindMapStore.getState().root.children[0].id
     useMindMapStore.getState().selectNode(childId)
@@ -123,7 +135,7 @@ describe('mindmapStore undo/redo', () => {
     useMindMapStore.getState().undo()
     expect(useMindMapStore.getState().root.children[0].children).toHaveLength(0)
     useMindMapStore.getState().undo()
-    expect(useMindMapStore.getState().root.children).toHaveLength(1)
+    expect(useMindMapStore.getState().root.children).toHaveLength(0)
   })
 })
 

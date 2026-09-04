@@ -72,10 +72,14 @@ interface MindMapStore {
 
 const MAX_HISTORY = 50
 
-function pushHistory(state: { root: MindMapNode; selectedNodeId: string | null; selectedNodeIds: Set<string>; history: HistoryEntry[]; historyIndex: number }, preRoot: MindMapNode) {
+// History is a standard post-snapshot stack: entry 0 is the initial state and
+// every mutation appends a snapshot of the tree as it looks AFTER the change.
+// historyIndex points at the current entry; undo steps back, redo steps forward.
+// Callers must spread the post-mutation root into `state` before calling.
+function pushHistory(state: { root: MindMapNode; selectedNodeId: string | null; selectedNodeIds: Set<string>; history: HistoryEntry[]; historyIndex: number }) {
   const newHistory = state.history.slice(0, state.historyIndex + 1)
   newHistory.push({
-    root: deepCloneTree(preRoot),
+    root: deepCloneTree(state.root),
     selectedNodeId: state.selectedNodeId,
     selectedNodeIds: Array.from(state.selectedNodeIds),
   })
@@ -105,8 +109,10 @@ function persistSettings(settings: Settings) {
 
 let autoSaveTimer: ReturnType<typeof setTimeout> | null = null
 
+const initialRoot = createRootNode('New Idea')
+
 export const useMindMapStore = create<MindMapStore>()((set, get) => ({
-    root: createRootNode('New Idea'),
+    root: initialRoot,
     selectedNodeId: null,
     selectedNodeIds: new Set<string>(),
     settings: loadSettings(),
@@ -114,8 +120,8 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
     generatingNodeId: null,
     streamingText: '',
     error: null,
-    history: [],
-    historyIndex: -1,
+    history: [{ root: deepCloneTree(initialRoot), selectedNodeId: null, selectedNodeIds: [] }],
+    historyIndex: 0,
     _abortController: null,
     customActions: [],
     syncStatus: 'idle' as const,
@@ -130,7 +136,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
       const state = get()
       set({
         root,
-        ...pushHistory({ ...state, root }, state.root),
+        ...pushHistory({ ...state, root }),
       })
     },
 
@@ -216,7 +222,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
       }
       set({
         root: newRoot,
-        ...pushHistory({ ...state, root: newRoot }, state.root),
+        ...pushHistory({ ...state, root: newRoot }),
       })
     },
 
@@ -236,7 +242,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
       }
       set({
         root: newRoot,
-        ...pushHistory({ ...state, root: newRoot }, state.root),
+        ...pushHistory({ ...state, root: newRoot }),
       })
     },
 
@@ -260,7 +266,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
       set({
         root: newRoot,
         selectedNodeId: state.selectedNodeId === nodeId ? null : state.selectedNodeId,
-        ...pushHistory({ ...state, root: newRoot, selectedNodeId: state.selectedNodeId }, state.root),
+        ...pushHistory({ ...state, root: newRoot, selectedNodeId: state.selectedNodeId === nodeId ? null : state.selectedNodeId }),
       })
     },
 
@@ -270,7 +276,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
       updateNodeContent(newRoot, nodeId, content)
       set({
         root: newRoot,
-        ...pushHistory({ ...state, root: newRoot }, state.root),
+        ...pushHistory({ ...state, root: newRoot }),
       })
     },
 
@@ -284,7 +290,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
       }
       set({
         root: newRoot,
-        ...pushHistory({ ...state, root: newRoot }, state.root),
+        ...pushHistory({ ...state, root: newRoot }),
       })
     },
 
@@ -296,7 +302,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
       node.payload = { ...node.payload, attachment }
       set({
         root: newRoot,
-        ...pushHistory({ ...state, root: newRoot }, state.root),
+        ...pushHistory({ ...state, root: newRoot }),
       })
     },
 
@@ -367,7 +373,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
             updateNodeContent(newRoot, nodeId, result)
             set({
               root: newRoot,
-              ...pushHistory({ ...currentState, root: newRoot }, currentState.root),
+              ...pushHistory({ ...currentState, root: newRoot }),
             })
           } else {
             set({ error: (currentState.settings.language === 'zh' ? '无法解析 AI 响应。' : 'Failed to parse AI response. ') + fullText.slice(0, 100) })
@@ -383,7 +389,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
             }
             set({
               root: newRoot,
-              ...pushHistory({ ...currentState, root: newRoot }, currentState.root),
+              ...pushHistory({ ...currentState, root: newRoot }),
             })
           }
         } else {
@@ -400,7 +406,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
               }
               set({
                 root: newRoot,
-                ...pushHistory({ ...currentState, root: newRoot }, currentState.root),
+                ...pushHistory({ ...currentState, root: newRoot }),
               })
             }
           } else {
@@ -428,7 +434,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
 
     undo: () => {
       const state = get()
-      if (state.historyIndex < 0) return
+      if (state.historyIndex <= 0) return
       const newIndex = state.historyIndex - 1
       const entry = state.history[newIndex]
       set({
@@ -474,7 +480,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
       set({
         root: newRoot,
         selectedNodeId: null,
-        ...pushHistory({ ...state, root: newRoot, selectedNodeId: null }, state.root),
+        ...pushHistory({ ...state, root: newRoot, selectedNodeId: null }),
       })
     },
 
@@ -493,7 +499,13 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
         if (stored) {
           const data = JSON.parse(stored) as MindMapNode
           if (data?.id && data?.content && Array.isArray(data?.children)) {
-            set({ root: data, selectedNodeId: null, selectedNodeIds: new Set(), history: [], historyIndex: -1 })
+            set({
+              root: data,
+              selectedNodeId: null,
+              selectedNodeIds: new Set(),
+              history: [{ root: deepCloneTree(data), selectedNodeId: null, selectedNodeIds: [] }],
+              historyIndex: 0,
+            })
             return true
           }
         }
@@ -551,7 +563,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
 
       set({
         root: newRoot,
-        ...pushHistory({ ...state, root: newRoot }, state.root),
+        ...pushHistory({ ...state, root: newRoot }),
       })
     },
 
@@ -569,7 +581,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
       }
       set({
         root: newRoot,
-        ...pushHistory({ ...state, root: newRoot }, state.root),
+        ...pushHistory({ ...state, root: newRoot }),
       })
     },
 
@@ -591,7 +603,7 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
         root: newRoot,
         selectedNodeId: null,
         selectedNodeIds: new Set(),
-        ...pushHistory({ ...state, root: newRoot, selectedNodeId: null }, state.root),
+        ...pushHistory({ ...state, root: newRoot, selectedNodeId: null }),
       })
     },
 
@@ -646,14 +658,14 @@ export const useMindMapStore = create<MindMapStore>()((set, get) => ({
           const targetNode = findNodeById(newRoot, nodeId)
           if (targetNode) {
             targetNode.children.push(...items.map(content => createNode(content)))
-            set({ root: newRoot, ...pushHistory({ ...currentState, root: newRoot }, currentState.root) })
+            set({ root: newRoot, ...pushHistory({ ...currentState, root: newRoot }) })
           }
         } else {
           const text = parseTextResponse(fullText)
           if (text) {
             const newRoot = deepCloneTree(currentState.root)
             updateNodeContent(newRoot, nodeId, text)
-            set({ root: newRoot, ...pushHistory({ ...currentState, root: newRoot }, currentState.root) })
+            set({ root: newRoot, ...pushHistory({ ...currentState, root: newRoot }) })
           } else {
             set({ error: (currentState.settings.language === 'zh' ? '无法解析 AI 响应。' : 'Failed to parse AI response. ') + fullText.slice(0, 100) })
           }
