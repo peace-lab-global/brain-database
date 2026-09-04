@@ -16,7 +16,7 @@ relatedCards: [fund-amygdala, stress-response, emo-cognitive-reappraisal]
 
 ## 核心概念
 
-前额叶皮层（Prefrontal Cortex, PFC）是人类大脑中进化最晚、体积占比最大的区域，约占大脑皮层的 29%。它就像公司的 CEO，负责大脑的"执行功能"（Executive Functions）——一组高级认知能力，包括：
+前额叶皮层（Prefrontal Cortex, PFC）是人类大脑中进化最晚的区域，约占大脑皮层近三分之一（Fuster 的常用估计；依 PFC 边界定义在 25–35% 间浮动，且人类 PFC 占比并不比大猿不成比例地更大——Semendeferi et al., 2002, *Nature Neuroscience*）。它就像公司的 CEO，负责大脑的"执行功能"（Executive Functions）——一组高级认知能力，包括：
 
 - **工作记忆**（Working Memory）：临时存储和操作信息的能力
 - **认知灵活性**（Cognitive Flexibility）：在不同任务或规则之间灵活切换
@@ -55,7 +55,7 @@ PFC 分为三个主要亚区，各有分工：
 
 ## Core Concepts
 
-The prefrontal cortex (PFC) is the most recently evolved brain region, comprising about 29% of the cerebral cortex. It orchestrates executive functions — a suite of higher-order cognitive abilities:
+The prefrontal cortex (PFC) is the most recently evolved brain region, comprising roughly a third of the cerebral cortex (Fuster's common estimate; 25–35% depending on how PFC boundaries are defined — and the human PFC is not disproportionately larger than in great apes: Semendeferi et al., 2002, *Nature Neuroscience*). It orchestrates executive functions — a suite of higher-order cognitive abilities:
 
 - **Working Memory**: temporarily holding and manipulating information
 - **Cognitive Flexibility**: switching between tasks or mental sets

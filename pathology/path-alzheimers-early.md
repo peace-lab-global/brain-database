@@ -54,7 +54,7 @@ relatedCards: [fund-neurogenesis, fund-neuroinflammation, fund-blood-brain-barri
 **2021-2024 抗 Aβ 单抗的新时代**：
 - **Aducanumab (2021 FDA 加速批准)**：首个针对 Aβ 的疾病修饰疗法；效果中等争议大
 - **Lecanemab (2023, *NEJM*)**：CLARITY-AD 试验 N=1,800 轻度 AD，18 个月减缓认知下降 27%——**这是 AD 治疗史第一个明确阳性的 RCT**
-- **Donanemab (2023-2024, *JAMA*)**：TRAILBLAZER-ALZ 2 N=1,700+，6 个月减缓 35%——**更强效应但有副作用风险**
+- **Donanemab (2023, *JAMA*)**：TRAILBLAZER-ALZ 2（Sims et al. 2023, *JAMA* 330(6):512–527, N=1,700+）为 76 周（约 18 个月）试验，低/中 tau 亚组减缓 35%，全人群 22%——**有副作用风险（ARIA）**
 - **这些新药**首次证明"清除 Aβ"可减缓认知下降——但**效应中等、贵、有副作用、需早期诊断**
 
 **Tau 病理的关键性**：
@@ -207,7 +207,7 @@ relatedCards: [fund-neurogenesis, fund-neuroinflammation, fund-blood-brain-barri
 **Anti-Aβ antibodies (2021-2024)**:
 - **Aducanumab (2021)**: First DMT, controversial
 - **Lecanemab (2023, *NEJM*)**: CLARITY-AD N=1,800, 27% slowing of decline over 18 months — first positive DMT RCT
-- **Donanemab (2023-2024, *JAMA*)**: TRAILBLAZER-ALZ 2, 35% slowing in 6 months
+- **Donanemab (2023, *JAMA*)**: TRAILBLAZER-ALZ 2 (Sims et al. 2023, *JAMA* 330(6):512–527, N=1,700+) — a 76-week (~18-month) trial; 35% slowing in the low/medium-tau subgroup, 22% in the overall population
 
 **Tau's centrality**: Tau PET ([18F]flortaucipir) shows tau burden predicts cognitive decline better than amyloid.
 

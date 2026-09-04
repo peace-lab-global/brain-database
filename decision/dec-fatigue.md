@@ -16,11 +16,11 @@ relatedCards: [dec-dual-system, fund-prefrontal, fund-dopamine]
 
 ## 核心概念
 
-决策疲劳是指连续做出决策后，自控力和决策质量下降的现象。研究发现，法官在午餐前做出保释决定的概率几乎为零（倾向于维持现状），午餐后恢复到65%。这是因为决策消耗葡萄糖和前额叶皮层资源。策略包括：1)减少不重要的决策（乔布斯穿同样的衣服）；2)重要决策安排在精力最充沛的时段；3)建立决策规则和默认选项。
+决策疲劳是指连续做出决策后，自控力和决策质量下降的现象。一项著名研究（Danziger et al., 2011）称法官在午餐前做出保释决定的概率几乎为零（倾向于维持现状），午餐后恢复到 65%——但该结果遭 Weinshall-Margel & Shapard (2011) 质疑（案件排序混杂），后续复制失败，结论有争议。策略包括：1)减少不重要的决策（乔布斯穿同样的衣服）；2)重要决策安排在精力最充沛的时段；3)建立决策规则和默认选项。
 
 ## 关键研究发现
 
-**Danziger, Levav & Avnaim-Pesso (2011, PNAS)** 研究了 1,112 个以色列假释决定：法官在午餐前最后一次审理时几乎总是拒绝假释（约 0% 批准率），而午餐后的第一次审理批准率跃升至约 65%。
+**Danziger, Levav & Avnaim-Pesso (2011, PNAS)** 研究了 1,112 个以色列假释决定：法官在午餐前最后一次审理时几乎总是拒绝假释（约 0% 批准率），而午餐后的第一次审理批准率跃升至约 65%。**注意**：该结果遭 Weinshall-Margel & Shapard (2011, *PNAS*) 质疑——案件排序（而非疲劳）可能是混杂因素，后续复制失败，结论有争议。
 
 **Baumeister et al. (1998)** 的"自我损耗"理论：意志力和决策能力共享有限的认知资源，像肌肉一样会疲劳。
 
@@ -30,7 +30,7 @@ relatedCards: [dec-dual-system, fund-prefrontal, fund-dopamine]
 
 > Successive decisions deplete cognitive resources and reduce quality
 
-Decision fatigue is declining self-control and decision quality after successive decisions. Research found judges' parole grant rate dropped to near 0% before lunch (defaulting to status quo), recovering to 65% after lunch. Decisions consume glucose and PFC resources. Strategies: 1) Reduce trivial decisions (Steve Jobs wore the same outfit), 2) Schedule important decisions at peak energy times, 3) Create decision rules and defaults.
+Decision fatigue is declining self-control and decision quality after successive decisions. One famous study (Danziger et al., 2011) found judges' parole grant rate dropped to near 0% before lunch (defaulting to status quo), recovering to 65% after lunch — but this result was challenged by Weinshall-Margel & Shapard (2011) on case-ordering confounds, failed subsequent replications, and remains disputed. Strategies: 1) Reduce trivial decisions (Steve Jobs wore the same outfit), 2) Schedule important decisions at peak energy times, 3) Create decision rules and defaults.
 
 ## 参考文献 / References
 

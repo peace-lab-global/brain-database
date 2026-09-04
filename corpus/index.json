@@ -1,7 +1,7 @@
 {
   "name": "FightBrain 脑科学语料库",
   "version": "1.0.0",
-  "generated": "2026-08-06T03:07:06.446Z",
+  "generated": "2026-09-03T11:31:29.980Z",
   "source": "markdown frontmatter",
   "stats": {
     "totalCards": 72,
@@ -18,6 +18,6 @@
     "templates/": "模板 .md 文件",
     "prompts/": "AI Prompt .md 文件",
     "schema.md": "数据模型说明",
-    "web/": "Web UI 前端应用"
+    "web/": "Web UI 前端应用（web/src/data/brainKnowledge.ts 由本脚本生成）"
   }
 }

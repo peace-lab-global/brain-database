@@ -29,7 +29,7 @@ cardIds: [att-attention-bottleneck, att-multitasking, att-flow, att-restore, mem
 ### 模块一：注意力管理（30 分钟）
 1. 🔴 [注意力瓶颈](../attention/att-attention-bottleneck.md) — 大脑的带宽限制与认知负荷理论
 2. 🔀 [多任务的代价](../attention/att-multitasking.md) — 切换成本高达 40%，恢复专注需 23 分钟
-3. 🌊 [心流状态](../attention/att-flow.md) — McKinsey 研究显示心流中生产力提升 5 倍
+3. 🌊 [心流状态](../attention/att-flow.md) — 挑战与技能匹配时的完全沉浸状态（"生产力提升 5 倍"源自 McKinsey 高管自评调查，非同行评议，宜谨慎对待）
 4. 🌿 [注意力恢复理论](../attention/att-restore.md) — 公园散步 50 分钟提升注意力 20%
 
 ### 模块二：记忆技巧（30 分钟）

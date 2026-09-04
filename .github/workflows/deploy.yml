@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 # Workflow-level permissions are scoped to the bare minimum (contents:read for checkout).
@@ -26,6 +26,10 @@ jobs:
       - run: npm config set registry https://registry.npmjs.org/
       - run: npm ci
       - run: npm run build
+        # GitHub Pages serves this repo from /brain-database/; web/vite.config.ts
+        # defaults to / for root-domain hosts like the Meoo CDN.
+        env:
+          VITE_BASE: /brain-database/
       - uses: actions/upload-pages-artifact@v3
         with:
           # Root build delegates to the web workspace via workspaces; the actual

@@ -12,7 +12,7 @@ relatedCards: [att-attention-bottleneck, fund-dmn, fund-dopamine]
 
 **Flow State: Science of Optimal Experience**
 
-> 心流是挑战与技能精确匹配时产生的完全沉浸状态——学习效率提升 5 倍
+> 心流是挑战与技能精确匹配时产生的完全沉浸状态
 
 ## 核心概念
 
@@ -40,7 +40,7 @@ relatedCards: [att-attention-bottleneck, fund-dmn, fund-dopamine]
 - **花生四烯酸乙醇胺**（Anandamide）：增强横向思维
 - **血清素**：事后的满足感
 
-**McKinsey (2013)** 的 10 年研究显示：在心流状态下，高管的生产力提高 5 倍。如果员工能每周多进入心流状态 10%，整体生产力将翻倍。
+**McKinsey (2013)** 的一项高管自评调查（非同行评议，经 Steven Kotler 推广）称：高管自评在心流状态下生产力约高 5 倍。该数字来自自我报告而非对照实验，宜谨慎对待。
 
 ## 进入心流的条件
 
@@ -50,7 +50,7 @@ relatedCards: [att-attention-bottleneck, fund-dmn, fund-dopamine]
 - **深度专注**：完全不受干扰
 - **明确目标**：知道每一步该做什么
 - **即时反馈**：立刻知道做得对不对
-- **挑战/技能比**：难度比当前能力高约 4%（最甜蜜的点）
+- **挑战/技能比**：难度比当前能力略高（Kotler 的"4% 法则"是经验法则，无实验依据）
 
 **心流周期**（Flow Cycle）：
 1. **挣扎期**（Struggle）：加载信息，感觉困难
@@ -66,7 +66,7 @@ relatedCards: [att-attention-bottleneck, fund-dmn, fund-dopamine]
 
 ---
 
-> Flow is complete immersion when challenge matches skill — learning efficiency increases 5x
+> Flow is complete immersion when challenge matches skill
 
 ## Core Concepts
 
@@ -78,7 +78,7 @@ relatedCards: [att-attention-bottleneck, fund-dmn, fund-dopamine]
 
 Five neurochemicals release simultaneously during flow: dopamine (pattern recognition), norepinephrine (focus), endorphins (pain reduction, pleasure), anandamide (lateral thinking), serotonin (post-flow satisfaction).
 
-**McKinsey (2013)**: 10-year study shows executives are 5x more productive in flow. A 10% increase in flow time would double overall productivity.
+**McKinsey (2013)**: an executive self-report survey (not peer-reviewed, popularized by Steven Kotler) in which executives self-rated ~5x productivity in flow — treat the figure with caution.
 
 ## Flow Triggers (Kotler)
 
@@ -119,13 +119,13 @@ relatedCards: [att-attention-bottleneck, fund-dmn, fund-dopamine]
 
 > 心流是挑战与技能匹配时产生的完全沉浸状态
 
-心流（Flow）由心理学家Csikszentmihalyi提出，是一种完全沉浸于活动中的最优体验状态。在心流中，前额叶皮层的部分功能暂时"关闭"（瞬时前额叶抑制），自我意识和时间感减弱，而注意力和创造力达到顶峰。进入心流需要：1)挑战与技能的精确匹配（约4%难度超出当前能力）；2)明确的目标和即时反馈；3)不受干扰的环境。心流时多巴胺、去甲肾上腺素和内啡肽同时释放，使学习效率提升5倍（McKinsey研究）。
+心流（Flow）由心理学家Csikszentmihalyi提出，是一种完全沉浸于活动中的最优体验状态。在心流中，前额叶皮层的部分功能暂时"关闭"（瞬时前额叶抑制），自我意识和时间感减弱，而注意力和创造力达到顶峰。进入心流需要：1)挑战与技能的精确匹配（"约4%难度超出当前能力"是 Kotler 的经验法则，无实验依据）；2)明确的目标和即时反馈；3)不受干扰的环境。一项 McKinsey 高管自评调查（非同行评议，经 Kotler 推广）称高管自评心流中生产力约高 5 倍，数字宜谨慎对待。
 
 ---
 
 > Flow is complete immersion when challenge matches skill level
 
-Flow, coined by Csikszentmihalyi, is an optimal experience state of complete immersion. During flow, parts of PFC temporarily deactivate (transient hypofrontality), reducing self-awareness and time sense while maximizing attention and creativity. Flow requires: 1) precise challenge-skill match (~4% above current ability), 2) clear goals with immediate feedback, 3) distraction-free environment. Flow releases dopamine, norepinephrine, and endorphins, boosting learning efficiency 5x (McKinsey research).
+Flow, coined by Csikszentmihalyi, is an optimal experience state of complete immersion. During flow, parts of PFC temporarily deactivate (transient hypofrontality), reducing self-awareness and time sense while maximizing attention and creativity. Flow requires: 1) precise challenge-skill match (the "~4% above current ability" rule is Kotler's heuristic, not experimentally grounded), 2) clear goals with immediate feedback, 3) distraction-free environment. A McKinsey executive self-report survey (not peer-reviewed, popularized by Kotler) claims ~5x self-rated productivity in flow — treat with caution.
 
 ## 参考文献 / References
 

@@ -35,7 +35,7 @@
 ## 项目结构
 
 ```
-fight-brain/
+brain-database/
 ├── fundamentals/         # 🧠 大脑基础       25 cards（含 17 张 2025-2026 新增）
 ├── attention/            # 🎯 注意力管理       5 cards
 ├── memory/               # 💾 记忆技巧         5 cards
@@ -54,7 +54,7 @@ fight-brain/
 │
 ├── schema.md             # 数据模型说明
 ├── corpus/               # 生成的 JSON 索引（.md → JSON）
-├── scripts/              # 构建脚本（build-corpus / generate-md）
+├── scripts/              # 构建脚本（build-corpus：.md → corpus JSON + web/src/data/brainKnowledge.ts）
 │
 ├── web/                  # Web UI（React 19 + Vite 8 + Markmap）
 │   ├── src/
@@ -93,7 +93,7 @@ npm install
 # 2. 启动开发服务器
 npm run dev          # → http://localhost:5173
 
-# 3. 从 .md 重新生成 corpus JSON（修改了卡片后跑）
+# 3. 从 .md 重新生成 corpus JSON + 前端数据（修改了卡片后跑）
 npm run build:corpus
 
 # 4. 生产构建
@@ -174,7 +174,7 @@ relatedCards: [fund-amygdala, stress-response, emo-cognitive-reappraisal]
 ...
 ```
 
-修改 `.md` → 跑 `npm run build:corpus` → `corpus/` 里的 JSON 索引自动更新 → 前端重新拉取即可看到新内容。
+各领域 `.md` 文件是唯一内容真源。修改 `.md` → 跑 `npm run build:corpus` → 同时产出 `corpus/` JSON 索引和 `web/src/data/brainKnowledge.ts`（前端直接 import 的卡片数据，自动生成、勿手改）→ 前端重新构建即可看到新内容。构建时会对卡片做 schema 校验（域枚举、必填字段、难度取值），校验失败则拒绝写入并以非零码退出。
 
 ---
 

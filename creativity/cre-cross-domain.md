@@ -20,7 +20,7 @@ relatedCards: [cre-remote-assoc, cre-divergent, collab-collective]
 
 ## 关键研究发现
 
-**Simonton (2004)** 研究历史天才发现：最具创造力的人往往是"多面手"（polymath）。达芬奇同时是画家、工程师、解剖学家；诺贝尔奖获得者从事艺术活动的概率是普通科学家的 25 倍（Root-Bernstein et al., 2008）。
+**Simonton (2004)** 研究历史天才发现：最具创造力的人往往是"多面手"（polymath）。达芬奇同时是画家、工程师、解剖学家；诺贝尔奖获得者从事艺术活动的概率是普通科学家的 15–25 倍（Root-Bernstein et al., 2008）。
 
 **Burt (2009, Administrative Science Quarterly)** 的"结构洞"理论：在组织网络中占据"桥梁"位置（连接不同团队/领域）的人，产生更多创新想法并获得更多晋升。
 

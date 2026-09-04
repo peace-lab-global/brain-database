@@ -4,11 +4,12 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { fileURLToPath } from 'node:url'
 
-// GitHub project Pages serves from /brain-database/, so all built assets
-// must be prefixed with that path. index.html script/link tags are rewritten
-// automatically; manifest.json + og:url use hard-coded paths (see those files).
+// Base path is deployment-specific: GitHub Pages serves from /brain-database/
+// (CI sets VITE_BASE=/brain-database/), Meoo CDN serves from the domain root.
+// index.html script/link tags are rewritten automatically; manifest.json +
+// og:url use hard-coded paths (see those files).
 export default defineConfig({
-  base: '/brain-database/',
+  base: process.env.VITE_BASE ?? '/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

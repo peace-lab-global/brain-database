@@ -56,7 +56,7 @@ relatedCards: [att-flow, cre-divergent, learn-deliberate-practice]
 
 1. **设计激励机制**：利用 RPE 原则——不要给可预期的固定奖赏，而是用不确定的、惊喜式的奖赏（如随机认可、即时反馈）。
 2. **保护多巴胺基线**：减少高刺激、低价值的活动（如无目的刷手机），保持对深度工作的兴趣和动机。
-3. **心流触发**：心流状态时多巴胺、去甲肾上腺素和内啡肽同时释放，学习效率提升约 5 倍（McKinsey, 2013）。
+3. **心流触发**：心流状态时多巴胺、去甲肾上腺素和内啡肽同时释放；一项 McKinsey 高管自评调查（非同行评议，经 Kotler 推广）称高管自评心流中生产力约高 5 倍，数字宜谨慎对待（McKinsey, 2013）。
 
 ---
 
@@ -87,9 +87,9 @@ Modern digital products exploit dopamine through variable ratio reinforcement (S
 - Use surprise-based rewards, not predictable fixed bonuses
 - Protect dopamine baseline: reduce high-stimulation, low-value activities
 - Schedule "dopamine fasting" blocks (no phone, no email) for deep work
-- Heart flow state: dopamine + norepinephrine + endorphins = 5x learning efficiency (McKinsey)
+- Heart flow state: dopamine + norepinephrine + endorphins; a McKinsey executive self-report survey (not peer-reviewed, popularized by Kotler) claims ~5x self-rated productivity in flow — treat with caution
 - Use immediate feedback loops in learning to maintain positive RPE
-- Cold exposure increases baseline dopamine 2.5x for hours (Huberman Lab)
+- Cold exposure (14°C water immersion, 1h) increases plasma dopamine ~2.5x for hours (Šrámek et al., 2000, *J Appl Physiol*)
 
 ## 参考文献 / References
 
@@ -97,7 +97,7 @@ Modern digital products exploit dopamine through variable ratio reinforcement (S
 - Berridge & Robinson (1998) "What is the role of dopamine in reward?" *Brain Research Reviews*
 - Lembke (2021) "Dopamine Nation" *Dutton*
 - McKinsey (2013) "Increasing your 'flow' at work" report
-- Huberman Lab (2021) "Controlling Your Dopamine For Motivation, Focus & Satisfaction"
+- Šrámek et al. (2000) "Human physiological responses to immersion into water of different temperatures" *European Journal of Applied Physiology*, 81(5), 436–442
 ---
 id: fund-dopamine
 domain: fundamentals
