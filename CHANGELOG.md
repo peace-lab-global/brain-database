@@ -1,6 +1,6 @@
-# FightBrain 语料库变更日志
+# Brain DB 语料库变更日志
 
-> 本文记录 FightBrain 语料库（`brain-database`）的所有重要变更。每次大版本扩建都应在此添加独立小节。
+> 本文记录 Brain DB 语料库（`brain-database`）的所有重要变更。每次大版本扩建都应在此添加独立小节。
 
 ## [2026-08-04 ~ 08-06] 体系化扩建 v2.0 — 21 张新卡 + 3 条学习路径 + pathology 新领域
 

@@ -3,7 +3,7 @@ title: "数据模型说明"
 version: "1.0.0"
 ---
 
-# FightBrain 数据模型
+# Brain DB 数据模型
 
 ## BrainDomain — 知识领域
 

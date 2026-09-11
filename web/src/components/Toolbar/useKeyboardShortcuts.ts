@@ -48,7 +48,7 @@ export function useKeyboardShortcuts() {
 
       if (mod && e.key === 'f') {
         e.preventDefault()
-        window.dispatchEvent(new CustomEvent('fightbrain:open-search'))
+        window.dispatchEvent(new CustomEvent('braindb:open-search'))
         return
       }
 

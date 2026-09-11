@@ -380,7 +380,7 @@ if (existsSync(pDir)) {
 
 // 6. Update index.json
 const index = {
-  name: 'FightBrain 脑科学语料库',
+  name: 'Brain DB 脑科学语料库',
   version: '1.0.0',
   generated: new Date().toISOString(),
   source: 'markdown frontmatter',

@@ -71,7 +71,7 @@ export function Toolbar({ onOpenSettings, onOpenSearch, onOpenSessionHistory, on
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
-    a.download = 'fightbrain-export.json'
+    a.download = 'braindb-export.json'
     a.click()
     setTimeout(() => URL.revokeObjectURL(url), 1000)
     setShowExport(false)
@@ -115,7 +115,7 @@ export function Toolbar({ onOpenSettings, onOpenSearch, onOpenSessionHistory, on
         <div className="flex items-center gap-1 pointer-events-auto">
           <div className="hidden sm:flex items-center gap-1 px-2 py-1.5 bg-white/90 dark:bg-gray-900/90 border border-gray-200 dark:border-gray-700/50 rounded-lg shadow-sm backdrop-blur-md">
             <h1 className="text-sm font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mr-2">
-              FightBrain
+              Brain DB
             </h1>
             <Separator />
             <ToolbarButton icon={Undo2} tooltip={t('撤销 (Ctrl+Z)', 'Undo (Ctrl+Z)', language)} onClick={undo} disabled={!canUndo} />

@@ -1,7 +1,7 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import type { MindMapNode, Settings } from '@/types'
 
-interface FightBrainDB extends DBSchema {
+interface BrainDBDB extends DBSchema {
   mindmaps: {
     key: string
     value: {
@@ -17,11 +17,11 @@ interface FightBrainDB extends DBSchema {
   }
 }
 
-let dbPromise: Promise<IDBPDatabase<FightBrainDB>> | null = null
+let dbPromise: Promise<IDBPDatabase<BrainDBDB>> | null = null
 
 function getDB() {
   if (!dbPromise) {
-    dbPromise = openDB<FightBrainDB>('fightbrain', 1, {
+    dbPromise = openDB<BrainDBDB>('braindb', 1, {
       upgrade(db) {
         db.createObjectStore('mindmaps', { keyPath: 'id' })
         db.createObjectStore('settings')

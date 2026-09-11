@@ -12,7 +12,7 @@ export function useExport(svgRef: React.RefObject<SVGSVGElement | null>) {
   const exportMarkdown = useCallback(() => {
     const md = treeToMarkdown(root)
     const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' })
-    downloadBlob(blob, 'fightbrain-export.md')
+    downloadBlob(blob, 'braindb-export.md')
   }, [root])
 
   const exportPng = useCallback(async () => {
@@ -22,7 +22,7 @@ export function useExport(svgRef: React.RefObject<SVGSVGElement | null>) {
         backgroundColor: bgColor,
         pixelRatio: 2,
       })
-      downloadUrl(dataUrl, 'fightbrain-export.png')
+      downloadUrl(dataUrl, 'braindb-export.png')
     } catch {
       console.error('Failed to export PNG')
     }
@@ -34,7 +34,7 @@ export function useExport(svgRef: React.RefObject<SVGSVGElement | null>) {
       const dataUrl = await toSvg(svgRef.current as unknown as HTMLElement, {
         backgroundColor: bgColor,
       })
-      downloadUrl(dataUrl, 'fightbrain-export.svg')
+      downloadUrl(dataUrl, 'braindb-export.svg')
     } catch {
       console.error('Failed to export SVG')
     }

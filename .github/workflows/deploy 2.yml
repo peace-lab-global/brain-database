@@ -1,0 +1,50 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+# Workflow-level permissions are scoped to the bare minimum (contents:read for checkout).
+# Write-grade permissions are granted only on the deploy job below.
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+      - run: npm config set registry https://registry.npmjs.org/
+      - run: npm ci
+      - run: npm run build
+        # GitHub Pages serves this repo from /brain-database/; web/vite.config.ts
+        # defaults to / for root-domain hosts like the Meoo CDN.
+        env:
+          VITE_BASE: /brain-database/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          # Root build delegates to the web workspace via workspaces; the actual
+          # Vite output lives in web/dist.
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

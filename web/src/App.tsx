@@ -90,8 +90,8 @@ function AppContent() {
 
   useEffect(() => {
     const handler = () => setSearchOpen(true)
-    window.addEventListener('fightbrain:open-search', handler)
-    return () => window.removeEventListener('fightbrain:open-search', handler)
+    window.addEventListener('braindb:open-search', handler)
+    return () => window.removeEventListener('braindb:open-search', handler)
   }, [])
 
   const handleExport = useCallback(
@@ -109,7 +109,7 @@ function AppContent() {
       <div className="flex items-center justify-between px-3 py-1.5 bg-white/95 dark:bg-gray-900/95 border-b border-gray-100 dark:border-gray-800 backdrop-blur-md z-40">
         <div className="flex items-center gap-1">
           <h1 className="text-sm font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mr-3 select-none">
-            FightBrain
+            Brain DB
           </h1>
           {MODE_TABS.map(({ mode, icon: Icon, label, labelEn }) => (
             <button

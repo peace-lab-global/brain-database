@@ -1,6 +1,6 @@
 {
-  "name": "FightBrain",
-  "short_name": "FightBrain",
+  "name": "Brain DB",
+  "short_name": "Brain DB",
   "description": "AI-powered mind map brainstorming tool",
   "start_url": "./",
   "display": "standalone",

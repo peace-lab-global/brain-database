@@ -1,4 +1,4 @@
-# FightBrain Development Plan
+# Brain DB Development Plan
 
 ## Phase 1: Foundation (DONE)
 
@@ -93,7 +93,7 @@
 | 8.1 | **Ollama support** — Local AI with no API key, auto-detect running Ollama instance | P1 | Done |
 | 8.2 | **Performance optimization** — deepCloneTree reduction, node virtualization for 100+ nodes | P2 | Done |
 | 8.3 | **Node attachments** — Images, URLs, notes/details panel | P2 | Done |
-| 8.4 | **Immer migration** — Replace manual deepCloneTree with Immer for immutable updates | P3 | Done (refactored) |
+| 8.4 | **Immer migration** — Replace manual deepCloneTree with Immer for immutable updates | P3 | TODO (no `immer` dependency; store still uses manual `deepCloneTree` — see `mindmapStore.ts` and `treeUtils.ts`) |
 | 8.5 | **CRDTs + IndexedDB** — Local-first architecture with Yjs | P3 | TODO |
 | 8.6 | **Cloud sync** — Firebase/Supabase for cross-device sync | P3 | TODO |
 | 8.7 | **VS Code plugin** — Mind map editing inside IDE | P3 | TODO |
@@ -105,4 +105,4 @@
 
 - **Phase 1–6**: 46/46 (100%)
 - **Phase 7**: 5/5 (100%)
-- **Phase 8**: 5/10 (50%)
+- **Phase 8**: 4/10 (40%)

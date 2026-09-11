@@ -1,8 +1,8 @@
 {
-  "name": "fightbrain",
+  "name": "braindb",
   "version": "1.0.0",
   "private": true,
-  "description": "FightBrain - Brain science corpus and web application platform",
+  "description": "Brain DB - Brain science corpus and web application platform",
   "workspaces": ["web"],
   "engines": {
     "node": ">=22.12.0 <23.0.0"

@@ -1,15 +1,15 @@
 import { test, expect } from '@playwright/test'
 
-test.describe('FightBrain Smoke Tests', () => {
+test.describe('Brain DB Smoke Tests', () => {
   test.beforeEach(async ({ page }) => {
     // The app defaults to Chinese (DEFAULT_SETTINGS.language = 'zh'); pin English
     // so title/placeholder regexes below match regardless of the default locale.
     // Keys mirror STORAGE_KEYS in src/constants.ts.
     await page.addInitScript(() => {
-      localStorage.setItem('fightbrain-settings', JSON.stringify({ language: 'en' }))
+      localStorage.setItem('braindb-settings', JSON.stringify({ language: 'en' }))
       // Seed a map whose content differs from 'New Idea' so the empty-state
       // overlay (pointer-events-auto) does not cover the root node.
-      localStorage.setItem('fightbrain-mindmap', JSON.stringify({
+      localStorage.setItem('braindb-mindmap', JSON.stringify({
         id: 'e2e-root',
         content: 'Root',
         children: [],

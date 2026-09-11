@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "FightBrain Brain Science Corpus Schema",
+  "title": "Brain DB Brain Science Corpus Schema",
   "description": "数据模型定义，描述脑科学知识库的结构",
   "version": "1.0.0",
   "types": {

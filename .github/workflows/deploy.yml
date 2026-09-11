@@ -25,6 +25,17 @@ jobs:
           cache: npm
       - run: npm config set registry https://registry.npmjs.org/
       - run: npm ci
+      # Gate the build on two cheap, fast signals so a broken store or a
+      # schema drift in any *.md file can never reach production:
+      #   1. `build:corpus` re-parses every knowledge card and exits non-zero
+      #      if any required field / domain enum / id is invalid.
+      #   2. `vitest run` runs the 60+ unit tests covering treeUtils,
+      #      prompts, and mindmapStore (post-snapshot undo/redo).
+      # Playwright e2e is deliberately kept out of this job (it needs a
+      # headless browser and is noisy on cold caches); the smoke suite is
+      # run on demand with `npm run test:e2e` locally.
+      - run: npm run build:corpus
+      - run: npm test -w web
       - run: npm run build
         # GitHub Pages serves this repo from /brain-database/; web/vite.config.ts
         # defaults to / for root-domain hosts like the Meoo CDN.

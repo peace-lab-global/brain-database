@@ -148,11 +148,11 @@ export const DEFAULT_SETTINGS: Settings = {
 }
 
 export const STORAGE_KEYS = {
-  SETTINGS: 'fightbrain-settings',
-  MINDMAP: 'fightbrain-mindmap',
-  SESSIONS: 'fightbrain-sessions',
-  CUSTOM_ACTIONS: 'fightbrain-custom-actions',
-  FOCUS_SESSIONS: 'fightbrain-focus-sessions',
-  ASSESSMENTS: 'fightbrain-assessments',
+  SETTINGS: 'braindb-settings',
+  MINDMAP: 'braindb-mindmap',
+  SESSIONS: 'braindb-sessions',
+  CUSTOM_ACTIONS: 'braindb-custom-actions',
+  FOCUS_SESSIONS: 'braindb-focus-sessions',
+  ASSESSMENTS: 'braindb-assessments',
 } as const
 
