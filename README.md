@@ -1,5 +1,14 @@
 # Brain DB
 
+> **本仓库已封存，不再独立维护（2026-12）。**
+>
+> 内容已全量并入 [peace-lab-database](https://github.com/peace-lab-global/peace-lab-database)：
+> - 72 张知识卡片 → `wiki/` 各支柱（神经科学基础、注意力科学、记忆科学、学习科学、情绪科学、压力科学、睡眠与脑科学、决策科学、创造力、团体与协作、临床三个病理锚点）
+> - 学习路径 → `reference/学习路径/brain/`；模板 → `wiki/05-实践成长/个人发展/实践/模板/`；AI 提示词 → `skills/02-心智心理/脑科学/AI操作提示词/`
+> - 机器可读语料与来源说明 → `reference/data/brain-corpus/`；Web 应用 → `app/brain-web/`；GTM → `gtm/brain/`
+>
+> 本仓库设为只读归档；历史提交与 MIT 许可保留。后续内容更新请前往 peace-lab-database。
+
 <p align="center">
   <img src="web/public/favicon.svg" width="80" height="80" alt="Brain DB Logo">
   <br>
